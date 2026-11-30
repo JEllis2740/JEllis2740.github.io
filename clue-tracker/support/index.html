@@ -17,12 +17,68 @@
 
   <main class="wrap">
     <h1>Clue Tracker Support</h1>
-    <p class="lede">Help for the Clue Tracker companion app, plus a way to get in touch.</p>
+    <p class="lede">Help for the Clue Tracker companion app, including what the deduction messages mean, plus a way to get in touch.</p>
 
     <section class="card">
       <h2>What Clue Tracker does</h2>
       <p>Clue Tracker is a free iPad companion for the classic detective board game. It keeps a score sheet, a log of suggestions, and strategy notes in one place, so you can record what you have seen and what has been suggested without juggling paper.</p>
       <p>The app is for iPad only. In the app, the title appears as Clue Worksheet.</p>
+    </section>
+
+    <section class="card" id="messages">
+      <h2>What the messages mean</h2>
+      <p>After you log a suggestion or a seen card, a window titled Deductions may appear. It only appears when the app has something new to report, and it only lists the kinds of conclusions that were found. The number is how many new conclusions of that kind were found.</p>
+      <dl class="faq">
+        <dt>Added Hard Deductions</dt>
+        <dd>The app has figured out which card a player passed in a suggestion, because the other two cards in that suggestion are already known to be held by someone else. This does not depend on marks showing that the passer is missing a card.</dd>
+
+        <dt>New Soft Deductions</dt>
+        <dd>The app has also figured out which card a player passed, but this time it used the passer’s own Missing marks as well — cards that player is already known not to hold. Soft deductions are recalculated as the game goes on.</dd>
+
+        <dt>New Determination</dt>
+        <dd>The app has placed a card in the envelope — the solution. That happens in two ways: no player can still hold the card, or every other card in that category (suspect, weapon, or room) is already accounted for in someone’s hand. On the Score Sheet, a determined card is labeled Killer, Murder Weapon, or Scene of the Crime, and uses the Solution color.</dd>
+      </dl>
+    </section>
+
+    <section class="card" id="glossary">
+      <h2>Score Sheet and Strategy terms</h2>
+      <dl class="faq">
+        <dt>Held</dt>
+        <dd>This player has that card.</dd>
+
+        <dt>Missing</dt>
+        <dd>This player does not have that card. For example, anyone who was asked during a suggestion and did not show a card is marked Missing for all three named cards. If a player’s hand is already full, every other card is marked Missing for that player.</dd>
+
+        <dt>Hard evidence</dt>
+        <dd>Conclusions based on what is directly known: a card you have seen, players who passed without showing, a player’s hand that is already full, or a hard deduction.</dd>
+
+        <dt>Soft evidence</dt>
+        <dd>Conclusions that also rely on Missing marks, especially when inferring which card a passer showed.</dd>
+
+        <dt>Hard evidence only</dt>
+        <dd>A switch on the Score Sheet. It only changes what the Score Sheet shows. It does not stop the app from making soft deductions, and it does not change Strategy or determinations. When it is on, cards whose known holder comes only from soft evidence appear as a dimmed Unknown cell. Killer, Murder Weapon, and Scene of the Crime always stay visible.</dd>
+
+        <dt>Killer, Murder Weapon, Scene of the Crime</dt>
+        <dd>The Score Sheet labels for a card determined to be in the envelope: the suspect, the weapon, and the room.</dd>
+
+        <dt>Solution</dt>
+        <dd>The Score Sheet color for a card in the envelope.</dd>
+
+        <dt>Secret File</dt>
+        <dd>The envelope. When you tap an Unknown cell, the list of remaining possible locations includes any player who might still hold the card, plus Secret File, unless the card is already known to be in someone’s hand.</dd>
+
+        <dt>Locations</dt>
+        <dd>The number on the Score Sheet (and “Possible locations” on the Strategy list) for how many places a card could still be — the players who might still hold it, plus the envelope.</dd>
+
+        <dt>Unknown</dt>
+        <dd>A gray cell: the app does not yet know who has the card, or whether it is in the envelope. Tap it to see the remaining possible locations.</dd>
+
+        <dt>Hot-spot score</dt>
+        <dd>The number beside each room on the Strategy screen. Rooms are listed from highest score to lowest, as a guide for which room to suggest. A room already identified as the Scene of the Crime ranks at the top. Rooms no one is known to hold are ranked by how few places they could still be and how often they have been suggested. Rooms known to be in someone’s hand are ranked lower.</dd>
+
+        <dt>Passed by / No card passed</dt>
+        <dd>On the Suggestions list, Passed by names the player who showed a card. No card passed means the suggestion went around the table without anyone showing a card.</dd>
+      </dl>
     </section>
 
     <section class="card">
