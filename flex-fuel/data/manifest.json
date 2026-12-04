@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "source": "U.S. DOE Alternative Fuels Data Center",
+  "generated": "2026-12-04",
+  "stationCount": 4929,
+  "sha256": "f4b16acac4727cbbc0aba34fcd391530a450a30689bb7b3f44e66edce03845e9",
+  "file": "e85-stations.json"
+}
