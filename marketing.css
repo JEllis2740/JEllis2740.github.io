@@ -491,3 +491,96 @@ a.app-card:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+/* Home: app cards that hold several links (App Store, page, support, privacy). */
+
+article.app-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  background: var(--m-home-surface);
+  border: 1px solid var(--m-home-line);
+  border-radius: var(--m-radius);
+  box-shadow: var(--m-shadow);
+  padding: 1.25rem 1.25rem 1.3rem;
+}
+
+article.app-card .icon {
+  display: block;
+}
+
+article.app-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+article.app-card h3 a:hover {
+  color: var(--card-accent, var(--m-home-accent));
+}
+
+article.app-card .btn {
+  background: var(--card-accent, var(--m-home-accent));
+  white-space: nowrap;
+}
+
+article.app-card .btn:hover {
+  background: color-mix(in srgb, var(--card-accent, var(--m-home-accent)) 75%, #000);
+}
+
+article.app-card .card-meta .more:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.app-card .card-links {
+  display: flex;
+  gap: 1rem;
+  margin: 0.2rem 0 0;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--m-home-line);
+  width: 100%;
+}
+
+.app-card .card-links a {
+  color: var(--m-home-muted);
+}
+
+.home-support {
+  padding: 0 0 2.5rem;
+}
+
+.home-support h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.45rem;
+}
+
+.home-support > .wrap > p {
+  margin: 0 0 1rem;
+  max-width: 40rem;
+  color: var(--m-home-muted);
+}
+
+.support-list {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  background: var(--m-home-surface);
+  border: 1px solid var(--m-home-line);
+  border-radius: var(--m-radius-sm);
+}
+
+.support-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  align-items: baseline;
+  padding: 0.75rem 1.1rem;
+}
+
+.support-list li + li {
+  border-top: 1px solid var(--m-home-line);
+}
+
+.support-list strong {
+  min-width: 12rem;
+}
