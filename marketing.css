@@ -648,3 +648,13 @@ article.app-card .card-meta .more:hover {
     grid-template-columns: 1fr;
   }
 }
+
+.review-grid.review-grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 880px) {
+  .review-grid.review-grid-two {
+    grid-template-columns: 1fr;
+  }
+}
