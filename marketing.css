@@ -46,6 +46,14 @@ body.theme-dice {
   --banner-fade: #c49a49;
 }
 
+body.theme-cartographer {
+  --accent: #2e5360;
+  --accent-hover: #1f3a44;
+  --link: #2e5360;
+  --wash: #edf2f3;
+  --banner-fade: #2f4f5c;
+}
+
 body.theme-clue {
   --accent: #6e1a28;
   --accent-hover: #4a1018;
@@ -329,8 +337,14 @@ footer.site.marketing-footer {
 
 .app-cards {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.15rem;
+}
+
+@media (max-width: 1040px) {
+  .app-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 a.app-card {
@@ -413,11 +427,15 @@ a.app-card:focus-visible {
 .app-card .pill {
   background: color-mix(in srgb, var(--card-accent, var(--m-home-accent)) 12%, #fff);
   color: var(--card-accent, var(--m-home-ink));
+  white-space: nowrap;
+  font-size: 0.74rem;
+  padding: 0.28rem 0.55rem;
 }
 
 .app-card.flex { --card-accent: #0d5ea9; }
 .app-card.dice { --card-accent: #8a5a18; }
 .app-card.clue { --card-accent: #6e1a28; }
+.app-card.cartographer { --card-accent: #2e5360; }
 
 .home-about {
   padding: 0 0 1rem;

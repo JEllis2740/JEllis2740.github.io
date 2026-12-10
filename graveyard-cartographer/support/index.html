@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graveyard Cartographer Support — Chicken Salad Enterprises</title>
+  <meta name="description" content="Help and contact information for the Graveyard Cartographer app.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Chicken Salad Enterprises</a>
+      <nav><a href="/">Home</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Graveyard Cartographer Support</h1>
+    <p class="lede">Help for Graveyard Cartographer, including how to line up a plot map with the satellite, plus a way to get in touch.</p>
+
+    <section class="card">
+      <h2>What Graveyard Cartographer does</h2>
+      <p>Graveyard Cartographer lays the plot maps from a cemetery office over the satellite view, so you can tap a grave on the map and get its GPS location. You can copy the coordinates, get walking directions in Apple Maps, or follow an arrow to the spot. Every cemetery is a graveyard in the app, and each graveyard keeps its own plot maps together.</p>
+      <p>The app works on iPhone and iPad, with an Apple Watch companion. On the Home Screen, its name is Cartographer. It requires iOS 17 or later.</p>
+    </section>
+
+    <section class="card" id="getting-started">
+      <h2>Getting started</h2>
+      <dl class="faq">
+        <dt>1. Create a graveyard</dt>
+        <dd>Tap the + button at the top of the list. Search for the cemetery by name or address, type its coordinates, or tap Use My Location. Then tap Create Graveyard. The satellite view opens centered on the cemetery grounds.</dd>
+
+        <dt>2. Add a plot map</dt>
+        <dd>Tap Add Plot Map, under the graveyard in the list or in the strip at the bottom of the graveyard screen. Choose a photo, an image file, or a page from a PDF. For a PDF, pick the page, and turn it in quarter turns if needed. A graveyard can hold as many plot maps as you need.</dd>
+
+        <dt>3. Line the map up</dt>
+        <dd>Use Quick Align to drag, pinch, and twist the map over the satellite until roads, paths, and buildings match, then tap Save. For a closer fit, use Precise Align, explained below. The list shows each map’s status, such as Not aligned, Aligned by hand, or Aligned with a number of points.</dd>
+
+        <dt>4. Find the grave</dt>
+        <dd>Open the graveyard. All of its aligned maps are drawn over the satellite. Use the slider to fade between the satellite and the plot maps. Tap where the grave is on the map to drop a pin, or choose Enter Coordinates from the ••• menu and type a latitude and longitude. The card at the bottom shows the pin’s GPS location, which plot map it is on, and how far that map may be off.</dd>
+
+        <dt>5. Go there</dt>
+        <dd>Tap Copy to copy the coordinates, or Directions to open walking directions in Apple Maps. Near the grave, follow the arrow and distance. When you are at the grave, tap Found It.</dd>
+      </dl>
+    </section>
+
+    <section class="card" id="precise-alignment">
+      <h2>Precise Align, explained</h2>
+      <p>Precise Align lines a plot map up with the satellite by matching landmarks. You tap a spot on the plot map, then the same spot on the satellite, and repeat. With three or more matched points, the app works out the best fit and tells you how far off each point is, so you can see how good the alignment is and fix the one that is wrong.</p>
+      <p>You don’t have to use it. Quick Align is often good enough. Precise Align is worth it when you want graves to land within a couple of meters, or when the map won’t line up everywhere at once by hand. For the easiest start, do a Quick Align first. Precise Align then opens with the map already turned the right way and drawn roughly in place.</p>
+
+      <dl class="faq">
+        <dt>Picking landmarks</dt>
+        <dd>Choose three to six spots you can see on both the plot map and the satellite: road and drive corners, where two drives meet, the corners of buildings, chapels, or mausoleums, a gate, a flagpole, or the end of a hedge. Spread them across the whole map, ideally near its corners. Avoid grave markers and trees, which are hard to see from above, and trees change with the seasons.</dd>
+
+        <dt>Opening it</dt>
+        <dd>Open the plot map from the list, then tap Precise Align. You can also touch and hold the plot map in the list and choose Precise Align.</dd>
+
+        <dt>The screen</dt>
+        <dd>The plot map is on one side (on top on an iPhone held upright), and the satellite is on the other. Pinch to zoom, drag to move, and twist with two fingers to turn the plot map. The buttons beside it zoom, turn it 90°, or fit the whole map. The strip at the top says what to tap next, and the bottom bar shows Undo Point and a summary such as “4 points · average error 1.2 m”.</dd>
+
+        <dt>Matching a point</dt>
+        <dd>First tap exactly on the landmark on the plot map. Then tap the same spot on the satellite. An orange ? on the satellite shows where the current alignment thinks your first tap is. It is only a hint, so tap where the landmark really is. The pair becomes a green numbered point on both. Repeat for the next landmark, working around the map. If you tap the wrong spot, Cancel Tap forgets the first tap, and Undo Point removes the last pair.</dd>
+
+        <dt>Saving</dt>
+        <dd>Save is available once you have three points and the fit works. The app stores your points and the new alignment, and goes back to the previous screen. Nothing changes until you tap Save, and Back leaves the old alignment as it was.</dd>
+
+        <dt>Tips for accurate points</dt>
+        <dd>Zoom in on both the plot map and the satellite before you tap, because a tap is only as precise as what you can see. Tap the same feature on both, such as the same corner of the same building. Satellite photos are often taken at a slight angle, so tall things like chapels and trees lean. Use where a building meets the ground, or flat features like road corners. Three points is the minimum, but with exactly enough points the fit always looks perfect. Four to six points spread across the map give you a real check.</dd>
+      </dl>
+    </section>
+
+    <section class="card" id="reshape">
+      <h2>Reshape Parameters</h2>
+      <p>Reshape Parameters chooses how the plot map may change shape to meet your points, and shows how well it fits. On iPad it is a panel beside the maps. On iPhone it opens as a sheet, and Done closes it.</p>
+      <dl class="faq">
+        <dt>Keep Shape</dt>
+        <dd>The usual choice. The map is moved, turned, and scaled as a whole but never distorted. It is best for maps drawn to scale, such as surveyed plans and most maps from a cemetery office.</dd>
+
+        <dt>Allow Stretch</dt>
+        <dd>The map may also stretch more one way than the other. Use it for sketch maps that are not to scale, or a photo of a paper map taken at an angle, with four or more points spread out. If a map that should be to scale needs a lot of stretch, a point is probably wrong, and the panel warns you when the stretch is large.</dd>
+
+        <dt>Fixed Scale</dt>
+        <dd>The scale is fixed at the meters-per-pixel value you enter, and your points only move and turn the map. Use it when you trust the scale, from a scale bar, say, but can only find one or two landmarks.</dd>
+
+        <dt>Scale, Average error, and Worst point</dt>
+        <dd>Scale is meters on the ground for each pixel of the plot map. Average error is the typical distance between where you tapped on the satellite and where the fitted map puts the same spot. Under about 2 m is very good for a cemetery, and over 5 m means something is off. Worst point is the largest single error.</dd>
+
+        <dt>Error at each point</dt>
+        <dd>Every point is listed with its error, worst first. A point that is much worse than the others is marked “check”. That usually means the two taps were not on the same spot. Delete that point and match it again, more carefully or with a different landmark. If all the errors are similar but large, the map may not be to scale, so try Allow Stretch.</dd>
+      </dl>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>Frequently asked questions</h2>
+      <dl class="faq">
+        <dt>What does “± 4 m” mean on a map?</dt>
+        <dd>It is how far a grave position taken from that plot map may be off. For a map aligned with points, it is about 1.6 times the average error plus 2 m. A map aligned by hand with Quick Align shows a typical error of 8 m.</dd>
+
+        <dt>Do I need an internet connection?</dt>
+        <dd>The satellite imagery and cemetery search need one. Your graveyards and plot maps are stored with the app, and with iCloud turned on, they download in the background so they are there when you’re in the cemetery.</dd>
+
+        <dt>What is Found It?</dt>
+        <dd>When you are at the grave, tap Found It. The app averages about 15 GPS readings while you stand still, then you tap Save Fix, with an optional Memorial ID. After three fixes on the same plot map, the app refines that map’s alignment from them. Your fixes are listed under ••• then Saved Fixes. Found It needs your location, so if it is missing, check that Location is allowed for Cartographer in Settings.</dd>
+
+        <dt>How do I use the Apple Watch?</dt>
+        <dd>Drop a pin on your iPhone, and the pin is sent to the Watch. The Watch shows an arrow and the distance, and taps your wrist when you get close and when you arrive. Tap Pause Guiding to stop location and save battery. You can also tap Found It on the Watch. The fix is sent to your iPhone, and the next time the app is in front, you can review it and tap Save Fix or Discard.</dd>
+
+        <dt>How does iCloud sync work?</dt>
+        <dd>If you are signed in to iCloud with iCloud Drive turned on, your graveyards, plot maps, and saved fixes sync between your iPhone and iPad, and the sidebar says when it is in use. If the same graveyard is changed on two devices at once, both versions are kept, and the older one gets “(copy)” after its name. Without iCloud, everything stays on the device. For a backup, you can share a graveyard bundle.</dd>
+
+        <dt>How do I share a graveyard?</dt>
+        <dd>Choose Share Graveyard Bundle, in Edit Graveyard, in the ••• menu, or by touching and holding the graveyard in the list. It makes one .zip file with the graveyard and all its plot maps. To open a bundle someone sent you, tap Import Graveyard. Share File Without Images sends only the alignments, and the other device adds each image itself. Saved fixes are never included.</dd>
+
+        <dt>Small writing on a map looks blurry when I zoom in.</dt>
+        <dd>Maps added from a PDF stay sharp at any zoom. If a map was added from a picture, or from a PDF before the app kept the page, it can’t. To fix a PDF map, open the plot map and use Replace Image with the same PDF page. The alignment is kept when the shape is the same.</dd>
+
+        <dt>Save is greyed out in Precise Align.</dt>
+        <dd>You need at least three points, or one with Fixed Scale, and a fit that works. Check the message in Reshape Parameters. For example, “The points are all in a line” means you should add a point off to one side.</dd>
+
+        <dt>My map ended up twisted, squashed, or far off.</dt>
+        <dd>Two points were probably swapped, for example point 2 on the plot map matched to point 3’s spot on the satellite. Look at the error list, delete the worst point, and match it again.</dd>
+
+        <dt>Does Quick Align replace Precise Align?</dt>
+        <dd>Yes, each replaces the other. Saving a Quick Align after a Precise Align discards the matched points, and the Quick Align screen warns you first.</dd>
+
+        <dt>Where is my data stored?</dt>
+        <dd>Your graveyards, plot maps, and saved fixes stay on your device, and in your own iCloud if you use it. They are not sent to us. Deleting the app deletes what is stored only on the device.</dd>
+
+        <dt>Does the app have ads or in-app purchases?</dt>
+        <dd>No. Graveyard Cartographer has no ads and no in-app purchases.</dd>
+      </dl>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contact</h2>
+      <p>If you have a question, a problem, or a suggestion, please open an issue. That is the best way to reach us.</p>
+      <p><a class="btn" href="https://github.com/JEllis2740/JEllis2740.github.io/issues/new">Open a support issue</a></p>
+      <!-- Optional contact email can be added here later. Do not invent an address. -->
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises. <a href="/graveyard-cartographer/privacy/">Privacy Policy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
