@@ -88,8 +88,38 @@
         <dt>Scale, Average error, and Worst point</dt>
         <dd>Scale is meters on the ground for each pixel of the plot map. Average error is the typical distance between where you clicked on the satellite and where the fitted map puts the same spot. Under about 2 m is very good for a cemetery, and over 5 m means something is off. Worst point is the largest single error.</dd>
 
+        <dt>Deleting a point</dt>
+        <dd>Open Reshape Parameters. Under Points, swipe the point you want to delete to the left and click Delete, then confirm. To remove the point you added last, you can also click Undo Point in the bottom bar. The fit and the error list update right away, and the saved alignment doesn&rsquo;t change until you click Save. Points that still have their default name, such as &ldquo;Point 7&rdquo;, are renumbered to match the map after a delete. Points you named yourself keep their names.</dd>
+
         <dt>Error at each point</dt>
         <dd>Every point is listed with its error, worst first. A point that is much worse than the others is marked “check”. That usually means the two clicks were not on the same spot. Delete that point and match it again, more carefully or with a different landmark. If all the errors are similar but large, the map may not be to scale, so try Allow Stretch.</dd>
+      </dl>
+    </section>
+
+    <section class="card" id="layers">
+      <h2>Layers, trim, and text</h2>
+      <p>When a graveyard has more than one plot map, or you add text, the maps and text are layers over the satellite. You can choose which one is on top, hide some, trim a map to the part that matters, and write notes on the map. The plot map images themselves are never changed.</p>
+      <dl class="faq">
+        <dt>Choosing which map is on top</dt>
+        <dd>Control-click (or right-click) a map’s thumbnail in the strip at the bottom of the graveyard screen, or Control-click (or right-click) the plot map in the sidebar. Choose Bring to Front to draw it above the others, or Send to Back to draw it below them. The order is saved with the graveyard. When you drop a pin where maps overlap, it lands on the top map you can see, so the card shows that map’s name and accuracy.</dd>
+
+        <dt>Hiding a map</dt>
+        <dd>In the same menu, choose Hide on Map. The map is no longer drawn over the satellite. Its thumbnail stays in the strip and the sidebar, dimmed, with an eye-with-a-slash badge. To bring it back, Control-click (or right-click) it and choose Show on Map. A hidden map is not used for the “On … map” name of a pin, but it is still used when you look up a plot.</dd>
+
+        <dt>Trimming a map</dt>
+        <dd>If one map covers another, or shows a title, legend, or neighboring area you don’t need on the satellite, open the plot map and click Trim Map. The shape starts as a rectangle around the whole map. Drag its corners around the part you want to see, click the map to add a point, and select a point and click Remove Point to take it away. Zoom In and Zoom Out help you place the corners exactly, and Reset puts the rectangle back. Click Save to keep the shape. The parts outside the shape are left out of the satellite view only. The image is not changed, and the plot map screen and the alignment screens always show the whole map.</dd>
+
+        <dt>Turning a trim off, or removing it</dt>
+        <dd>A saved trim is used on the satellite by default. To see the whole map again without losing the shape, turn off Trim on Satellite on the plot map’s screen, or Control-click (or right-click) the map in the strip or the sidebar and choose Show Whole Map. Trim on Satellite in that menu turns it back on. To delete the shape, click Remove Trim on the plot map’s screen and confirm. A pin dropped outside a map’s trim lands on the map underneath, if there is one.</dd>
+
+        <dt>Adding text</dt>
+        <dd>Click Add Text, next to Add Plot Map in the strip or under the graveyard in the sidebar. Type the text; it can have more than one line. Choose a color from the palette, or click Other Color for any color, and choose Regular, Bold, or Heavy weight. Then click Place on Map. The text appears over the satellite, where you drag it into place. The Turn buttons (−1°, +1°, and +90°) and the Bigger and Smaller buttons adjust its turn and size. Click Save to keep it. The text has a thin outline so it reads over grass and trees, and it fades with the plot maps when you move the Satellite–Plot Maps slider.</dd>
+
+        <dt>Changing or deleting text</dt>
+        <dd>Click the text’s thumbnail in the strip, or the text in the sidebar, to change its words, color, or weight. Control-click (or right-click) it to choose Edit Text and Color, Move and Size, Bring to Front, Send to Back, Hide on Map, or Delete Text. Deleting always asks you to confirm first. Text is a layer like a plot map, so it can be above or below the maps, but it is not used for finding graves.</dd>
+
+        <dt>Other maps in Quick Align</dt>
+        <dd>Quick Align hides your other plot maps and text while you line a map up, so they don’t cover the map you are placing. Turn on Show Other Plot Maps to see them underneath as a reference.</dd>
       </dl>
     </section>
 
@@ -102,6 +132,9 @@
         <dt>What does “± 4 m” mean on a map?</dt>
         <dd>It is how far a grave position taken from that plot map may be off. For a map aligned with points, it is about 1.6 times the average error plus 2 m. A map aligned by hand with Quick Align shows a typical error of 8 m.</dd>
 
+        <dt>Which units are distances shown in?</dt>
+        <dd>Distances and accuracy figures follow your Mac&rsquo;s Measurement System setting, in System Settings, General, Language &amp; Region. With US or UK, you see feet and miles; with Metric, meters and kilometers.</dd>
+
         <dt>Do I need an internet connection?</dt>
         <dd>The satellite imagery and cemetery search need one. Your graveyards and plot maps are stored with the app, and with iCloud turned on, they sync between your devices in the background.</dd>
 
@@ -109,10 +142,10 @@
         <dd>Click Add Plot Map, then Choose a PDF or Image File. The Mac asks you to pick the file, and the app reads only the file you pick. For a PDF with several pages, choose the page. You can also choose a picture from your Photos library.</dd>
 
         <dt>How does iCloud sync work?</dt>
-        <dd>If you are signed in to iCloud with iCloud Drive turned on, your graveyards, plot maps, and saved fixes sync between your Mac, iPhone, and iPad, using the same Apple Account on each, and the sidebar says when it is in use. Maps can take a moment to download on a new device. If the same graveyard is changed on two devices at once, both versions are kept, and the older one gets “(copy)” after its name. Without iCloud, everything stays on this Mac. For a backup, you can share a graveyard bundle.</dd>
+        <dd>If you are signed in to iCloud with iCloud Drive turned on, your graveyards, plot maps, and saved fixes sync between your Mac, iPhone, and iPad, using the same Apple Account on each, and the sidebar says when it is in use. The layer order, hidden maps, trims, and text are part of the graveyard, so they sync too. Maps can take a moment to download on a new device. If the same graveyard is changed on two devices at once, both versions are kept, and the older one gets “(copy)” after its name. Without iCloud, everything stays on this Mac. For a backup, you can share a graveyard bundle.</dd>
 
         <dt>How do I share a graveyard, or open one someone sent me?</dt>
-        <dd>Choose Share Graveyard Bundle, in Edit Graveyard, in the ••• menu, or by Control-clicking the graveyard in the sidebar. It makes one .zip file with the graveyard and all its plot maps, and you choose how to send it. To open a bundle someone sent you, click Import Graveyard at the bottom of the sidebar and choose the file. Share File Without Images sends only the alignments, and the other device adds each image itself. Saved fixes are never included.</dd>
+        <dd>Choose Share Graveyard Bundle, in Edit Graveyard, in the ••• menu, or by Control-clicking the graveyard in the sidebar. It makes one .zip file with the graveyard and all its plot maps, including the layer order, hidden maps, trims, and text, and you choose how to send it. To open a bundle someone sent you, click Import Graveyard at the bottom of the sidebar and choose the file. Share File Without Images sends only the alignments, and the other device adds each image itself. Saved fixes are never included.</dd>
 
         <dt>How do I make a graveyard open at the view I want?</dt>
         <dd>Zoom and turn the map the way you like it, then choose Save Current View from the ••• menu. The graveyard opens at that center, zoom, and rotation from then on. Your plot map alignments don&rsquo;t change. Graveyards saved before this was added open with north at the top.</dd>
