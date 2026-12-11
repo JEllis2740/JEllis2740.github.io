@@ -38,7 +38,7 @@
         <dd>Use Quick Align to drag, pinch, and twist the map over the satellite until roads, paths, and buildings match, then tap Save. For a closer fit, use Precise Align, explained below. The list shows each map’s status, such as Not aligned, Aligned by hand, or Aligned with a number of points.</dd>
 
         <dt>4. Find the grave</dt>
-        <dd>Open the graveyard. All of its aligned maps are drawn over the satellite. Use the slider to fade between the satellite and the plot maps. Tap where the grave is on the map to drop a pin, or choose Enter Coordinates from the ••• menu and type a latitude and longitude. The card at the bottom shows the pin’s GPS location, which plot map it is on, and how far that map may be off.</dd>
+        <dd>Open the graveyard. All of its aligned maps are drawn over the satellite. Use the slider to fade between the satellite and the plot maps. Tap where the grave is on the map to drop a pin (if maps overlap, the pin is on the top one you can see), or choose Enter Coordinates from the ••• menu and type a latitude and longitude. The card at the bottom shows the pin’s GPS location, which plot map it is on, and how far that map may be off.</dd>
 
         <dt>5. Go there</dt>
         <dd>Tap Copy to copy the coordinates, or Directions to open walking directions in Apple Maps. Near the grave, follow the arrow and distance. When you are at the grave, tap Found It.</dd>
@@ -87,8 +87,38 @@
         <dt>Scale, Average error, and Worst point</dt>
         <dd>Scale is meters on the ground for each pixel of the plot map. Average error is the typical distance between where you tapped on the satellite and where the fitted map puts the same spot. Under about 2 m is very good for a cemetery, and over 5 m means something is off. Worst point is the largest single error.</dd>
 
+        <dt>Deleting a point</dt>
+        <dd>Tap Reshape Parameters in the bottom bar. Under Points, swipe the point you want to delete to the left and tap Delete, then confirm. To remove the point you added last, you can also tap Undo Point in the bottom bar. The fit and the error list update right away, and the saved alignment doesn’t change until you tap Save. Points that still have their default name, such as “Point 7”, are renumbered to match the map after a delete. Points you named yourself keep their names.</dd>
+
         <dt>Error at each point</dt>
         <dd>Every point is listed with its error, worst first. A point that is much worse than the others is marked “check”. That usually means the two taps were not on the same spot. Delete that point and match it again, more carefully or with a different landmark. If all the errors are similar but large, the map may not be to scale, so try Allow Stretch.</dd>
+      </dl>
+    </section>
+
+    <section class="card" id="layers">
+      <h2>Layers, trim, and text</h2>
+      <p>When a graveyard has more than one plot map, or you add text, the maps and text are layers over the satellite. You can choose which one is on top, hide some, trim a map to the part that matters, and write notes on the map. The plot map images themselves are never changed.</p>
+      <dl class="faq">
+        <dt>Choosing which map is on top</dt>
+        <dd>Touch and hold a map’s thumbnail in the strip at the bottom of the graveyard screen, or touch and hold the plot map in the list. Choose Bring to Front to draw it above the others, or Send to Back to draw it below them. The order is saved with the graveyard. When you drop a pin where maps overlap, it lands on the top map you can see, so the card shows that map’s name and accuracy.</dd>
+
+        <dt>Hiding a map</dt>
+        <dd>In the same touch-and-hold menu, choose Hide on Map. The map is no longer drawn over the satellite. Its thumbnail stays in the strip and the list, dimmed, with an eye-with-a-slash badge. To bring it back, touch and hold it and choose Show on Map. A hidden map is not used for the “On … map” name of a pin, but it is still used when you look up a plot.</dd>
+
+        <dt>Trimming a map</dt>
+        <dd>If one map covers another, or shows a title, legend, or neighboring area you don’t need on the satellite, open the plot map and tap Trim Map. The shape starts as a rectangle around the whole map. Drag its corners around the part you want to see, tap the map to add a point, and select a point and tap Remove Point to take it away. Zoom In and Zoom Out help you place the corners exactly, and Reset puts the rectangle back. Tap Save to keep the shape. The parts outside the shape are left out of the satellite view only. The image is not changed, and the plot map screen and the alignment screens always show the whole map.</dd>
+
+        <dt>Turning a trim off, or removing it</dt>
+        <dd>A saved trim is used on the satellite by default. To see the whole map again without losing the shape, turn off Trim on Satellite on the plot map’s screen, or touch and hold the map in the strip or the list and choose Show Whole Map. Trim on Satellite in that menu turns it back on. To delete the shape, tap Remove Trim on the plot map’s screen and confirm. A pin dropped outside a map’s trim lands on the map underneath, if there is one.</dd>
+
+        <dt>Adding text</dt>
+        <dd>Tap Add Text, next to Add Plot Map in the strip or under the graveyard in the list. Type the text; it can have more than one line. Choose a color from the palette, or tap Other Color for any color, and choose Regular, Bold, or Heavy weight. Then tap Place on Map. The text appears over the satellite, where you drag to move it, pinch to size it, and twist with two fingers to turn it, just as in Quick Align. The buttons give fine control of the turn and size. Tap Save to keep it. The text has a thin outline so it reads over grass and trees, and it fades with the plot maps when you move the Satellite–Plot Maps slider.</dd>
+
+        <dt>Changing or deleting text</dt>
+        <dd>Tap the text’s thumbnail in the strip, or the text in the list, to change its words, color, or weight. Touch and hold it to choose Edit Text and Color, Move and Size, Bring to Front, Send to Back, Hide on Map, or Delete Text. Deleting always asks you to confirm first. Text is a layer like a plot map, so it can be above or below the maps, but it is not used for finding graves.</dd>
+
+        <dt>Other maps in Quick Align</dt>
+        <dd>Quick Align hides your other plot maps and text while you line a map up, so they don’t cover the map you are placing. Turn on Show Other Plot Maps to see them underneath as a reference.</dd>
       </dl>
     </section>
 
@@ -97,6 +127,9 @@
       <dl class="faq">
         <dt>What does “± 4 m” mean on a map?</dt>
         <dd>It is how far a grave position taken from that plot map may be off. For a map aligned with points, it is about 1.6 times the average error plus 2 m. A map aligned by hand with Quick Align shows a typical error of 8 m.</dd>
+
+        <dt>Which units are distances shown in?</dt>
+        <dd>On iPhone and iPad, distances and accuracy figures follow your device’s Measurement System setting, in Settings, General, Language &amp; Region. With US or UK, you see feet and miles; with Metric, meters and kilometers. For example, the distance while you walk to a pin, the GPS accuracy in Found It, and the errors in Precise Align all use one system. The Apple Watch follows the same setting.</dd>
 
         <dt>Do I need an internet connection?</dt>
         <dd>The satellite imagery and cemetery search need one. Your graveyards and plot maps are stored with the app, and with iCloud turned on, they download in the background so they are there when you’re in the cemetery.</dd>
@@ -108,10 +141,10 @@
         <dd>Drop a pin on your iPhone, and the pin is sent to the Watch. The Watch shows an arrow and the distance, and taps your wrist when you get close and when you arrive. Tap Pause Guiding to stop location and save battery. You can also tap Found It on the Watch. The fix is sent to your iPhone, and the next time the app is in front, you can review it and tap Save Fix or Discard.</dd>
 
         <dt>How does iCloud sync work?</dt>
-        <dd>If you are signed in to iCloud with iCloud Drive turned on, your graveyards, plot maps, and saved fixes sync between your iPhone and iPad, and the sidebar says when it is in use. If the same graveyard is changed on two devices at once, both versions are kept, and the older one gets “(copy)” after its name. Without iCloud, everything stays on the device. For a backup, you can share a graveyard bundle.</dd>
+        <dd>If you are signed in to iCloud with iCloud Drive turned on, your graveyards, plot maps, and saved fixes sync between your iPhone and iPad, and the sidebar says when it is in use. The layer order, hidden maps, trims, and text are part of the graveyard, so they sync too. If the same graveyard is changed on two devices at once, both versions are kept, and the older one gets “(copy)” after its name. Without iCloud, everything stays on the device. For a backup, you can share a graveyard bundle.</dd>
 
         <dt>How do I share a graveyard?</dt>
-        <dd>Choose Share Graveyard Bundle, in Edit Graveyard, in the ••• menu, or by touching and holding the graveyard in the list. It makes one .zip file with the graveyard and all its plot maps. To open a bundle someone sent you, tap Import Graveyard. Share File Without Images sends only the alignments, and the other device adds each image itself. Saved fixes are never included.</dd>
+        <dd>Choose Share Graveyard Bundle, in Edit Graveyard, in the ••• menu, or by touching and holding the graveyard in the list. It makes one .zip file with the graveyard and all its plot maps, including the layer order, hidden maps, trims, and text. To open a bundle someone sent you, tap Import Graveyard. Share File Without Images sends only the alignments, and the other device adds each image itself. Saved fixes are never included.</dd>
 
         <dt>Small writing on a map looks blurry when I zoom in.</dt>
         <dd>Maps added from a PDF stay sharp at any zoom. If a map was added from a picture, or from a PDF before the app kept the page, it can’t. To fix a PDF map, open the plot map and use Replace Image with the same PDF page. The alignment is kept when the shape is the same.</dd>
