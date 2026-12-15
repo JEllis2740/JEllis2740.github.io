@@ -227,6 +227,20 @@ main.marketing-main {
   margin-top: 0.7rem;
 }
 
+.coming ul {
+  margin: 0.8rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--text);
+}
+
+.coming li + li {
+  margin-top: 0.35rem;
+}
+
+.coming ul + p {
+  margin-top: 0.8rem;
+}
+
 .pricing {
   background: var(--surface);
   border: 1px solid var(--line);
