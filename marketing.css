@@ -62,6 +62,14 @@ body.theme-trail {
   --banner-fade: #4f9a3c;
 }
 
+body.theme-brink {
+  --accent: #7d1a4e;
+  --accent-hover: #541134;
+  --link: #7d1a4e;
+  --wash: #f8eef4;
+  --banner-fade: #32041b;
+}
+
 body.theme-clue {
   --accent: #6e1a28;
   --accent-hover: #4a1018;
@@ -459,6 +467,7 @@ a.app-card:focus-visible {
 .app-card.clue { --card-accent: #6e1a28; }
 .app-card.cartographer { --card-accent: #2e5360; }
 .app-card.trail { --card-accent: #2f6b2a; }
+.app-card.brink { --card-accent: #7d1a4e; }
 
 .home-about {
   padding: 0 0 1rem;
