@@ -55,6 +55,26 @@
       "htmlLang": "cs",
       "hreflang": "cs",
       "name": "Čeština"
+    },
+    "it": {
+      "htmlLang": "it",
+      "hreflang": "it",
+      "name": "Italiano"
+    },
+    "nl": {
+      "htmlLang": "nl",
+      "hreflang": "nl",
+      "name": "Nederlands"
+    },
+    "pl": {
+      "htmlLang": "pl",
+      "hreflang": "pl",
+      "name": "Polski"
+    },
+    "ru": {
+      "htmlLang": "ru",
+      "hreflang": "ru",
+      "name": "Русский"
     }
   },
   "apps": {
@@ -79,6 +99,25 @@
       "languages": [
         "en",
         "es-419"
+      ],
+      "languageNames": {
+        "es-419": "Español (México)"
+      }
+    },
+    "graveyard-cartographer": {
+      "dir": "graveyard-cartographer",
+      "languages": [
+        "en",
+        "es-419",
+        "es",
+        "fr",
+        "de",
+        "pt-br",
+        "it",
+        "nl",
+        "sv",
+        "pl",
+        "ru"
       ],
       "languageNames": {
         "es-419": "Español (México)"
@@ -123,6 +162,18 @@
     },
     "cs": {
       "language": "Jazyk"
+    },
+    "it": {
+      "language": "Lingua"
+    },
+    "nl": {
+      "language": "Taal"
+    },
+    "pl": {
+      "language": "Język"
+    },
+    "ru": {
+      "language": "Язык"
     }
   }
 }
