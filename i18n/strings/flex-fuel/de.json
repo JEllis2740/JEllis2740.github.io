@@ -1,5 +1,5 @@
 {
- "Flex Fuel — Chicken Salad Enterprises": "Flex Fuel — Chicken Salad Enterprises",
+ "Flex Fuel — Pine River Codeworks": "Flex Fuel — Pine River Codeworks",
  "Flex Fuel compares E85 and gasoline by cost per mile, so you can see which fuel is cheaper before you fill up, and shows E85 stations near you on a map. A paid iPhone and iPad app with no ads.": "Flex Fuel vergleicht E85 und Benzin anhand der Kosten pro Meile, damit du vor dem Tanken siehst, welcher Kraftstoff günstiger ist, und zeigt E85-Tankstellen in deiner Nähe auf einer Karte. Eine kostenpflichtige App für iPhone und iPad ohne Werbung.",
  "Know which fuel is cheaper per mile before you fill up.": "Sieh vor dem Tanken, welcher Kraftstoff pro Meile günstiger ist.",
  "Home": "Startseite",
@@ -40,9 +40,9 @@
  "From 5-star reviews on the App Store.": "Aus 5-Sterne-Bewertungen im App Store.",
  "Pricing": "Preis",
  "Flex Fuel is a paid app. It has no advertisements and no in-app purchases.": "Flex Fuel ist eine kostenpflichtige App. Sie enthält keine Werbung und keine In-App-Käufe.",
- "<a href=\"/flex-fuel/support/\">Support</a>\n      <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>\n      <a href=\"/\">Chicken Salad Enterprises</a>": "<a href=\"/flex-fuel/support/\">Support</a>\n      <a href=\"/flex-fuel/privacy/\">Datenschutzerklärung</a>\n      <a href=\"/\">Chicken Salad Enterprises</a>",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises.": "&copy; 2026 James Ellis, handelnd unter dem Namen Chicken Salad Enterprises.",
- "Flex Fuel Support — Chicken Salad Enterprises": "Flex Fuel Support — Chicken Salad Enterprises",
+ "<a href=\"/flex-fuel/support/\">Support</a>\n      <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>\n      <a href=\"/\">Pine River Codeworks</a>": "<a href=\"/flex-fuel/support/\">Support</a>\n      <a href=\"/flex-fuel/privacy/\">Datenschutzerklärung</a>\n      <a href=\"/\">Pine River Codeworks</a>",
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks.": "&copy; 2026 James Ellis, handelnd unter dem Namen Pine River Codeworks.",
+ "Flex Fuel Support — Pine River Codeworks": "Flex Fuel Support — Pine River Codeworks",
  "Help and contact information for the Flex Fuel app.": "Hilfe und Kontaktinformationen für die App Flex Fuel.",
  "Flex Fuel Support": "Flex Fuel Support",
  "Help for the Flex Fuel calculator, plus a way to get in touch.": "Hilfe zum Rechner Flex Fuel und eine Möglichkeit, uns zu kontaktieren.",
@@ -67,12 +67,12 @@
  "Contact": "Kontakt",
  "If you have a question, a problem, or a suggestion, please open an issue. That is the best way to reach us.": "Wenn du eine Frage, ein Problem oder einen Vorschlag hast, erstelle bitte ein Issue. Das ist der beste Weg, uns zu erreichen.",
  "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Open a support issue</a>": "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Support-Issue erstellen</a>",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises. <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis, handelnd unter dem Namen Chicken Salad Enterprises. <a href=\"/flex-fuel/privacy/\">Datenschutzerklärung</a>",
- "Flex Fuel Privacy Policy — Chicken Salad Enterprises": "Datenschutzerklärung für Flex Fuel — Chicken Salad Enterprises",
- "Privacy policy for the Flex Fuel app from Chicken Salad Enterprises.": "Datenschutzerklärung für die App Flex Fuel von Chicken Salad Enterprises.",
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis, handelnd unter dem Namen Pine River Codeworks. <a href=\"/flex-fuel/privacy/\">Datenschutzerklärung</a>",
+ "Flex Fuel Privacy Policy — Pine River Codeworks": "Datenschutzerklärung für Flex Fuel — Pine River Codeworks",
+ "Privacy policy for the Flex Fuel app from Pine River Codeworks.": "Datenschutzerklärung für die App Flex Fuel von Pine River Codeworks.",
  "Flex Fuel Privacy Policy": "Datenschutzerklärung für Flex Fuel",
  "Effective date: December 6, 2026": "Gültig ab: 6. Dezember 2026",
- "This privacy policy describes how the Flex Fuel app handles information. Flex Fuel is published by James Ellis, doing business as Chicken Salad Enterprises.": "Diese Datenschutzerklärung beschreibt, wie die App Flex Fuel mit Informationen umgeht. Flex Fuel wird von James Ellis veröffentlicht, handelnd unter dem Namen Chicken Salad Enterprises.",
+ "This privacy policy describes how the Flex Fuel app handles information. Flex Fuel is published by James Ellis, doing business as Pine River Codeworks.": "Diese Datenschutzerklärung beschreibt, wie die App Flex Fuel mit Informationen umgeht. Flex Fuel wird von James Ellis veröffentlicht, handelnd unter dem Namen Pine River Codeworks.",
  "We do not collect personal data": "Wir erheben keine personenbezogenen Daten",
  "Flex Fuel is a paid app. It has no advertisements, no analytics in the app, no tracking, and no user accounts. The app does not collect personal data and does not send any of your information over the network.": "Flex Fuel ist eine kostenpflichtige App. Sie enthält keine Werbung, keine Analyse in der App, kein Tracking und keine Benutzerkonten. Die App erhebt keine personenbezogenen Daten und sendet keine deiner Informationen über das Netzwerk.",
  "Location": "Standort",
@@ -89,5 +89,5 @@
  "Changes to this policy": "Änderungen dieser Erklärung",
  "If this privacy policy changes, we will post the updated policy on this page with a new effective date. Continued use of the app after a change means you accept the updated policy.": "Wenn sich diese Datenschutzerklärung ändert, veröffentlichen wir die aktualisierte Erklärung auf dieser Seite mit einem neuen Gültigkeitsdatum. Die weitere Nutzung der App nach einer Änderung bedeutet, dass du die aktualisierte Erklärung akzeptierst.",
  "Questions about this policy can be sent through the <a href=\"/flex-fuel/support/#contact\">Flex Fuel support page</a>.": "Fragen zu dieser Erklärung können über die <a href=\"/flex-fuel/support/#contact\">Support-Seite von Flex Fuel</a> gesendet werden.",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises. <a href=\"/flex-fuel/support/\">Support</a>": "&copy; 2026 James Ellis, handelnd unter dem Namen Chicken Salad Enterprises. <a href=\"/flex-fuel/support/\">Support</a>"
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/flex-fuel/support/\">Support</a>": "&copy; 2026 James Ellis, handelnd unter dem Namen Pine River Codeworks. <a href=\"/flex-fuel/support/\">Support</a>"
 }

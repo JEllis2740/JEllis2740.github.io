@@ -15,7 +15,7 @@ PAGES = ["marketing", "support", "privacy"]
 
 KEEP = {
     "width=device-width, initial-scale=1", "website",
-    "Chicken Salad Enterprises", "Flex Fuel", "Ultimate Dice Bag", "Clue Worksheet",
+    "Pine River Codeworks", "Flex Fuel", "Ultimate Dice Bag", "Clue Worksheet",
     "Graveyard Cartographer", "Trail Marker", "Brink Tracker",
 }
 # Review titles, quotes and reviewer names stay as written on the App Store.

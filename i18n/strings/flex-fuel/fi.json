@@ -1,5 +1,5 @@
 {
- "Flex Fuel — Chicken Salad Enterprises": "Flex Fuel — Chicken Salad Enterprises",
+ "Flex Fuel — Pine River Codeworks": "Flex Fuel — Pine River Codeworks",
  "Flex Fuel compares E85 and gasoline by cost per mile, so you can see which fuel is cheaper before you fill up, and shows E85 stations near you on a map. A paid iPhone and iPad app with no ads.": "Flex Fuel vertaa E85:tä ja bensiiniä mailikohtaisen hinnan perusteella, jotta näet ennen tankkausta, kumpi polttoaine on edullisempi, ja näyttää lähelläsi olevat E85-asemat kartalla. Maksullinen iPhone- ja iPad-appi ilman mainoksia.",
  "Know which fuel is cheaper per mile before you fill up.": "Katso ennen tankkausta, kumpi polttoaine on edullisempi mailia kohden.",
  "Home": "Etusivu",
@@ -40,9 +40,9 @@
  "From 5-star reviews on the App Store.": "App Storen 5 tähden arvosteluista.",
  "Pricing": "Hinta",
  "Flex Fuel is a paid app. It has no advertisements and no in-app purchases.": "Flex Fuel on maksullinen appi. Siinä ei ole mainoksia eikä appien sisäisiä ostoksia.",
- "<a href=\"/flex-fuel/support/\">Support</a>\n      <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>\n      <a href=\"/\">Chicken Salad Enterprises</a>": "<a href=\"/flex-fuel/support/\">Tuki</a>\n      <a href=\"/flex-fuel/privacy/\">Tietosuojakäytäntö</a>\n      <a href=\"/\">Chicken Salad Enterprises</a>",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises.": "&copy; 2026 James Ellis, joka toimii nimellä Chicken Salad Enterprises.",
- "Flex Fuel Support — Chicken Salad Enterprises": "Flex Fuel -tuki — Chicken Salad Enterprises",
+ "<a href=\"/flex-fuel/support/\">Support</a>\n      <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>\n      <a href=\"/\">Pine River Codeworks</a>": "<a href=\"/flex-fuel/support/\">Tuki</a>\n      <a href=\"/flex-fuel/privacy/\">Tietosuojakäytäntö</a>\n      <a href=\"/\">Pine River Codeworks</a>",
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks.": "&copy; 2026 James Ellis, joka toimii nimellä Pine River Codeworks.",
+ "Flex Fuel Support — Pine River Codeworks": "Flex Fuel -tuki — Pine River Codeworks",
  "Help and contact information for the Flex Fuel app.": "Flex Fuel -apin ohjeet ja yhteystiedot.",
  "Flex Fuel Support": "Flex Fuel -tuki",
  "Help for the Flex Fuel calculator, plus a way to get in touch.": "Ohjeita Flex Fuel -laskimen käyttöön ja tapa ottaa yhteyttä.",
@@ -67,12 +67,12 @@
  "Contact": "Yhteystiedot",
  "If you have a question, a problem, or a suggestion, please open an issue. That is the best way to reach us.": "Jos sinulla on kysymys, ongelma tai ehdotus, avaa issue (tukipyyntö). Se on paras tapa tavoittaa meidät.",
  "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Open a support issue</a>": "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Avaa tukipyyntö</a>",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises. <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis, joka toimii nimellä Chicken Salad Enterprises. <a href=\"/flex-fuel/privacy/\">Tietosuojakäytäntö</a>",
- "Flex Fuel Privacy Policy — Chicken Salad Enterprises": "Flex Fuelin tietosuojakäytäntö — Chicken Salad Enterprises",
- "Privacy policy for the Flex Fuel app from Chicken Salad Enterprises.": "Chicken Salad Enterprisesin Flex Fuel -apin tietosuojakäytäntö.",
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis, joka toimii nimellä Pine River Codeworks. <a href=\"/flex-fuel/privacy/\">Tietosuojakäytäntö</a>",
+ "Flex Fuel Privacy Policy — Pine River Codeworks": "Flex Fuelin tietosuojakäytäntö — Pine River Codeworks",
+ "Privacy policy for the Flex Fuel app from Pine River Codeworks.": "Pine River Codeworksin Flex Fuel -apin tietosuojakäytäntö.",
  "Flex Fuel Privacy Policy": "Flex Fuelin tietosuojakäytäntö",
  "Effective date: December 6, 2026": "Voimaantulopäivä: 6. joulukuuta 2026",
- "This privacy policy describes how the Flex Fuel app handles information. Flex Fuel is published by James Ellis, doing business as Chicken Salad Enterprises.": "Tämä tietosuojakäytäntö kuvaa, miten Flex Fuel -appi käsittelee tietoja. Flex Fuelin julkaisija on James Ellis, joka toimii nimellä Chicken Salad Enterprises.",
+ "This privacy policy describes how the Flex Fuel app handles information. Flex Fuel is published by James Ellis, doing business as Pine River Codeworks.": "Tämä tietosuojakäytäntö kuvaa, miten Flex Fuel -appi käsittelee tietoja. Flex Fuelin julkaisija on James Ellis, joka toimii nimellä Pine River Codeworks.",
  "We do not collect personal data": "Emme kerää henkilötietoja",
  "Flex Fuel is a paid app. It has no advertisements, no analytics in the app, no tracking, and no user accounts. The app does not collect personal data and does not send any of your information over the network.": "Flex Fuel on maksullinen appi. Siinä ei ole mainoksia, analytiikkaa apissa, seurantaa eikä käyttäjätilejä. Appi ei kerää henkilötietoja eikä lähetä mitään tietojasi verkon kautta.",
  "Location": "Sijainti",
@@ -89,5 +89,5 @@
  "Changes to this policy": "Muutokset tähän käytäntöön",
  "If this privacy policy changes, we will post the updated policy on this page with a new effective date. Continued use of the app after a change means you accept the updated policy.": "Jos tämä tietosuojakäytäntö muuttuu, julkaisemme päivitetyn käytännön tällä sivulla uudella voimaantulopäivällä. Apin käytön jatkaminen muutoksen jälkeen tarkoittaa, että hyväksyt päivitetyn käytännön.",
  "Questions about this policy can be sent through the <a href=\"/flex-fuel/support/#contact\">Flex Fuel support page</a>.": "Tätä käytäntöä koskevat kysymykset voi lähettää <a href=\"/flex-fuel/support/#contact\">Flex Fuelin tukisivun</a> kautta.",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises. <a href=\"/flex-fuel/support/\">Support</a>": "&copy; 2026 James Ellis, joka toimii nimellä Chicken Salad Enterprises. <a href=\"/flex-fuel/support/\">Tuki</a>"
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/flex-fuel/support/\">Support</a>": "&copy; 2026 James Ellis, joka toimii nimellä Pine River Codeworks. <a href=\"/flex-fuel/support/\">Tuki</a>"
 }

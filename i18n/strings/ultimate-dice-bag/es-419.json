@@ -1,5 +1,5 @@
 {
- "Ultimate Dice Bag — Chicken Salad Enterprises": "Ultimate Dice Bag — Chicken Salad Enterprises",
+ "Ultimate Dice Bag — Pine River Codeworks": "Ultimate Dice Bag — Pine River Codeworks",
  "Ultimate Dice Bag is a dice roller for iPhone and iPad, with stock dice, saved bags of presets, Quick Roll, advantage, keep highest or lowest, iCloud sync, custom dice with picture sides, and optional Custom Die Builder and Value Tracker purchases.": "Ultimate Dice Bag es un lanzador de dados para iPhone y iPad, con dados básicos, bolsas guardadas de preajustes, Tirada rápida, ventaja, conservar los mayores o los menores, sincronización con iCloud, dados personalizados con imágenes en los lados y compras opcionales del Creador de dados personalizados y del Registro de valores.",
  "Your dice roller for every game.": "Tu lanzador de dados para todos los juegos.",
  "Home": "Inicio",
@@ -54,9 +54,9 @@
  "Pricing": "Precio",
  "Ultimate Dice Bag is free to download, with a banner ad at the bottom of most screens (it does not appear on the Roll Result screen).": "Ultimate Dice Bag se descarga gratis, con un anuncio en banner en la parte inferior de la mayoría de las pantallas (no aparece en la pantalla Resultado de la tirada).",
  "Optional one-time purchases unlock Custom Die Builder and Value Tracker, and buying either one removes the ads. Remove Ads is coming soon, and it will also remove the ads. Purchases from earlier versions of the app are still honored.": "Las compras opcionales de pago único desbloquean el Creador de dados personalizados y el Registro de valores, y comprar cualquiera de las dos quita los anuncios. Quitar anuncios llegará pronto, y también quitará los anuncios. Las compras de versiones anteriores de la app se siguen respetando.",
- "<a href=\"/ultimate-dice-bag/support/\">Support</a>\n      <a href=\"/ultimate-dice-bag/privacy/\">Privacy Policy</a>\n      <a href=\"/\">Chicken Salad Enterprises</a>": "<a href=\"/ultimate-dice-bag/support/\">Soporte</a>\n      <a href=\"/ultimate-dice-bag/privacy/\">Política de privacidad</a>\n      <a href=\"/\">Chicken Salad Enterprises</a>",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises.": "&copy; 2026 James Ellis, que opera como Chicken Salad Enterprises.",
- "Ultimate Dice Bag Support — Chicken Salad Enterprises": "Soporte de Ultimate Dice Bag — Chicken Salad Enterprises",
+ "<a href=\"/ultimate-dice-bag/support/\">Support</a>\n      <a href=\"/ultimate-dice-bag/privacy/\">Privacy Policy</a>\n      <a href=\"/\">Pine River Codeworks</a>": "<a href=\"/ultimate-dice-bag/support/\">Soporte</a>\n      <a href=\"/ultimate-dice-bag/privacy/\">Política de privacidad</a>\n      <a href=\"/\">Pine River Codeworks</a>",
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks.": "&copy; 2026 James Ellis, que opera como Pine River Codeworks.",
+ "Ultimate Dice Bag Support — Pine River Codeworks": "Soporte de Ultimate Dice Bag — Pine River Codeworks",
  "Help and contact information for the Ultimate Dice Bag app.": "Ayuda e información de contacto para la app Ultimate Dice Bag.",
  "Ultimate Dice Bag Support": "Soporte de Ultimate Dice Bag",
  "Help for the Ultimate Dice Bag dice roller, plus a way to get in touch.": "Ayuda para el lanzador de dados Ultimate Dice Bag y una forma de ponerte en contacto.",
@@ -86,12 +86,12 @@
  "Contact": "Contacto",
  "If you have a question, a problem, or a suggestion, please open an issue. That is the best way to reach us.": "Si tienes una pregunta, un problema o una sugerencia, abre un issue. Esa es la mejor forma de contactarnos.",
  "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Open a support issue</a>": "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Abrir un issue de soporte</a>",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises. <a href=\"/ultimate-dice-bag/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis, que opera como Chicken Salad Enterprises. <a href=\"/ultimate-dice-bag/privacy/\">Política de privacidad</a>",
- "Ultimate Dice Bag Privacy Policy — Chicken Salad Enterprises": "Política de privacidad de Ultimate Dice Bag — Chicken Salad Enterprises",
- "Privacy policy for the Ultimate Dice Bag app from Chicken Salad Enterprises.": "Política de privacidad de la app Ultimate Dice Bag de Chicken Salad Enterprises.",
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/ultimate-dice-bag/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis, que opera como Pine River Codeworks. <a href=\"/ultimate-dice-bag/privacy/\">Política de privacidad</a>",
+ "Ultimate Dice Bag Privacy Policy — Pine River Codeworks": "Política de privacidad de Ultimate Dice Bag — Pine River Codeworks",
+ "Privacy policy for the Ultimate Dice Bag app from Pine River Codeworks.": "Política de privacidad de la app Ultimate Dice Bag de Pine River Codeworks.",
  "Ultimate Dice Bag Privacy Policy": "Política de privacidad de Ultimate Dice Bag",
  "Effective date: December 14, 2026": "Fecha de entrada en vigor: 14 de diciembre de 2026",
- "This privacy policy describes how the Ultimate Dice Bag app handles information. Ultimate Dice Bag is published by James Ellis, doing business as Chicken Salad Enterprises.": "Esta política de privacidad describe cómo trata la información la app Ultimate Dice Bag. Ultimate Dice Bag está publicada por James Ellis, que opera como Chicken Salad Enterprises.",
+ "This privacy policy describes how the Ultimate Dice Bag app handles information. Ultimate Dice Bag is published by James Ellis, doing business as Pine River Codeworks.": "Esta política de privacidad describe cómo trata la información la app Ultimate Dice Bag. Ultimate Dice Bag está publicada por James Ellis, que opera como Pine River Codeworks.",
  "We do not collect personal data": "No recopilamos datos personales",
  "We, the developer, do not collect personal data and do not have user accounts. Ultimate Dice Bag does not send your dice bags, presets, custom dice, or tracker values to us. The app is free and shows banner advertisements provided by Google AdMob, as described below. In-app purchases are processed by Apple, not by us.": "Nosotros, el desarrollador, no recopilamos datos personales y no tenemos cuentas de usuario. Ultimate Dice Bag no nos envía tus bolsas de dados, preajustes, dados personalizados ni valores del registro. La app es gratuita y muestra anuncios en banner proporcionados por Google AdMob, como se describe a continuación. Apple procesa las compras dentro de la app, no nosotros.",
  "Information stored on your device": "Información guardada en tu dispositivo",
@@ -115,5 +115,5 @@
  "Changes to this policy": "Cambios en esta política",
  "If this privacy policy changes, we will post the updated policy on this page with a new effective date. Continued use of the app after a change means you accept the updated policy.": "Si esta política de privacidad cambia, publicaremos la política actualizada en esta página con una nueva fecha de entrada en vigor. El uso continuado de la app después de un cambio significa que aceptas la política actualizada.",
  "Questions about this policy can be sent through the <a href=\"/ultimate-dice-bag/support/#contact\">Ultimate Dice Bag support page</a>.": "Las preguntas sobre esta política pueden enviarse a través de la <a href=\"/ultimate-dice-bag/support/#contact\">página de soporte de Ultimate Dice Bag</a>.",
- "&copy; 2026 James Ellis, doing business as Chicken Salad Enterprises. <a href=\"/ultimate-dice-bag/support/\">Support</a>": "&copy; 2026 James Ellis, que opera como Chicken Salad Enterprises. <a href=\"/ultimate-dice-bag/support/\">Soporte</a>"
+ "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/ultimate-dice-bag/support/\">Support</a>": "&copy; 2026 James Ellis, que opera como Pine River Codeworks. <a href=\"/ultimate-dice-bag/support/\">Soporte</a>"
 }
