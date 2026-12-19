@@ -1,0 +1,41 @@
+{
+  "baseUrl": "https://jellis2740.github.io",
+  "languages": {
+    "en":     { "htmlLang": "en",     "hreflang": "en",     "name": "English" },
+    "es":     { "htmlLang": "es",     "hreflang": "es",     "name": "Español" },
+    "es-419": { "htmlLang": "es-419", "hreflang": "es-419", "name": "Español (Latinoamérica)" },
+    "pt-br":  { "htmlLang": "pt-BR",  "hreflang": "pt-BR",  "name": "Português (Brasil)" },
+    "fr":     { "htmlLang": "fr",     "hreflang": "fr",     "name": "Français" },
+    "sv":     { "htmlLang": "sv",     "hreflang": "sv",     "name": "Svenska" },
+    "fi":     { "htmlLang": "fi",     "hreflang": "fi",     "name": "Suomi" },
+    "de":     { "htmlLang": "de",     "hreflang": "de",     "name": "Deutsch" },
+    "hu":     { "htmlLang": "hu",     "hreflang": "hu",     "name": "Magyar" }
+  },
+  "apps": {
+    "flex-fuel": {
+      "dir": "flex-fuel",
+      "languages": ["en", "es", "es-419", "pt-br", "fr", "sv", "fi", "de", "hu"]
+    },
+    "ultimate-dice-bag": {
+      "dir": "ultimate-dice-bag",
+      "languages": ["en", "es-419"],
+      "languageNames": { "es-419": "Español (México)" }
+    }
+  },
+  "pages": {
+    "marketing": "",
+    "support": "support/",
+    "privacy": "privacy/"
+  },
+  "ui": {
+    "en":     { "language": "Language" },
+    "es":     { "language": "Idioma" },
+    "es-419": { "language": "Idioma" },
+    "pt-br":  { "language": "Idioma" },
+    "fr":     { "language": "Langue" },
+    "sv":     { "language": "Språk" },
+    "fi":     { "language": "Kieli" },
+    "de":     { "language": "Sprache" },
+    "hu":     { "language": "Nyelv" }
+  }
+}
