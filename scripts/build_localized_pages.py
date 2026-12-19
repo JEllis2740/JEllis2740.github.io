@@ -96,6 +96,7 @@ def build_page(cfg, app_name, app, lang, page, page_sub, errors):
     html, n = re.subn(r'<html lang="[^"]*">', f'<html lang="{L["htmlLang"]}">', html, count=1)
     assert n == 1
     html = localize_links(html, app["dir"], lang)
+    html = localize_screenshots(html, app_name, lang, page, errors)
 
     url = cfg["baseUrl"] + page_path(app["dir"], lang, page_sub)
     if lang != "en":
@@ -106,6 +107,45 @@ def build_page(cfg, app_name, app, lang, page, page_sub, errors):
     html = html.replace("</head>", hreflang_block(cfg, app, page_sub) + '  <link rel="stylesheet" href="/i18n/lang-switch.css">\n</head>', 1)
     html, n = re.subn(r"</header>\n", lambda m: "</header>\n" + switcher_block(cfg, app, lang, page_sub), html, count=1)
     assert n == 1
+    return html
+
+
+# Localized marketing screenshots. Each non-English marketing page shows that
+# language's own promo screenshots where a localized capture exists. Keys are the
+# English asset stems; values map a language folder to its localized stem under
+# /assets/screenshots/. Languages or screens not listed keep the English image
+# (no localized capture exists for them yet).
+LOCALIZED_SHOTS = {
+    "flex-fuel": {
+        "flex-fuel-iphone": {l: f"flex-fuel-iphone-{l}" for l in ["es", "es-419", "pt-br", "fr", "sv", "fi", "de", "hu", "th", "cs"]},
+        "flex-fuel-ipad": {l: f"flex-fuel-ipad-{l}" for l in ["es", "es-419", "pt-br", "fr", "sv", "fi", "de", "hu", "th", "cs"]},
+        "flex-fuel-e85-iphone": {l: f"flex-fuel-e85-iphone-{l}" for l in ["th", "cs"]},
+        "flex-fuel-e85-ipad": {l: f"flex-fuel-e85-ipad-{l}" for l in ["th", "cs"]},
+    },
+    "ultimate-dice-bag": {
+        stem: {"es-419": f"{stem}-es-419"}
+        for stem in ["dice-home", "dice-characters", "dice-custom", "dice-tracker", "dice-ipad-bags", "dice-ipad-keep"]
+    },
+}
+
+
+def localize_screenshots(html, app_name, lang, page, errors):
+    if lang == "en" or page != "marketing":
+        return html
+    for stem, per_lang in LOCALIZED_SHOTS.get(app_name, {}).items():
+        new = per_lang.get(lang)
+        if not new:
+            continue
+        for ext in ("jpg", "webp"):
+            old_ref = f"/assets/screenshots/{stem}.{ext}"
+            new_ref = f"/assets/screenshots/{new}.{ext}"
+            if not (ROOT / new_ref.lstrip("/")).exists():
+                errors.append(f"{app_name}/{lang}/{page}: localized screenshot missing: {new_ref}")
+                continue
+            if old_ref not in html:
+                errors.append(f"{app_name}/{lang}/{page}: expected screenshot reference not found: {old_ref}")
+                continue
+            html = html.replace(old_ref, new_ref)
     return html
 
 
