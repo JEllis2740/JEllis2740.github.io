@@ -708,3 +708,44 @@ article.app-card .card-meta .more:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* Home hero logo */
+.home-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem 3rem;
+}
+
+.home-hero-logo {
+  display: block;
+}
+
+.home-hero-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 760px) {
+  .home-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+    gap: 1.25rem;
+  }
+
+  .home-hero-logo {
+    width: min(320px, 80vw);
+  }
+
+  .home-hero-copy .lede {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-hero h1 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

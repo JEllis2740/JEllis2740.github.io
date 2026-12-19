@@ -192,3 +192,17 @@ footer.site p {
     gap: 0.25rem;
   }
 }
+
+/* Brand mark in the site header */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.brand-mark {
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex: none;
+}
