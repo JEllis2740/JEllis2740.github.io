@@ -65,8 +65,8 @@
   "What happens if I delete the app?": "จะเกิดอะไรขึ้นหากฉันลบแอป?",
   "Deleting the app also deletes the data stored on your device, including saved vehicles and remembered MPG values.": "การลบแอปจะลบข้อมูลที่เก็บไว้บนอุปกรณ์ของคุณด้วย รวมถึงรถยนต์ที่บันทึกไว้และอัตราสิ้นเปลืองที่จดจำไว้",
   "Contact": "ติดต่อเรา",
-  "If you have a question, a problem, or a suggestion, please open an issue. That is the best way to reach us.": "หากคุณมีคำถาม ปัญหา หรือข้อเสนอแนะ กรุณาเปิด Issue ซึ่ง เป็นช่องทางที่สะดวกที่สุดในการติดต่อเรา",
-  "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Open a support issue</a>": "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">เปิดคำร้องขอความช่วยเหลือ</a>",
+  "If you have a question, a problem, or a suggestion, email us at <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a>. That is the best way to reach us.": "หากคุณมีคำถาม ปัญหา หรือข้อเสนอแนะ กรุณาส่งอีเมลถึงเราที่ <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a> ซึ่งเป็นช่องทางที่สะดวกที่สุดในการติดต่อเรา",
+  "<a class=\"btn\" href=\"mailto:support@pinerivercodeworks.com\">Email support</a>": "<a class=\"btn\" href=\"mailto:support@pinerivercodeworks.com\">ส่งอีเมลถึงฝ่ายสนับสนุน</a>",
   "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis ในนาม Pine River Codeworks <a href=\"/flex-fuel/privacy/\">นโยบายความเป็นส่วนตัว</a>",
   "Flex Fuel Privacy Policy — Pine River Codeworks": "นโยบายความเป็นส่วนตัวของ Flex Fuel — Pine River Codeworks",
   "Privacy policy for the Flex Fuel app from Pine River Codeworks.": "นโยบายความเป็นส่วนตัวสำหรับแอป Flex Fuel โดย Pine River Codeworks",
@@ -88,6 +88,6 @@
   "Flex Fuel does not collect personal data from anyone, including children. We do not knowingly collect personal information from children under 13. Because the app does not collect personal data, no additional steps are required to use it.": "Flex Fuel ไม่เก็บข้อมูลส่วนบุคคลจากผู้ใดรวมถึงเด็ก เราไม่เจตนาเก็บข้อมูลส่วนบุคคลจากเด็กอายุต่ำกว่า 13 ปี เนื่องจากแอปไม่เก็บข้อมูลส่วนบุคคล จึงไม่ต้องดำเนินการเพิ่มเติมใดๆ ในการใช้งาน",
   "Changes to this policy": "การเปลี่ยนแปลงนโยบายนี้",
   "If this privacy policy changes, we will post the updated policy on this page with a new effective date. Continued use of the app after a change means you accept the updated policy.": "หากนโยบายความเป็นส่วนตัวนี้มีการเปลี่ยนแปลง เราจะเผยแพร่นโยบายฉบับอัปเดตบนหน้านี้พร้อมวันที่มีผลบังคับใช้ใหม่ การใช้งานแอปต่อไปหลังจากมีการเปลี่ยนแปลงถือว่าคุณยอมรับนโยบายฉบับอัปเดต",
-  "Questions about this policy can be sent through the <a href=\"/flex-fuel/support/#contact\">Flex Fuel support page</a>.": "สามารถส่งคำถามเกี่ยวกับนโยบายนี้ได้ทาง <a href=\"/flex-fuel/support/#contact\">หน้าฝ่ายสนับสนุน Flex Fuel</a>",
+  "Questions about this policy can be sent to <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a> or through the <a href=\"/flex-fuel/support/#contact\">Flex Fuel support page</a>.": "สามารถส่งคำถามเกี่ยวกับนโยบายนี้ไปที่ <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a> หรือทาง <a href=\"/flex-fuel/support/#contact\">หน้าฝ่ายสนับสนุน Flex Fuel</a>",
   "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/flex-fuel/support/\">Support</a>": "&copy; 2026 James Ellis ในนาม Pine River Codeworks <a href=\"/flex-fuel/support/\">ฝ่ายสนับสนุน</a>"
 }
