@@ -75,6 +75,42 @@
       "htmlLang": "ru",
       "hreflang": "ru",
       "name": "Русский"
+    },
+    "he": {
+      "htmlLang": "he",
+      "hreflang": "he",
+      "name": "עברית",
+      "dir": "rtl"
+    },
+    "ja": {
+      "htmlLang": "ja",
+      "hreflang": "ja",
+      "name": "日本語"
+    },
+    "nb": {
+      "htmlLang": "nb",
+      "hreflang": "nb",
+      "name": "Norsk"
+    },
+    "da": {
+      "htmlLang": "da",
+      "hreflang": "da",
+      "name": "Dansk"
+    },
+    "uk": {
+      "htmlLang": "uk",
+      "hreflang": "uk",
+      "name": "Українська"
+    },
+    "zh-hant": {
+      "htmlLang": "zh-Hant",
+      "hreflang": "zh-Hant",
+      "name": "繁體中文"
+    },
+    "zh-hans": {
+      "htmlLang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "name": "简体中文"
     }
   },
   "apps": {
@@ -117,7 +153,16 @@
         "nl",
         "sv",
         "pl",
-        "ru"
+        "ru",
+        "he",
+        "ja",
+        "nb",
+        "da",
+        "fi",
+        "cs",
+        "uk",
+        "zh-hant",
+        "zh-hans"
       ],
       "languageNames": {
         "es-419": "Español (México)"
@@ -174,6 +219,27 @@
     },
     "ru": {
       "language": "Язык"
+    },
+    "he": {
+      "language": "שפה"
+    },
+    "ja": {
+      "language": "言語"
+    },
+    "nb": {
+      "language": "Språk"
+    },
+    "da": {
+      "language": "Sprog"
+    },
+    "uk": {
+      "language": "Мова"
+    },
+    "zh-hant": {
+      "language": "語言"
+    },
+    "zh-hans": {
+      "language": "语言"
     }
   }
 }

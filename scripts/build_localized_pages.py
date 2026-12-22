@@ -93,7 +93,8 @@ def build_page(cfg, app_name, app, lang, page, page_sub, errors):
 
     html = PLACEHOLDER.sub(repl, tpl)
     L = cfg["languages"][lang]
-    html, n = re.subn(r'<html lang="[^"]*">', f'<html lang="{L["htmlLang"]}">', html, count=1)
+    dir_attr = f' dir="{L["dir"]}"' if L.get("dir") else ""
+    html, n = re.subn(r'<html lang="[^"]*">', f'<html lang="{L["htmlLang"]}"{dir_attr}>', html, count=1)
     assert n == 1
     html = localize_links(html, app["dir"], lang)
     html = localize_screenshots(html, app_name, lang, page, errors)
