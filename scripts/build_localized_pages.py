@@ -97,6 +97,7 @@ def build_page(cfg, app_name, app, lang, page, page_sub, errors):
     assert n == 1
     html = localize_links(html, app["dir"], lang)
     html = localize_screenshots(html, app_name, lang, page, errors)
+    html = drop_flex_fuel_map_section(html, app_name, lang, page, errors)
 
     url = cfg["baseUrl"] + page_path(app["dir"], lang, page_sub)
     if lang != "en":
@@ -119,8 +120,6 @@ LOCALIZED_SHOTS = {
     "flex-fuel": {
         "flex-fuel-iphone": {l: f"flex-fuel-iphone-{l}" for l in ["es", "es-419", "pt-br", "fr", "sv", "fi", "de", "hu", "th", "cs"]},
         "flex-fuel-ipad": {l: f"flex-fuel-ipad-{l}" for l in ["es", "es-419", "pt-br", "fr", "sv", "fi", "de", "hu", "th", "cs"]},
-        "flex-fuel-e85-iphone": {l: f"flex-fuel-e85-iphone-{l}" for l in ["th", "cs"]},
-        "flex-fuel-e85-ipad": {l: f"flex-fuel-e85-ipad-{l}" for l in ["th", "cs"]},
     },
     "ultimate-dice-bag": {
         stem: {"es-419": f"{stem}-es-419"}
@@ -146,6 +145,24 @@ def localize_screenshots(html, app_name, lang, page, errors):
                 errors.append(f"{app_name}/{lang}/{page}: expected screenshot reference not found: {old_ref}")
                 continue
             html = html.replace(old_ref, new_ref)
+    return html
+
+
+# Flex Fuel's Find E85 Nearby (map) section is shown on the English marketing page
+# only. Every non-English Flex Fuel marketing page drops that whole section (the
+# "New in version 2.1: Find E85 Nearby" text and the two E85 Nearby screenshots).
+FLEX_FUEL_MAP_SECTION = re.compile(
+    r'\n    <section class="section">\n      <div class="coming">.*?</section>\n',
+    re.S,
+)
+
+
+def drop_flex_fuel_map_section(html, app_name, lang, page, errors):
+    if app_name != "flex-fuel" or page != "marketing" or lang == "en":
+        return html
+    html, n = FLEX_FUEL_MAP_SECTION.subn("", html, count=1)
+    if n != 1 or "flex-fuel-e85-" in html or 'class="coming"' in html:
+        errors.append(f"{app_name}/{lang}/{page}: could not remove the Find E85 Nearby section")
     return html
 
 
