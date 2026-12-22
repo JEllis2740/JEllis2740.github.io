@@ -167,8 +167,8 @@
  "Does the app have ads or in-app purchases?": "L’app ha pubblicità o acquisti in-app?",
  "No. Graveyard Cartographer has no ads and no in-app purchases.": "No. Graveyard Cartographer non ha pubblicità né acquisti in-app.",
  "Contact": "Contatti",
- "If you have a question, a problem, or a suggestion, please open an issue. That is the best way to reach us.": "Se hai una domanda, un problema o un suggerimento, apri una issue. È il modo migliore per raggiungerci.",
- "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Open a support issue</a>": "<a class=\"btn\" href=\"https://github.com/JEllis2740/JEllis2740.github.io/issues/new\">Apri una issue di supporto</a>",
+ "If you have a question, a problem, or a suggestion, email us at <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a>. That is the best way to reach us.": "Se hai una domanda, un problema o un suggerimento, scrivici a <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a>. È il modo migliore per raggiungerci.",
+ "<a class=\"btn\" href=\"mailto:support@pinerivercodeworks.com\">Email support</a>": "<a class=\"btn\" href=\"mailto:support@pinerivercodeworks.com\">Invia un’e-mail al supporto</a>",
  "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/graveyard-cartographer/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis, che opera come Pine River Codeworks. <a href=\"/graveyard-cartographer/privacy/\">Informativa sulla privacy</a>",
  "Graveyard Cartographer Privacy Policy — Pine River Codeworks": "Informativa sulla privacy di Graveyard Cartographer — Pine River Codeworks",
  "Privacy policy for the Graveyard Cartographer app from Pine River Codeworks.": "Informativa sulla privacy dell’app Graveyard Cartographer di Pine River Codeworks.",
@@ -204,6 +204,6 @@
  "Graveyard Cartographer is not directed at children under 13. We do not knowingly collect personal information from children under 13, or from anyone.": "Graveyard Cartographer non è rivolta ai minori di 13 anni. Non raccogliamo consapevolmente informazioni personali da minori di 13 anni, né da chiunque altro.",
  "Changes to this policy": "Modifiche a questa informativa",
  "If this privacy policy changes, we will post the updated policy on this page with a new effective date. Continued use of the app after a change means you accept the updated policy.": "Se questa informativa sulla privacy cambia, pubblicheremo l’informativa aggiornata su questa pagina con una nuova data di entrata in vigore. L’uso continuato dell’app dopo una modifica significa che accetti l’informativa aggiornata.",
- "Questions about this policy can be sent through the <a href=\"/graveyard-cartographer/support/#contact\">Graveyard Cartographer support page</a>.": "Le domande su questa informativa possono essere inviate tramite la <a href=\"/graveyard-cartographer/support/#contact\">pagina di supporto di Graveyard Cartographer</a>.",
+ "Questions about this policy can be sent to <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a> or through the <a href=\"/graveyard-cartographer/support/#contact\">Graveyard Cartographer support page</a>.": "Le domande su questa informativa possono essere inviate a <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a> o tramite la <a href=\"/graveyard-cartographer/support/#contact\">pagina di supporto di Graveyard Cartographer</a>.",
  "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/graveyard-cartographer/support/\">Support</a>": "&copy; 2026 James Ellis, che opera come Pine River Codeworks. <a href=\"/graveyard-cartographer/support/\">Supporto</a>"
 }
