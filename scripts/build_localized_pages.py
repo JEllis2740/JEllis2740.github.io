@@ -36,7 +36,7 @@ def page_path(app_dir, lang, page_sub):
 
 
 def hreflang_block(cfg, app, page_sub):
-    base = cfg["baseUrl"]
+    base = app.get("baseUrl", cfg["baseUrl"])
     lines = []
     for lang in app["languages"]:
         L = cfg["languages"][lang]
@@ -100,7 +100,7 @@ def build_page(cfg, app_name, app, lang, page, page_sub, errors):
     html = localize_screenshots(html, app_name, lang, page, errors)
     html = drop_flex_fuel_map_section(html, app_name, lang, page, errors)
 
-    url = cfg["baseUrl"] + page_path(app["dir"], lang, page_sub)
+    url = app.get("baseUrl", cfg["baseUrl"]) + page_path(app["dir"], lang, page_sub)
     if lang != "en":
         html = re.sub(r'(<link rel="canonical" href=")[^"]*(">)', lambda m: m.group(1) + url + m.group(2), html)
         html = re.sub(r'(<meta property="og:url" content=")[^"]*(">)', lambda m: m.group(1) + url + m.group(2), html)
@@ -170,10 +170,13 @@ def drop_flex_fuel_map_section(html, app_name, lang, page, errors):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--app", action="append", help="only build this app (repeatable)")
     args = ap.parse_args()
     cfg = load_json(I18N / "config.json")
     errors, written, stale = [], [], []
     for app_name, app in cfg["apps"].items():
+        if args.app and app_name not in args.app:
+            continue
         for lang in app["languages"]:
             for page, sub in cfg["pages"].items():
                 html = build_page(cfg, app_name, app, lang, page, sub, errors)

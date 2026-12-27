@@ -8,7 +8,6 @@ from urllib.parse import urlparse, unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 cfg = json.loads((ROOT / "i18n" / "config.json").read_text(encoding="utf-8"))
-BASE = cfg["baseUrl"]
 
 class Links(HTMLParser):
     def __init__(self):
@@ -35,7 +34,7 @@ class Links(HTMLParser):
         if tag == "nav":
             self.in_switch = False
 
-def resolve(ref, page_file):
+def resolve(ref, page_file, BASE):
     if ref.startswith(("http://", "https://", "mailto:")):
         u = urlparse(ref)
         if not ref.startswith(BASE):
@@ -60,6 +59,7 @@ ENGLISH_LABELS = ["Privacy Policy", "Support</a>", ">Home<", "Open a support iss
 errors = []
 checked = 0
 for app_name, app in cfg["apps"].items():
+    BASE = app.get("baseUrl", cfg["baseUrl"])
     expected_alts = [cfg["languages"][l]["hreflang"] for l in app["languages"]] + ["x-default"]
     for lang in app["languages"]:
         for page, sub in cfg["pages"].items():
@@ -84,10 +84,10 @@ for app_name, app in cfg["apps"].items():
                 want = BASE + f"/{app['dir']}/" + ("" if want_lang == "en" else f"{want_lang}/") + sub
                 if href != want:
                     errors.append(f"{tag}: hreflang {h} -> {href}, expected {want}")
-            if "{{t:" in html or "{{{" in html or "TODO" in html or "TBD" in html or "lorem" in html.lower():
+            if "{{t:" in html or "{{{" in html or "TODO" in html or "TBD" in html or re.search(r"\blorem\b", html, re.I):
                 errors.append(f"{tag}: leftover placeholder token")
             for ref in p.refs:
-                target = resolve(ref, f)
+                target = resolve(ref, f, BASE)
                 if target is not None and not target.exists():
                     errors.append(f"{tag}: broken internal reference {ref}")
             # switcher: one link per language, same page type
@@ -101,7 +101,7 @@ for app_name, app in cfg["apps"].items():
                         errors.append(f"{tag}: link to English app page {ref}")
                 body = re.sub(r"<nav class=\"lang-switch\".*?</nav>", "", html, flags=re.S)
                 body = re.sub(r"<blockquote>.*?</blockquote>", "", body, flags=re.S)
-                allowed = {"fr": ["Contact</h2>"], "sv": ["Support</a>"], "de": ["Support</a>"], "da": ["Support</a>"], "nl": ["Contact</h2>"]}.get(lang, [])
+                allowed = {"fr": ["Contact</h2>"], "sv": ["Support</a>"], "de": ["Support</a>"], "da": ["Support</a>"], "nl": ["Contact</h2>"], "ro": ["Contact</h2>"]}.get(lang, [])
                 for lab in ENGLISH_LABELS:
                     if lab in body and lab not in allowed:
                         errors.append(f"{tag}: leftover English label {lab!r}")
