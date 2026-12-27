@@ -1,0 +1,1613 @@
+{
+  "dataset": "garden-crop-timings-varieties",
+  "version": "2.1.0",
+  "description": "Specific varieties linked to crops in data/crops.json by cropId. Days-to-maturity basis is recorded per variety in daysToMaturityBasis.",
+  "varieties": [
+    {
+      "id": "tomato-roma",
+      "cropId": "tomato",
+      "name": "Roma",
+      "seller": "Burpee",
+      "type": "Paste/sauce tomato; heirloom (open-pollinated); determinate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 70,
+          "max": 70,
+          "avg": 70
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 70. Burpee counts days to maturity for indoor-started crops such as tomatoes from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee lists it as heirloom and determinate, sow method indoor. No variety-specific germination days published, so germinationDays is null (see crop-level tomato).",
+      "sources": [
+        "burpee-roma-tomato",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-rutgers",
+      "cropId": "tomato",
+      "name": "Rutgers",
+      "seller": "Burpee",
+      "type": "Slicer; heirloom (open-pollinated); introduced 1934; tall vines",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 74,
+          "max": 74,
+          "avg": 74
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 74, counted from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee describes tall vines and Fusarium resistance; it does not state determinate or indeterminate on the product page. No variety-specific germination days published, so germinationDays is null (see crop-level tomato).",
+      "sources": [
+        "burpee-rutgers-tomato",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-serrano",
+      "cropId": "pepper",
+      "name": "Serrano Chili",
+      "seller": "Burpee",
+      "type": "Hot pepper; heirloom (open-pollinated)",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 75,
+          "max": 75,
+          "avg": 75
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": {
+        "min": 10000,
+        "max": 10000
+      },
+      "notes": "Burpee lists Days to Maturity 75 and states: \"Days to maturity are from time plants are set in garden. For transplants add 8-10 weeks.\" Stored under fromTransplant. Single catalog number stored as min=max=avg. Heat: Burpee says mature red fruits are \"about 10,000 Scovilles\", stored as min=max=10000; green fruits are picked earlier and are milder. No variety-specific germination days published, so germinationDays is null (see crop-level pepper).",
+      "sources": [
+        "burpee-serrano-pepper",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "sweet-corn-kandy-korn",
+      "cropId": "sweet-corn",
+      "name": "Kandy Korn (SE)",
+      "seller": "Burpee",
+      "type": "Sugary enhancer (se) sweet corn; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 89,
+          "max": 89,
+          "avg": 89
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 89 and says to harvest \"just 89 days after planting\"; sow method outdoor (direct sown), so it is stored under fromSeed. Single catalog number stored as min=max=avg. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves, which is slightly later than the sowing date. No variety-specific germination days published by Burpee, so germinationDays is null (see crop-level sweet corn).",
+      "sources": [
+        "burpee-kandy-korn",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "cucumber-garden-sweet-burpless",
+      "cropId": "cucumber",
+      "name": "Garden Sweet Burpless Hybrid",
+      "seller": "Burpee",
+      "type": "Burpless slicing cucumber; F1 hybrid; gynoecious",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 55,
+          "max": 55,
+          "avg": 55
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee's current burpless hybrid cucumber is sold as \"Garden Sweet Burpless Hybrid\" (item 50885A). Burpee also sells \"Burpless Beauty\" (60 days), which is a different variety. No current Burpee product named exactly \"Burpless Hybrid\" or \"Burpless #26\" was found. Days to Maturity 55, also 55 in Burpee's cucumber reference chart; sow method direct/outdoor, so stored under fromSeed. Single catalog number stored as min=max=avg. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. No variety-specific germination days published, so germinationDays is null (see crop-level cucumber).",
+      "sources": [
+        "burpee-garden-sweet-burpless",
+        "burpee-cucumber-chart",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-early-girl",
+      "cropId": "tomato",
+      "name": "Early Girl",
+      "seller": "Burpee",
+      "type": "Slicing tomato; F1 hybrid; indeterminate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 59,
+          "max": 59,
+          "avg": 59
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 59. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-early-girl",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-better-boy",
+      "cropId": "tomato",
+      "name": "Better Boy",
+      "seller": "Burpee",
+      "type": "Slicing tomato; F1 hybrid; indeterminate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 72,
+          "max": 72,
+          "avg": 72
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 72. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-better-boy",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-celebrity",
+      "cropId": "tomato",
+      "name": "Celebrity",
+      "seller": "Burpee",
+      "type": "Slicing tomato; F1 hybrid; determinate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 70,
+          "max": 70,
+          "avg": 70
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 70. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-celebrity",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-sungold",
+      "cropId": "tomato",
+      "name": "Sungold",
+      "seller": "Burpee",
+      "type": "Cherry tomato; F1 hybrid; indeterminate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 65,
+          "max": 65,
+          "avg": 65
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 65. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee lists the product as Sungold. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-sungold",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-brandywine-pink",
+      "cropId": "tomato",
+      "name": "Brandywine Pink",
+      "seller": "Burpee",
+      "type": "Beefsteak-type tomato; heirloom; indeterminate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 85,
+          "max": 85,
+          "avg": 85
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 85. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee sells Brandywine Pink; a Brandywine Red is also sold separately. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-brandywine-pink",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-cherokee-purple",
+      "cropId": "tomato",
+      "name": "Cherokee Purple",
+      "seller": "Burpee",
+      "type": "Slicing tomato; heirloom; indeterminate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 85,
+          "max": 85,
+          "avg": 85
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 85. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-cherokee-purple",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-san-marzano",
+      "cropId": "tomato",
+      "name": "San Marzano",
+      "seller": "Territorial Seed",
+      "type": "Paste/sauce tomato; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 78,
+          "max": 78,
+          "avg": 78
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Territorial Seed lists Days to Maturity 78. Single catalog number stored as min=max=avg. Burpee's San Marzano page did not list days to maturity, so Territorial Seed Company is used. Territorial states days to maturity are calculated from the date of transplant. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "territorial-san-marzano"
+      ]
+    },
+    {
+      "id": "tomato-big-beef",
+      "cropId": "tomato",
+      "name": "Big Beef",
+      "seller": "Johnny's Selected Seeds",
+      "type": "Beefsteak tomato; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 70,
+          "max": 70,
+          "avg": 70
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Johnny's Selected Seeds lists Days to Maturity 70. Single catalog number stored as min=max=avg. Johnny's states days to maturity for this tomato are from transplants. Not found as a current Burpee seed product. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "jss-big-beef"
+      ]
+    },
+    {
+      "id": "tomato-super-sweet-100",
+      "cropId": "tomato",
+      "name": "Super Sweet 100",
+      "seller": "Burpee",
+      "type": "Cherry tomato; F1 hybrid; indeterminate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 70,
+          "max": 70,
+          "avg": 70
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 70. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee sells this as Super Sweet 100, the current form of Sweet 100. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-super-sweet-100",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "tomato-juliet",
+      "cropId": "tomato",
+      "name": "Juliet",
+      "seller": "Johnny's Selected Seeds",
+      "type": "Grape/paste tomato; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 60,
+          "max": 60,
+          "avg": 60
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Johnny's Selected Seeds lists Days to Maturity 60. Single catalog number stored as min=max=avg. Johnny's states days to maturity for transplanted crops are counted from the transplant date. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "jss-juliet"
+      ]
+    },
+    {
+      "id": "tomato-beefsteak",
+      "cropId": "tomato",
+      "name": "Beefsteak Organic",
+      "seller": "Burpee",
+      "type": "Beefsteak tomato; heirloom; indeterminate",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 80,
+          "max": 80,
+          "avg": 80
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 80. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee's product name is Beefsteak Organic. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-beefsteak",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-california-wonder",
+      "cropId": "pepper",
+      "name": "California Wonder",
+      "seller": "Burpee",
+      "type": "Sweet bell pepper; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 75,
+          "max": 75,
+          "avg": 75
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 75. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-california-wonder",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-jalapeno-early",
+      "cropId": "pepper",
+      "name": "Jalapeño Early",
+      "seller": "Burpee",
+      "type": "Hot pepper; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 72,
+          "max": 72,
+          "avg": 72
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 72. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee's jalapeño product is named Jalapeño Early. No Scoville figure was recorded. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-jalapeno-early",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-cayenne",
+      "cropId": "pepper",
+      "name": "Cayenne",
+      "seller": "Burpee",
+      "type": "Hot pepper; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 55,
+          "max": 55,
+          "avg": 55
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 55. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee lists 55 days, which is short compared with other peppers; recorded as published. No Scoville figure was recorded. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-cayenne",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-habanero",
+      "cropId": "pepper",
+      "name": "Habanero",
+      "seller": "Burpee",
+      "type": "Hot pepper; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 95,
+          "max": 95,
+          "avg": 95
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 95. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. No Scoville figure was recorded. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-habanero",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-anaheim",
+      "cropId": "pepper",
+      "name": "Anaheim Chili",
+      "seller": "Burpee",
+      "type": "Mild hot pepper; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 80,
+          "max": 80,
+          "avg": 80
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 80. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-anaheim",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-poblano-ancho",
+      "cropId": "pepper",
+      "name": "Poblano (Ancho)",
+      "seller": "Burpee",
+      "type": "Hot pepper; poblano when fresh, ancho when dried",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 65,
+          "max": 65,
+          "avg": 65
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 65. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-poblano-ancho",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-sweet-banana",
+      "cropId": "pepper",
+      "name": "Sweet Banana",
+      "seller": "Burpee",
+      "type": "Sweet banana pepper; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 72,
+          "max": 72,
+          "avg": 72
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 72. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee's banana pepper product is Sweet Banana. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-sweet-banana",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pepper-bell-boy",
+      "cropId": "pepper",
+      "name": "Bell Boy",
+      "seller": "Reimer Seeds",
+      "type": "Sweet bell pepper; F1 hybrid; 1967 All-America Selections winner",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 70,
+          "max": 72,
+          "avg": 71
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Reimer Seeds lists 70 days and the Cornell Vegetable Varieties for Gardeners database lists 72 days, stored as the range 70-72 (avg 71, the rounded midpoint). Neither source states whether days to maturity are counted from seed or from transplant, so the basis is unstated; stored under fromTransplant because pepper catalogs normally count from transplant (as Burpee states for its peppers). Not carried by Burpee, Baker Creek, Johnny's, Territorial, Botanical Interests, or Jung. Reimer's live page returned 403 to automated fetches and was read from a Wayback Machine snapshot (Jan 12, 2026). No variety-specific germination days published, so germinationDays is null (see crop-level pepper).",
+      "sources": [
+        "reimer-bell-boy-pepper-seeds",
+        "cornell-bell-boy-peppers-vegetable-varieties",
+        "sea-spring-bell-boy-sweet-pepper"
+      ]
+    },
+    {
+      "id": "cucumber-straight-eight",
+      "cropId": "cucumber",
+      "name": "Straight Eight",
+      "seller": "Burpee",
+      "type": "Slicing cucumber; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 58,
+          "max": 58,
+          "avg": 58
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 58. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-straight-eight",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "cucumber-marketmore-76",
+      "cropId": "cucumber",
+      "name": "Marketmore 76",
+      "seller": "Johnny's Selected Seeds",
+      "type": "Slicing cucumber; organic",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 39,
+          "max": 39,
+          "avg": 39
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Johnny's Selected Seeds lists Days to Maturity 39. Single catalog number stored as min=max=avg. Johnny's lists 39 days and states days to maturity are from transplanting. Baker Creek lists Marketmore 76 at 60-75 days, a large disagreement, likely because Baker Creek counts from seed. Baker Creek range noted, not merged. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "jss-marketmore-76",
+        "baker-creek-marketmore-76"
+      ]
+    },
+    {
+      "id": "cucumber-boston-pickling",
+      "cropId": "cucumber",
+      "name": "Boston Pickling",
+      "seller": "Baker Creek Heirloom Seeds",
+      "type": "Pickling cucumber; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 60,
+          "max": 60,
+          "avg": 60
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Baker Creek Heirloom Seeds lists Days to Maturity 60. Single catalog number stored as min=max=avg. Baker Creek lists 60 days and does not state the counting basis on the product summary; stored under fromSeed because cucumbers are usually direct sown. Basis uncertain. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "baker-creek-boston-pickling"
+      ]
+    },
+    {
+      "id": "cucumber-lemon",
+      "cropId": "cucumber",
+      "name": "Lemon",
+      "seller": "Burpee",
+      "type": "Lemon cucumber",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 65,
+          "max": 65,
+          "avg": 65
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 65. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-lemon",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "summer-squash-black-beauty",
+      "cropId": "summer-squash",
+      "name": "Black Beauty",
+      "seller": "Burpee",
+      "type": "Zucchini; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 50,
+          "max": 50,
+          "avg": 50
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 50. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-black-beauty",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "winter-squash-waltham-butternut",
+      "cropId": "winter-squash",
+      "name": "Waltham Butternut",
+      "seller": "Burpee",
+      "type": "Butternut winter squash; organic",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 85,
+          "max": 85,
+          "avg": 85
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 85. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-waltham-butternut",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pumpkin-connecticut-field",
+      "cropId": "pumpkin",
+      "name": "Connecticut Field",
+      "seller": "Burpee",
+      "type": "Jack-o'-lantern pumpkin; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 120,
+          "max": 120,
+          "avg": 120
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 120. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-connecticut-field",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pumpkin-howden",
+      "cropId": "pumpkin",
+      "name": "Howden",
+      "seller": "Johnny's Selected Seeds",
+      "type": "Jack-o'-lantern pumpkin; organic",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 115,
+          "max": 115,
+          "avg": 115
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Johnny's Selected Seeds lists Days to Maturity 115. Single catalog number stored as min=max=avg. Johnny's states days to maturity are from the date of direct seeding. Johnny's transplanting note: sow 2-3 seeds per 2-inch container or plug flat about 3 weeks before transplanting. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "jss-howden"
+      ]
+    },
+    {
+      "id": "pumpkin-jack-be-little",
+      "cropId": "pumpkin",
+      "name": "Jack Be Little",
+      "seller": "Burpee",
+      "type": "Miniature pumpkin; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 95,
+          "max": 95,
+          "avg": 95
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 95. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-jack-be-little",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pumpkin-atlantic-giant",
+      "cropId": "pumpkin",
+      "name": "Atlantic Giant",
+      "seller": "Burpee",
+      "type": "Giant pumpkin; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 100,
+          "max": 100,
+          "avg": 100
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 100. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. Burpee lists 100 days. Giant pumpkins are often grown longer to reach full size; recorded as published. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-atlantic-giant",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pumpkin-early-sweet-sugar-pie",
+      "cropId": "pumpkin",
+      "name": "Early Sweet Sugar Pie",
+      "seller": "Burpee",
+      "type": "Pie pumpkin",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 90,
+          "max": 90,
+          "avg": 90
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 90. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. Used for the requested Sugar Pie pumpkin. Burpee also sells Small Sugar, a pie pumpkin, at 100 days. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-early-sweet-sugar-pie",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "watermelon-sugar-baby",
+      "cropId": "watermelon",
+      "name": "Sugar Baby",
+      "seller": "Burpee",
+      "type": "Icebox watermelon",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 75,
+          "max": 75,
+          "avg": 75
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 75. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-sugar-baby",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "watermelon-crimson-sweet",
+      "cropId": "watermelon",
+      "name": "Crimson Sweet",
+      "seller": "Burpee",
+      "type": "Watermelon; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 80,
+          "max": 80,
+          "avg": 80
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 80. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-crimson-sweet",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "cantaloupe-hales-best-jumbo",
+      "cropId": "cantaloupe",
+      "name": "Hales Best Jumbo",
+      "seller": "Burpee",
+      "type": "Cantaloupe/muskmelon; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 80,
+          "max": 80,
+          "avg": 80
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 80. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-hales-best-jumbo",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "lettuce-buttercrunch",
+      "cropId": "lettuce",
+      "name": "Buttercrunch",
+      "seller": "Burpee",
+      "type": "Butterhead lettuce; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 65,
+          "max": 65,
+          "avg": 65
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 65. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-buttercrunch",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "lettuce-black-seeded-simpson",
+      "cropId": "lettuce",
+      "name": "Black Seeded Simpson",
+      "seller": "Burpee",
+      "type": "Looseleaf lettuce; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 45,
+          "max": 45,
+          "avg": 45
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 45. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-black-seeded-simpson",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "broccoli-calabrese",
+      "cropId": "broccoli",
+      "name": "Calabrese",
+      "seller": "Burpee",
+      "type": "Sprouting broccoli; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 60,
+          "max": 60,
+          "avg": 60
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 60. Burpee counts days to maturity for indoor-started crops such as tomatoes and peppers from when transplants are set in the garden, so it is stored under fromTransplant. Single catalog number stored as min=max=avg. Burpee lists sow method indoor and outdoor. Stored under fromTransplant because broccoli is usually transplanted in spring; basis not stated explicitly by Burpee. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-calabrese",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "broccoli-green-magic",
+      "cropId": "broccoli",
+      "name": "Green Magic",
+      "seller": "Johnny's Selected Seeds",
+      "type": "Broccoli; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": null,
+        "fromTransplant": {
+          "min": 57,
+          "max": 57,
+          "avg": 57
+        }
+      },
+      "daysToMaturityBasis": "fromTransplant",
+      "heatScovilleRange": null,
+      "notes": "Johnny's Selected Seeds lists Days to Maturity 57. Single catalog number stored as min=max=avg. Johnny's states days to maturity are from the date of transplanting; add about 20 days if direct seeded. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "jss-green-magic"
+      ]
+    },
+    {
+      "id": "sweet-corn-silver-queen",
+      "cropId": "sweet-corn",
+      "name": "Silver Queen",
+      "seller": "Burpee",
+      "type": "White sweet corn; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 92,
+          "max": 92,
+          "avg": 92
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 92. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-silver-queen",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "sweet-corn-peaches-and-cream",
+      "cropId": "sweet-corn",
+      "name": "Peaches & Cream",
+      "seller": "Burpee",
+      "type": "Bicolor sweet corn; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 70,
+          "max": 70,
+          "avg": 70
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 70. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-peaches-and-cream",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "sweet-corn-early-sunglow",
+      "cropId": "sweet-corn",
+      "name": "Early Sunglow",
+      "seller": "Burpee",
+      "type": "Normal sugary (su) sweet corn; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 63,
+          "max": 63,
+          "avg": 63
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 63 and Variety \"Normal Sugary (SU)\"; Burpee's corn chart lists Early Sunglow Hybrid as SU, 63 days, for short seasons. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Single catalog number stored as min=max=avg. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves, which is slightly later than the sowing date. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-early-sunglow",
+        "burpee-corn-chart",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "sweet-corn-bodacious",
+      "cropId": "sweet-corn",
+      "name": "Bodacious (SE)",
+      "seller": "Territorial Seed Company",
+      "type": "Sugar enhanced (se/se) sweet corn; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 77,
+          "max": 90,
+          "avg": 84
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Territorial lists Bodacious as se/se, hybrid, 80-90 days. Fedco lists Bodacious RM, a sugary enhanced homozygous F1 hybrid, at 77 days; the range 77-90 spans both listings. Territorial says days to maturity are calculated from date of direct seeding. Fedco says days to maturity are from emergence after direct sowing. Stored under fromSeed. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "territorial-bodacious",
+        "fedco-bodacious-rm"
+      ]
+    },
+    {
+      "id": "sweet-corn-ambrosia",
+      "cropId": "sweet-corn",
+      "name": "Ambrosia (SE)",
+      "seller": "Burpee",
+      "type": "Bicolor sugar enhanced (se) sweet corn; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 75,
+          "max": 75,
+          "avg": 75
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 75 and Variety \"Sugar Enhanced (SE)\"; Burpee's corn chart lists Ambrosia Hybrid as SE, bicolor, 75 days. Fedco also lists Ambrosia at 75 days. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Single catalog number stored as min=max=avg. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves, which is slightly later than the sowing date. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-ambrosia",
+        "burpee-corn-chart",
+        "fedco-ambrosia",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "sweet-corn-golden-bantam",
+      "cropId": "sweet-corn",
+      "name": "Golden Bantam",
+      "seller": "Territorial Seed Company",
+      "type": "Yellow sweet corn; heirloom (open-pollinated)",
+      "germinationDays": {
+        "min": 7,
+        "max": 10,
+        "avg": 9
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 80,
+          "max": 85,
+          "avg": 83
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Territorial lists Golden Bantam at 85 days (heirloom, open pollinated). Baker Creek lists Golden Bantam 12-Row at 85 days. Burpee's corn chart lists Golden Bantam as OP, 80 days, heirloom. The range 80-85 spans these listings. Territorial says days to maturity are calculated from date of direct seeding. Stored under fromSeed. Baker Creek lists Days to Germinate 7-10 for Golden Bantam 12-Row.",
+      "sources": [
+        "territorial-golden-bantam",
+        "baker-creek-golden-bantam-12-row",
+        "burpee-corn-chart"
+      ]
+    },
+    {
+      "id": "sweet-corn-honey-select",
+      "cropId": "sweet-corn",
+      "name": "Honey Select",
+      "seller": "West Coast Seeds",
+      "type": "Yellow synergistic (sy, TripleSweet) sweet corn; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 79,
+          "max": 79,
+          "avg": 79
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "West Coast Seeds lists Honey Select F1 as a synergistic (sy) hybrid that matures in 79 days, and says days to maturity are from direct sowing. Rupp Seeds lists Honey Select maturity 79 days, synergistic. Stored under fromSeed. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "westcoast-honey-select",
+        "rupp-honey-select"
+      ]
+    },
+    {
+      "id": "sweet-corn-incredible",
+      "cropId": "sweet-corn",
+      "name": "Incredible (SE)",
+      "seller": "Fedco Seeds",
+      "type": "Yellow sugar enhanced (se) sweet corn; F1 hybrid",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 85,
+          "max": 85,
+          "avg": 85
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Fedco lists Incredible RM at 85 days, \"Sugary enhanced homozygous F-1 hybrid.\" Fedco says days to maturity are from emergence after direct sowing. Stored under fromSeed. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "fedco-incredible-rm"
+      ]
+    },
+    {
+      "id": "sweet-corn-stowells-evergreen",
+      "cropId": "sweet-corn",
+      "name": "Stowell's Evergreen",
+      "seller": "Territorial Seed Company",
+      "type": "White sweet corn; heirloom (open-pollinated)",
+      "germinationDays": {
+        "min": 7,
+        "max": 10,
+        "avg": 9
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 80,
+          "max": 100,
+          "avg": 90
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Territorial lists Stowell's Evergreen at 80-100 days (heirloom, open pollinated). Baker Creek lists Stowell's Evergreen at 95-100 days. The range 80-100 spans both listings. Territorial says days to maturity are calculated from date of direct seeding. Stored under fromSeed. Baker Creek lists Days to Germinate 7-10.",
+      "sources": [
+        "territorial-stowells-evergreen",
+        "baker-creek-stowells-evergreen"
+      ]
+    },
+    {
+      "id": "popcorn-strawberry",
+      "cropId": "popcorn",
+      "name": "Strawberry Popcorn",
+      "seller": "Baker Creek Heirloom Seeds",
+      "type": "Popcorn; heirloom (open-pollinated)",
+      "germinationDays": {
+        "min": 7,
+        "max": 10,
+        "avg": 9
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 95,
+          "max": 100,
+          "avg": 98
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Baker Creek lists Strawberry Popcorn days to maturity 95-100. Burpee's corn chart lists Strawberry Popcorn at 100 days. Stored under fromSeed because popcorn is direct sown. Baker Creek lists Days to Germinate 7-10.",
+      "sources": [
+        "baker-creek-strawberry-popcorn",
+        "burpee-corn-chart"
+      ]
+    },
+    {
+      "id": "popcorn-dakota-black",
+      "cropId": "popcorn",
+      "name": "Dakota Black",
+      "seller": "Baker Creek Heirloom Seeds",
+      "type": "Black popcorn; open-pollinated",
+      "germinationDays": {
+        "min": 7,
+        "max": 10,
+        "avg": 9
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 85,
+          "max": 95,
+          "avg": 90
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Baker Creek lists Dakota Black Popcorn days to maturity 85. High Mowing's 2025 catalog lists Dakota Black at 95 days; High Mowing says days to maturity are from direct seeding. The range 85-95 spans both listings. Stored under fromSeed. Baker Creek lists Days to Germinate 7-10.",
+      "sources": [
+        "baker-creek-dakota-black-popcorn",
+        "high-mowing-2025-catalog"
+      ]
+    },
+    {
+      "id": "popcorn-tom-thumb",
+      "cropId": "popcorn",
+      "name": "Tom Thumb",
+      "seller": "Thresh Seed Co.",
+      "type": "Early popcorn; open-pollinated",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 85,
+          "max": 85,
+          "avg": 85
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Thresh Seed Co. lists Tom Thumb as an open-pollinated popcorn variety, approximately 85 days to harvest. Seeds and Soil Farm lists approximately 85 days to maturity. Stored under fromSeed because popcorn is direct sown. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "thresh-tom-thumb",
+        "seeds-and-soil-tom-thumb"
+      ]
+    },
+    {
+      "id": "flint-corn-glass-gem",
+      "cropId": "flint-corn",
+      "name": "Glass Gem",
+      "seller": "Johnny's Selected Seeds",
+      "type": "Multicolored ornamental/popping corn; open-pollinated",
+      "germinationDays": {
+        "min": 7,
+        "max": 10,
+        "avg": 9
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 105,
+          "max": 120,
+          "avg": 113
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Johnny's lists Glass Gem at 120 days; High Mowing lists Glass Gem Popcorn at 120 days; Territorial lists 110-120 days; Burpee's corn chart lists Glass Gem at 110 days; Baker Creek lists 105 days. The range 105-120 spans these listings. Catalogs classify Glass Gem differently (Johnny's dry corn, Territorial and Baker Creek and High Mowing popcorn, Burpee ornamental). Johnny's and High Mowing count days to maturity from direct seeding. Stored under fromSeed. Baker Creek lists Days to Germinate 7-10.",
+      "sources": [
+        "johnnys-glass-gem",
+        "high-mowing-2025-catalog",
+        "territorial-glass-gem",
+        "burpee-corn-chart",
+        "baker-creek-glass-gem"
+      ]
+    },
+    {
+      "id": "flint-corn-painted-mountain",
+      "cropId": "flint-corn",
+      "name": "Painted Mountain",
+      "seller": "Johnny's Selected Seeds",
+      "type": "Multicolored flour/ornamental corn; open-pollinated",
+      "germinationDays": {
+        "min": 7,
+        "max": 10,
+        "avg": 9
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 70,
+          "max": 90,
+          "avg": 80
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Johnny's lists Painted Mountain at 85 days; Fedco lists it as flour corn at 85 days; High Mowing lists 90 days; Territorial (listed as ornamental) and Baker Creek (listed as flour corn) list 70-90 days. The range 70-90 spans these listings. Stored under fromSeed. Baker Creek lists Days to Germinate 7-10.",
+      "sources": [
+        "johnnys-painted-mountain",
+        "fedco-painted-mountain",
+        "high-mowing-2025-catalog",
+        "territorial-painted-mountain",
+        "baker-creek-painted-mountain"
+      ]
+    },
+    {
+      "id": "flint-corn-calico",
+      "cropId": "flint-corn",
+      "name": "Calico",
+      "seller": "Fedco Seeds",
+      "type": "Multicolored ornamental/popping corn; heirloom (open-pollinated)",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 100,
+          "max": 105,
+          "avg": 103
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Fedco lists Calico Popcorn at 105 days, open pollinated, with ears that \"look like smaller versions of Indian corn\". Seeds 'n Such lists Calico Indian Heirloom Corn at 100 days. The range 100-105 spans both listings. Fedco says days to maturity are from emergence after direct sowing. Stored under fromSeed. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "fedco-calico-popcorn",
+        "seedsnsuch-calico-indian"
+      ]
+    },
+    {
+      "id": "dent-corn-bloody-butcher",
+      "cropId": "dent-corn",
+      "name": "Bloody Butcher",
+      "seller": "Johnny's Selected Seeds",
+      "type": "Red dent corn; heirloom (open-pollinated)",
+      "germinationDays": {
+        "min": 7,
+        "max": 10,
+        "avg": 9
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 100,
+          "max": 120,
+          "avg": 110
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Johnny's lists Bloody Butcher at 110 days. Baker Creek lists Bloody Butcher Dent at 100-120 days. The range 100-120 spans both listings. Johnny's counts days to maturity from direct seeding. Stored under fromSeed. Baker Creek lists Days to Germinate 7-10.",
+      "sources": [
+        "johnnys-bloody-butcher",
+        "baker-creek-bloody-butcher"
+      ]
+    },
+    {
+      "id": "dent-corn-hickory-king",
+      "cropId": "dent-corn",
+      "name": "Hickory King",
+      "seller": "West Virginia University Extension",
+      "type": "White dent corn; heirloom (open-pollinated)",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 80,
+          "max": 110,
+          "avg": 95
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "West Virginia University Extension says Hickory King, a white dent corn, should reach maturity within 85 to 110 days. Kelly Seed lists 85-110 days. Thresh Seed Co. lists 80-110 days. The range 80-110 spans these listings. No source states the counting basis; stored under fromSeed because dent corn is direct sown. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "wvu-hickory-king",
+        "kelly-hickory-king",
+        "thresh-hickory-king"
+      ]
+    },
+    {
+      "id": "dent-corn-hopi-blue",
+      "cropId": "dent-corn",
+      "name": "Hopi Blue",
+      "seller": "Territorial Seed Company",
+      "type": "Blue flour corn; heirloom (open-pollinated)",
+      "germinationDays": {
+        "min": 4,
+        "max": 10,
+        "avg": 7
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 75,
+          "max": 110,
+          "avg": 93
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Territorial lists Hopi Blue at 100-110 days. Terroir Seeds lists Days to Maturity 75-110 days and Type \"Flint, Flour\". The range 75-110 spans both listings. Territorial says days to maturity are calculated from date of direct seeding. Stored under fromSeed. Terroir lists Days to Germination 4-10 @ 65-85F.",
+      "sources": [
+        "territorial-hopi-blue",
+        "terroir-hopi-blue"
+      ]
+    },
+    {
+      "id": "baby-corn-chires-baby",
+      "cropId": "baby-corn",
+      "name": "Chires Baby",
+      "seller": "Baker Creek Heirloom Seeds",
+      "type": "Baby corn (also pops when mature); heirloom (open-pollinated)",
+      "germinationDays": {
+        "min": 7,
+        "max": 10,
+        "avg": 9
+      },
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 75,
+          "max": 90,
+          "avg": 83
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Baker Creek lists Chires Baby corn days to maturity 75-90 and says to harvest ears 5 days after silks appear for fresh baby sweet corn. Stored under fromSeed because baby corn is direct sown. Baker Creek lists Days to Germinate 7-10.",
+      "sources": [
+        "baker-creek-chires-baby"
+      ]
+    },
+    {
+      "id": "baby-corn-japanese-hulless",
+      "cropId": "baby-corn",
+      "name": "Japanese Hulless",
+      "seller": "Fedco Seeds",
+      "type": "Baby corn / hulless popcorn; open-pollinated",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 72,
+          "max": 72,
+          "avg": 72
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "No seed catalog listing a cultivar named \"Baby Asian\" was found. Fedco's Japanese Hulless Popcorn is the Asian-cuisine baby corn it describes, so it is used for that variety. Fedco lists \"72 days baby, 110 dry\"; the baby-corn figure (72) is stored because this crop is harvested as immature baby ears. Fedco says days to maturity are from emergence after direct sowing. Stored under fromSeed. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "fedco-japanese-hulless"
+      ]
+    },
+    {
+      "id": "bean-bush-blue-lake-274",
+      "cropId": "bean-bush",
+      "name": "Blue Lake 274",
+      "seller": "Burpee",
+      "type": "Bush snap bean; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 58,
+          "max": 58,
+          "avg": 58
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 58. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. Burpee sells several Blue Lake bush beans; this entry is Blue Lake 274. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-blue-lake-274",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "bean-bush-provider",
+      "cropId": "bean-bush",
+      "name": "Provider",
+      "seller": "Burpee",
+      "type": "Bush snap bean; organic",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 50,
+          "max": 50,
+          "avg": 50
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 50. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-provider",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "bean-pole-kentucky-wonder",
+      "cropId": "bean-pole",
+      "name": "Kentucky Wonder",
+      "seller": "Burpee",
+      "type": "Pole snap bean; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 65,
+          "max": 65,
+          "avg": 65
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 65. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-kentucky-wonder",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pea-sugar-snap",
+      "cropId": "pea",
+      "name": "Sugar Snap",
+      "seller": "Burpee",
+      "type": "Snap pea; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 70,
+          "max": 70,
+          "avg": 70
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 70. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-sugar-snap",
+        "burpee-dtm-faq"
+      ]
+    },
+    {
+      "id": "pea-little-marvel",
+      "cropId": "pea",
+      "name": "Little Marvel",
+      "seller": "Baker Creek Heirloom Seeds",
+      "type": "Shelling pea; heirloom",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 60,
+          "max": 60,
+          "avg": 60
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Baker Creek Heirloom Seeds lists Days to Maturity 60. Single catalog number stored as min=max=avg. Baker Creek lists 60 days; counting basis not stated, stored under fromSeed because peas are direct sown. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "baker-creek-little-marvel"
+      ]
+    },
+    {
+      "id": "basil-genovese",
+      "cropId": "basil",
+      "name": "Genovese",
+      "seller": "Burpee",
+      "type": "Sweet basil",
+      "germinationDays": null,
+      "daysToMaturity": {
+        "fromSeed": {
+          "min": 60,
+          "max": 60,
+          "avg": 60
+        },
+        "fromTransplant": null
+      },
+      "daysToMaturityBasis": "fromSeed",
+      "heatScovilleRange": null,
+      "notes": "Burpee lists Days to Maturity 60. Burpee lists the sow method as outdoor (direct sown), so the catalog days are stored under fromSeed. Burpee's general definition says direct-sown days to maturity begin once seedlings have sprouted and developed their first true leaves. Single catalog number stored as min=max=avg. Burpee lists sow method indoor and outdoor. Johnny's states days to maturity for herbs are calculated from the seeding date, so stored under fromSeed; Burpee does not state the basis. No variety-specific germination days recorded, so germinationDays is null.",
+      "sources": [
+        "burpee-genovese",
+        "burpee-dtm-faq"
+      ]
+    }
+  ]
+}

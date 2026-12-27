@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026-12-27T16:19:17Z",
+  "updatedAt": "2026-12-27T16:19:17Z",
+  "cropCount": 91,
+  "varietyCount": 68,
+  "files": {
+    "crops.json": {
+      "path": "crops.json",
+      "sha256": "9255f6d2103685731e5184318b309f430208d7eb5a38c0ba7b43854e59a4e9d5",
+      "bytes": 242633
+    },
+    "varieties.json": {
+      "path": "varieties.json",
+      "sha256": "2c05b678e63a034293a3d08365660b5aa55bbb969d3d65f70c3d55f2ba206381",
+      "bytes": 65786
+    },
+    "sources.json": {
+      "path": "sources.json",
+      "sha256": "aaf1894d459bd0c88b364092f3836d814ca7836da0afe77b522762c4c5c8915f",
+      "bytes": 135532
+    }
+  }
+}
