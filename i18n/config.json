@@ -217,8 +217,8 @@
         "ro"
       ]
     },
-    "clue-tracker": {
-      "dir": "clue-tracker",
+    "clue-worksheet": {
+      "dir": "clue-worksheet",
       "baseUrl": "https://pinerivercodeworks.com",
       "languages": [
         "en",
