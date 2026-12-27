@@ -2,7 +2,7 @@
 
 The marketing, support, and privacy pages for **Flex Fuel** (en, es, es-419, pt-BR, fr, sv, fi, de, hu),
 **Ultimate Dice Bag** (en, es-419), **Graveyard Cartographer**, **Brink Tracker**, and **Clue Worksheet**
-(`/clue-worksheet/`) are generated from templates plus per-language string files.
+(`/clue-tracker/`) are generated from templates plus per-language string files.
 Don't hand-edit the generated HTML; edit the sources here and regenerate.
 
 ## Layout
@@ -27,7 +27,7 @@ plus `x-default` (English), and a language switcher that stays on the same page 
 
 ```bash
 python3 scripts/build_localized_pages.py          # regenerate all pages
-python3 scripts/build_localized_pages.py --app brink-tracker --app clue-worksheet  # only these apps
+python3 scripts/build_localized_pages.py --app brink-tracker --app clue-tracker  # only these apps
 python3 scripts/build_localized_pages.py --check  # fail if generated output differs from disk
 python3 scripts/verify_localized_pages.py        # UTF-8, lang, hreflang, links/assets, placeholders, leftovers
 ```
