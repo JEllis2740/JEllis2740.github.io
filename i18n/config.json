@@ -246,6 +246,30 @@
       "languageNames": {
         "pt-br": "Português"
       }
+    },
+    "seed-timer": {
+      "dir": "seed-timer",
+      "baseUrl": "https://pinerivercodeworks.com",
+      "languages": [
+        "en",
+        "es-419",
+        "es",
+        "fr",
+        "de",
+        "ja",
+        "nl",
+        "sv",
+        "nb",
+        "da",
+        "it",
+        "pl",
+        "fi",
+        "ko",
+        "cs",
+        "zh-hans",
+        "zh-hant",
+        "pt-br"
+      ]
     }
   },
   "pages": {

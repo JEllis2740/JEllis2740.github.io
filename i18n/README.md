@@ -1,7 +1,7 @@
 # Localized app pages
 
 The marketing, support, and privacy pages for **Flex Fuel** (en, es, es-419, pt-BR, fr, sv, fi, de, hu),
-**Ultimate Dice Bag** (en, es-419), **Graveyard Cartographer**, **Brink Tracker**, and **Clue Worksheet**
+**Ultimate Dice Bag** (en, es-419), **Graveyard Cartographer**, **Brink Tracker**, **Clue Worksheet**, and **Seed Timer**
 (`/clue-tracker/`) are generated from templates plus per-language string files.
 Don't hand-edit the generated HTML; edit the sources here and regenerate.
 
@@ -45,7 +45,7 @@ python3 scripts/verify_localized_pages.py        # UTF-8, lang, hreflang, links/
 Add it to `languages` in `config.json` (and the app's `languages` list, plus a `ui` label), create
 `strings/<app>/<lang>.json`, and rebuild.
 
-Brink Tracker and Clue Worksheet canonical and hreflang URLs use `https://pinerivercodeworks.com`.
+Brink Tracker, Clue Worksheet, and Seed Timer canonical and hreflang URLs use `https://pinerivercodeworks.com`.
 Their generated pages include the `© 2026 Pine River Codeworks LLC.` footer. Do not regenerate every app
 from the older templates unless those templates have been refreshed, because a full rebuild can restore
 earlier footers and layout on Flex Fuel, Ultimate Dice Bag, and Graveyard Cartographer.
