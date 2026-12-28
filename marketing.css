@@ -78,6 +78,14 @@ body.theme-clue {
   --banner-fade: #5a1520;
 }
 
+body.theme-seed {
+  --accent: #1f6b4a;
+  --accent-hover: #154a33;
+  --link: #1f6b4a;
+  --wash: #edf5ef;
+  --banner-fade: #8a6a3c;
+}
+
 body.marketing a:hover {
   color: var(--accent-hover);
 }
@@ -521,6 +529,7 @@ a.app-card:focus-visible {
 .app-card.cartographer { --card-accent: #2e5360; }
 .app-card.trail { --card-accent: #2f6b2a; }
 .app-card.brink { --card-accent: #7d1a4e; }
+.app-card.seed { --card-accent: #1f6b4a; }
 
 .home-about {
   padding: 0 0 1rem;
