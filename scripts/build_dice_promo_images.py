@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
-"""Build localized Ultimate Dice Bag promotional banners and overlay-only screenshots.
+"""Build localized Ultimate Dice Bag promotional banners.
 
-Native app captures already exist for dice-home, dice-characters, dice-custom,
-dice-tracker, dice-ipad-bags, and dice-ipad-keep. This script must not rewrite
-those files. It only redraws banners and the dice-advantage and dice-reroll
-overlays, which have no matching native capture.
+Native app captures already exist for all eight marketing screenshots. This
+script must not rewrite those files. It only redraws the localized banners.
 """
 import json
 from pathlib import Path
@@ -14,15 +12,14 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 OVERLAYS = json.loads((ROOT / "i18n/strings/ultimate-dice-bag/promo-overlays.json").read_text(encoding="utf-8"))
 # Native captures live at assets/screenshots/<stem>-<lang>.{jpg,webp}.
-# Do not add those stems here, or a rebuild will paint over the app UI.
-SHOTS = [
-    "dice-reroll",
-    "dice-advantage",
-]
+# Do not add those stems to SHOTS, or a rebuild will paint over the app UI.
+SHOTS = []
 NATIVE_SHOTS = [
     "dice-home",
     "dice-characters",
+    "dice-reroll",
     "dice-custom",
+    "dice-advantage",
     "dice-tracker",
     "dice-ipad-bags",
     "dice-ipad-keep",
