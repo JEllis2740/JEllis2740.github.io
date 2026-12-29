@@ -123,8 +123,30 @@ LOCALIZED_SHOTS = {
         "flex-fuel-ipad": {l: f"flex-fuel-ipad-{l}" for l in ["es", "es-419", "pt-br", "fr", "sv", "fi", "de", "hu", "th", "cs"]},
     },
     "ultimate-dice-bag": {
-        stem: {"es-419": f"{stem}-es-419"}
-        for stem in ["dice-home", "dice-characters", "dice-custom", "dice-tracker", "dice-ipad-bags", "dice-ipad-keep"]
+        stem: {
+            **({"es-419": f"{stem}-es-419"} if stem in {
+                "dice-home", "dice-characters", "dice-custom", "dice-tracker", "dice-ipad-bags", "dice-ipad-keep"
+            } else {}),
+            **{lang: f"{stem}-{lang}" for lang in [
+                "ja", "de", "fr", "it", "es", "pt-br", "zh-hant", "pl", "ko", "nl",
+                "sv", "da", "nb", "fi", "cs", "hu", "ro", "pt-pt", "tr", "zh-hans",
+            ]},
+        }
+        for stem in [
+            "dice-home", "dice-characters", "dice-reroll", "dice-custom",
+            "dice-advantage", "dice-tracker", "dice-ipad-bags", "dice-ipad-keep",
+        ]
+    },
+}
+
+# Localized marketing banners. English and es-419 keep the English banner.
+LOCALIZED_BANNERS = {
+    "ultimate-dice-bag": {
+        lang: f"ultimate-dice-bag-{lang}"
+        for lang in [
+            "ja", "de", "fr", "it", "es", "pt-br", "zh-hant", "pl", "ko", "nl",
+            "sv", "da", "nb", "fi", "cs", "hu", "ro", "pt-pt", "tr", "zh-hans",
+        ]
     },
 }
 
@@ -146,6 +168,18 @@ def localize_screenshots(html, app_name, lang, page, errors):
                 errors.append(f"{app_name}/{lang}/{page}: expected screenshot reference not found: {old_ref}")
                 continue
             html = html.replace(old_ref, new_ref)
+    banner = LOCALIZED_BANNERS.get(app_name, {}).get(lang)
+    if banner:
+        for ext in ("jpg", "webp"):
+            old_ref = f"/assets/banners/ultimate-dice-bag.{ext}"
+            new_ref = f"/assets/banners/{banner}.{ext}"
+            if app_name == "ultimate-dice-bag":
+                if not (ROOT / new_ref.lstrip("/")).exists():
+                    errors.append(f"{app_name}/{lang}/{page}: localized banner missing: {new_ref}")
+                elif old_ref not in html and f"ultimate-dice-bag.{ext}" not in html:
+                    errors.append(f"{app_name}/{lang}/{page}: expected banner reference not found: {old_ref}")
+                else:
+                    html = html.replace(f"ultimate-dice-bag.{ext}", f"{banner}.{ext}")
     return html
 
 

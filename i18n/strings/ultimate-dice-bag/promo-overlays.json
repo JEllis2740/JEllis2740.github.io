@@ -1,0 +1,233 @@
+{
+  "en": {
+    "tagline": "Your dice roller for every game",
+    "dice-home": ["Every Roll in One Bag", "Presets, custom dice, and trackers"],
+    "dice-characters": ["Save Every Character", "Save presets for each game or hero"],
+    "dice-reroll": ["Reroll Any Line", "Redo one roll and keep the rest"],
+    "dice-custom": ["Build Your Own Dice", "Custom faces and exploding sides"],
+    "dice-advantage": ["Advantage Built In", "Higher or lower D20, kept for you"],
+    "dice-tracker": ["Track HP and More", "Slide to adjust any value mid-game"],
+    "dice-ipad-bags": ["All Your Characters at a Glance", "Bags on the left, rolls on the right"],
+    "dice-ipad-keep": ["Keep the Best Rolls", "Keep highest or lowest, like 4d6 drop 1"]
+  },
+  "ja": {
+    "tagline": "どんなゲームにも使えるダイスロール",
+    "dice-home": ["すべてのロールを1つのバッグに", "プリセット、カスタムダイス、トラッカー"],
+    "dice-characters": ["キャラクターごとに保存", "ゲームやヒーローごとのプリセット"],
+    "dice-reroll": ["どの行でも振り直し", "1つのロールだけやり直して残りはそのまま"],
+    "dice-custom": ["自分のダイスを作る", "カスタムの面と爆発する面"],
+    "dice-advantage": ["有利を標準装備", "高い方または低い方のD20を残します"],
+    "dice-tracker": ["HPなどを記録", "スライドしてゲーム中に値を調整"],
+    "dice-ipad-bags": ["キャラクターを一覧で", "左にバッグ、右にロール"],
+    "dice-ipad-keep": ["最良のロールを残す", "高い方または低い方を残す（4d6で1つ捨てるなど）"]
+  },
+  "de": {
+    "tagline": "Dein Würfelroller für jedes Spiel",
+    "dice-home": ["Jeder Wurf in einem Beutel", "Voreinstellungen, eigene Würfel und Tracker"],
+    "dice-characters": ["Jeden Charakter speichern", "Voreinstellungen für jedes Spiel oder jeden Helden"],
+    "dice-reroll": ["Jede Zeile neu würfeln", "Einen Wurf wiederholen und den Rest behalten"],
+    "dice-custom": ["Eigene Würfel bauen", "Eigene Seiten und explodierende Seiten"],
+    "dice-advantage": ["Vorteil eingebaut", "Höherer oder niedrigerer W20, für dich behalten"],
+    "dice-tracker": ["TP und mehr verfolgen", "Schieben, um jeden Wert mitten im Spiel anzupassen"],
+    "dice-ipad-bags": ["Alle Charaktere im Blick", "Beutel links, Würfe rechts"],
+    "dice-ipad-keep": ["Die besten Würfe behalten", "Höchste oder niedrigste behalten, wie 4W6 den niedrigsten streichen"]
+  },
+  "fr": {
+    "tagline": "Votre lanceur de dés pour chaque partie",
+    "dice-home": ["Tous les lancers dans un sac", "Préréglages, dés personnalisés et suivis"],
+    "dice-characters": ["Enregistrez chaque personnage", "Des préréglages pour chaque partie ou héros"],
+    "dice-reroll": ["Relancez n’importe quelle ligne", "Refaites un lancer et gardez le reste"],
+    "dice-custom": ["Créez vos propres dés", "Faces personnalisées et faces explosives"],
+    "dice-advantage": ["Avantage intégré", "Le D20 le plus haut ou le plus bas, conservé pour vous"],
+    "dice-tracker": ["Suivez les PV et plus", "Glissez pour ajuster une valeur en pleine partie"],
+    "dice-ipad-bags": ["Tous vos personnages d’un coup d’œil", "Les sacs à gauche, les lancers à droite"],
+    "dice-ipad-keep": ["Gardez les meilleurs lancers", "Gardez les plus hauts ou les plus bas, comme 4d6 en écartant le plus bas"]
+  },
+  "it": {
+    "tagline": "Il tuo lanciatore di dadi per ogni gioco",
+    "dice-home": ["Ogni tiro in una borsa", "Preimpostazioni, dadi personalizzati e tracker"],
+    "dice-characters": ["Salva ogni personaggio", "Preimpostazioni per ogni gioco o eroe"],
+    "dice-reroll": ["Ritira qualsiasi riga", "Rifai un tiro e tieni il resto"],
+    "dice-custom": ["Crea i tuoi dadi", "Facce personalizzate e lati esplosivi"],
+    "dice-advantage": ["Vantaggio integrato", "Il D20 più alto o più basso, tenuto per te"],
+    "dice-tracker": ["Tieni traccia dei PF e altro", "Scorri per regolare qualsiasi valore a metà partita"],
+    "dice-ipad-bags": ["Tutti i personaggi a colpo d’occhio", "Borse a sinistra, tiri a destra"],
+    "dice-ipad-keep": ["Tieni i tiri migliori", "Tieni i più alti o i più bassi, come 4d6 scartando il più basso"]
+  },
+  "es": {
+    "tagline": "Tu lanzador de dados para cada partida",
+    "dice-home": ["Todas las tiradas en una bolsa", "Preajustes, dados personalizados y registros"],
+    "dice-characters": ["Guarda cada personaje", "Preajustes para cada partida o héroe"],
+    "dice-reroll": ["Repite cualquier línea", "Repite una tirada y conserva el resto"],
+    "dice-custom": ["Crea tus propios dados", "Caras personalizadas y lados que explotan"],
+    "dice-advantage": ["Ventaja integrada", "El D20 mayor o menor, conservado para ti"],
+    "dice-tracker": ["Controla los PG y más", "Desliza para ajustar cualquier valor a mitad de partida"],
+    "dice-ipad-bags": ["Todos tus personajes de un vistazo", "Bolsas a la izquierda, tiradas a la derecha"],
+    "dice-ipad-keep": ["Conserva las mejores tiradas", "Conserva las mayores o las menores, como 4d6 descartando la menor"]
+  },
+  "pt-br": {
+    "tagline": "Seu rolador de dados para cada jogo",
+    "dice-home": ["Todas as rolagens em uma bolsa", "Predefinições, dados personalizados e rastreadores"],
+    "dice-characters": ["Salve cada personagem", "Predefinições para cada jogo ou herói"],
+    "dice-reroll": ["Role de novo qualquer linha", "Refaça uma rolagem e mantenha o resto"],
+    "dice-custom": ["Crie seus próprios dados", "Faces personalizadas e lados explosivos"],
+    "dice-advantage": ["Vantagem integrada", "O D20 maior ou menor, mantido para você"],
+    "dice-tracker": ["Acompanhe PV e mais", "Deslize para ajustar qualquer valor no meio do jogo"],
+    "dice-ipad-bags": ["Todos os personagens de relance", "Bolsas à esquerda, rolagens à direita"],
+    "dice-ipad-keep": ["Mantenha as melhores rolagens", "Mantenha os maiores ou os menores, como 4d6 descartando o menor"]
+  },
+  "zh-hant": {
+    "tagline": "適合每場遊戲的擲骰工具",
+    "dice-home": ["所有擲骰都在一個袋子裡", "預設、自訂骰子與追蹤"],
+    "dice-characters": ["儲存每個角色", "為每場遊戲或英雄儲存預設"],
+    "dice-reroll": ["重擲任何一行", "重做一次擲骰並保留其餘結果"],
+    "dice-custom": ["製作自己的骰子", "自訂骰面與爆炸面"],
+    "dice-advantage": ["內建優勢", "保留較高或較低的 D20"],
+    "dice-tracker": ["追蹤生命值等數值", "滑動即可在遊戲中調整數值"],
+    "dice-ipad-bags": ["一眼看到所有角色", "左側是袋子，右側是擲骰"],
+    "dice-ipad-keep": ["保留最佳擲骰", "保留最高或最低，例如 4d6 去掉最低"]
+  },
+  "pl": {
+    "tagline": "Twój rzut kośćmi do każdej gry",
+    "dice-home": ["Każdy rzut w jednej sakiewce", "Ustawienia, własne kości i śledzenie"],
+    "dice-characters": ["Zapisz każdą postać", "Ustawienia dla każdej gry lub bohatera"],
+    "dice-reroll": ["Przerzuć dowolny wiersz", "Powtórz jeden rzut i zachowaj resztę"],
+    "dice-custom": ["Stwórz własne kości", "Własne ścianki i ścianki wybuchające"],
+    "dice-advantage": ["Wbudowana przewaga", "Wyższa lub niższa k20, zachowana dla ciebie"],
+    "dice-tracker": ["Śledź PW i więcej", "Przesuń, aby zmienić dowolną wartość w trakcie gry"],
+    "dice-ipad-bags": ["Wszystkie postacie w jednym widoku", "Sakiewki po lewej, rzuty po prawej"],
+    "dice-ipad-keep": ["Zachowaj najlepsze rzuty", "Zachowaj najwyższe lub najniższe, jak 4k6 bez najniższej"]
+  },
+  "ko": {
+    "tagline": "모든 게임을 위한 주사위 굴리기",
+    "dice-home": ["모든 굴림을 하나의 가방에", "프리셋, 커스텀 주사위, 추적기"],
+    "dice-characters": ["모든 캐릭터를 저장", "게임이나 영웅별 프리셋 저장"],
+    "dice-reroll": ["어떤 줄이든 다시 굴리기", "한 굴림만 다시 하고 나머지는 유지"],
+    "dice-custom": ["나만의 주사위 만들기", "커스텀 면과 폭발하는 면"],
+    "dice-advantage": ["유리 기본 제공", "더 높거나 낮은 D20을 남깁니다"],
+    "dice-tracker": ["HP 등을 추적", "밀어서 게임 중에 값을 조정"],
+    "dice-ipad-bags": ["모든 캐릭터를 한눈에", "왼쪽은 가방, 오른쪽은 굴림"],
+    "dice-ipad-keep": ["최고의 굴림을 남기기", "가장 높거나 낮은 값을 남기기, 4d6에서 가장 낮은 눈 버리기처럼"]
+  },
+  "nl": {
+    "tagline": "Jouw dobbelsteenroller voor elk spel",
+    "dice-home": ["Elke worp in één zak", "Voorinstellingen, eigen dobbelstenen en trackers"],
+    "dice-characters": ["Bewaar elk personage", "Voorinstellingen voor elk spel of elke held"],
+    "dice-reroll": ["Gooi elke regel opnieuw", "Doe één worp opnieuw en houd de rest"],
+    "dice-custom": ["Maak je eigen dobbelstenen", "Eigen zijden en exploderende zijden"],
+    "dice-advantage": ["Voordeel ingebouwd", "Hogere of lagere D20, voor jou bewaard"],
+    "dice-tracker": ["Volg HP en meer", "Schuif om elke waarde midden in het spel aan te passen"],
+    "dice-ipad-bags": ["Al je personages in één oogopslag", "Zakken links, worpen rechts"],
+    "dice-ipad-keep": ["Houd de beste worpen", "Houd de hoogste of laagste, zoals 4d6 de laagste wegstrepen"]
+  },
+  "sv": {
+    "tagline": "Din tärningskastare för varje spel",
+    "dice-home": ["Varje slag i en påse", "Förinställningar, egna tärningar och spårare"],
+    "dice-characters": ["Spara varje karaktär", "Förinställningar för varje spel eller hjälte"],
+    "dice-reroll": ["Slå om vilken rad som helst", "Gör om ett slag och behåll resten"],
+    "dice-custom": ["Bygg egna tärningar", "Egna sidor och exploderande sidor"],
+    "dice-advantage": ["Fördel inbyggd", "Högre eller lägre T20, sparad åt dig"],
+    "dice-tracker": ["Följ HP och mer", "Dra för att justera vilket värde som helst mitt i spelet"],
+    "dice-ipad-bags": ["Alla karaktärer i överblick", "Påsar till vänster, slag till höger"],
+    "dice-ipad-keep": ["Behåll de bästa slagen", "Behåll högsta eller lägsta, som 4T6 där lägsta stryks"]
+  },
+  "da": {
+    "tagline": "Din terningekaster til hvert spil",
+    "dice-home": ["Hvert kast i én pose", "Forudindstillinger, egne terninger og sporinger"],
+    "dice-characters": ["Gem hver karakter", "Forudindstillinger til hvert spil eller hver helt"],
+    "dice-reroll": ["Kast enhver linje igen", "Gentag ét kast og behold resten"],
+    "dice-custom": ["Byg dine egne terninger", "Egne sider og eksploderende sider"],
+    "dice-advantage": ["Fordel indbygget", "Højere eller lavere D20, gemt til dig"],
+    "dice-tracker": ["Følg HP og mere", "Skub for at justere enhver værdi midt i spillet"],
+    "dice-ipad-bags": ["Alle karakterer med ét blik", "Poser til venstre, kast til højre"],
+    "dice-ipad-keep": ["Behold de bedste kast", "Behold højeste eller laveste, som 4t6 hvor laveste droppes"]
+  },
+  "nb": {
+    "tagline": "Din terningkaster for hvert spill",
+    "dice-home": ["Hvert kast i én pose", "Forhåndsinnstillinger, egne terninger og sporere"],
+    "dice-characters": ["Lagre hver karakter", "Forhåndsinnstillinger for hvert spill eller hver helt"],
+    "dice-reroll": ["Kast hvilken som helst linje på nytt", "Gjør ett kast på nytt og behold resten"],
+    "dice-custom": ["Lag dine egne terninger", "Egne sider og eksploderende sider"],
+    "dice-advantage": ["Fordel innebygd", "Høyere eller lavere D20, beholdt for deg"],
+    "dice-tracker": ["Følg HP og mer", "Skyv for å justere hvilken som helst verdi midt i spillet"],
+    "dice-ipad-bags": ["Alle karakterer med ett blikk", "Poser til venstre, kast til høyre"],
+    "dice-ipad-keep": ["Behold de beste kastene", "Behold høyeste eller laveste, som 4t6 der laveste droppes"]
+  },
+  "fi": {
+    "tagline": "Nopanheittosi jokaiseen peliin",
+    "dice-home": ["Jokainen heitto yhdessä pussissa", "Esiasetukset, omat nopat ja seuranta"],
+    "dice-characters": ["Tallenna jokainen hahmo", "Esiasetukset jokaiseen peliin tai sankariin"],
+    "dice-reroll": ["Heitä mikä tahansa rivi uudelleen", "Tee yksi heitto uudelleen ja säilytä loput"],
+    "dice-custom": ["Rakenna omat nopat", "Omat tahkot ja räjähtävät tahkot"],
+    "dice-advantage": ["Etu sisäänrakennettuna", "Korkeampi tai matalampi D20 säilytetään sinulle"],
+    "dice-tracker": ["Seuraa HP:tä ja muuta", "Liu'uta säätääksesi mitä tahansa arvoa kesken pelin"],
+    "dice-ipad-bags": ["Kaikki hahmot yhdellä silmäyksellä", "Pussit vasemmalla, heitot oikealla"],
+    "dice-ipad-keep": ["Säilytä parhaat heitot", "Säilytä korkeimmat tai matalimmat, kuten 4d6 jossa alin pudotetaan"]
+  },
+  "cs": {
+    "tagline": "Váš hod kostkami pro každou hru",
+    "dice-home": ["Každý hod v jednom váčku", "Předvolby, vlastní kostky a sledování"],
+    "dice-characters": ["Uložte každou postavu", "Předvolby pro každou hru nebo hrdinu"],
+    "dice-reroll": ["Hoďte znovu libovolný řádek", "Zopakujte jeden hod a zbytek ponechte"],
+    "dice-custom": ["Vytvořte si vlastní kostky", "Vlastní stěny a explodující stěny"],
+    "dice-advantage": ["Výhoda vestavěná", "Vyšší nebo nižší D20 se vám ponechá"],
+    "dice-tracker": ["Sledujte životy a další", "Posunutím upravíte libovolnou hodnotu během hry"],
+    "dice-ipad-bags": ["Všechny postavy na první pohled", "Váčky vlevo, hody vpravo"],
+    "dice-ipad-keep": ["Ponechte nejlepší hody", "Ponechte nejvyšší nebo nejnižší, jako 4d6 bez nejnižší"]
+  },
+  "hu": {
+    "tagline": "A kockadobód minden játékhoz",
+    "dice-home": ["Minden dobás egy zsákban", "Előbeállítások, egyedi kockák és követők"],
+    "dice-characters": ["Ments el minden karaktert", "Előbeállítások minden játékhoz vagy hőshöz"],
+    "dice-reroll": ["Dobj újra bármely sort", "Ismételj meg egy dobást, a többit tartsd meg"],
+    "dice-custom": ["Készíts saját kockákat", "Egyedi lapok és robbanó oldalak"],
+    "dice-advantage": ["Beépített előny", "A magasabb vagy alacsonyabb D20 megmarad neked"],
+    "dice-tracker": ["Kövesd az életerőt és mást", "Csúsztatással játék közben állíthatsz bármilyen értéket"],
+    "dice-ipad-bags": ["Minden karakter egy pillantásra", "Zsákok balra, dobások jobbra"],
+    "dice-ipad-keep": ["Tartsd meg a legjobb dobásokat", "Tartsd meg a legmagasabbat vagy a legalacsonyabbat, mint a 4d6 a legalacsonyabb nélkül"]
+  },
+  "ro": {
+    "tagline": "Aruncătorul tău de zaruri pentru fiecare joc",
+    "dice-home": ["Fiecare aruncare într-o pungă", "Presetări, zaruri personalizate și urmăriri"],
+    "dice-characters": ["Salvează fiecare personaj", "Presetări pentru fiecare joc sau erou"],
+    "dice-reroll": ["Rearuncă orice linie", "Refă o aruncare și păstrează restul"],
+    "dice-custom": ["Creează-ți propriile zaruri", "Fețe personalizate și laturi explozive"],
+    "dice-advantage": ["Avantaj inclus", "D20-ul mai mare sau mai mic, păstrat pentru tine"],
+    "dice-tracker": ["Urmărește PV și altele", "Glisează pentru a ajusta orice valoare în timpul jocului"],
+    "dice-ipad-bags": ["Toate personajele dintr-o privire", "Pungi în stânga, aruncări în dreapta"],
+    "dice-ipad-keep": ["Păstrează cele mai bune aruncări", "Păstrează cele mai mari sau cele mai mici, ca la 4d6 fără cea mai mică"]
+  },
+  "pt-pt": {
+    "tagline": "O seu lançador de dados para cada jogo",
+    "dice-home": ["Todos os lançamentos num saco", "Predefinições, dados personalizados e registos"],
+    "dice-characters": ["Guarde cada personagem", "Predefinições para cada jogo ou herói"],
+    "dice-reroll": ["Volte a lançar qualquer linha", "Refaça um lançamento e mantenha o resto"],
+    "dice-custom": ["Crie os seus próprios dados", "Faces personalizadas e lados explosivos"],
+    "dice-advantage": ["Vantagem integrada", "O D20 maior ou menor, guardado para si"],
+    "dice-tracker": ["Acompanhe PV e mais", "Deslize para ajustar qualquer valor a meio do jogo"],
+    "dice-ipad-bags": ["Todas as personagens num relance", "Sacos à esquerda, lançamentos à direita"],
+    "dice-ipad-keep": ["Mantenha os melhores lançamentos", "Mantenha os maiores ou os menores, como 4d6 a descartar o menor"]
+  },
+  "tr": {
+    "tagline": "Her oyun için zar atıcınız",
+    "dice-home": ["Her atış tek kesede", "Hazır ayarlar, özel zarlar ve takipçiler"],
+    "dice-characters": ["Her karakteri kaydedin", "Her oyun veya kahraman için hazır ayarlar"],
+    "dice-reroll": ["Herhangi bir satırı yeniden atın", "Bir atışı yineleyin, gerisini koruyun"],
+    "dice-custom": ["Kendi zarlarınızı oluşturun", "Özel yüzler ve patlayan kenarlar"],
+    "dice-advantage": ["Avantaj yerleşik", "Daha yüksek veya daha düşük D20 sizin için tutulur"],
+    "dice-tracker": ["HP ve daha fazlasını izleyin", "Oyun sırasında herhangi bir değeri ayarlamak için kaydırın"],
+    "dice-ipad-bags": ["Tüm karakterler bir bakışta", "Keseler solda, atışlar sağda"],
+    "dice-ipad-keep": ["En iyi atışları tutun", "En yüksek veya en düşüğü tutun, 4d6’da en düşüğü atmak gibi"]
+  },
+  "zh-hans": {
+    "tagline": "适合每场游戏的掷骰工具",
+    "dice-home": ["所有掷骰都在一个袋子里", "预设、自定义骰子与追踪"],
+    "dice-characters": ["保存每个角色", "为每场游戏或英雄保存预设"],
+    "dice-reroll": ["重掷任何一行", "重做一次掷骰并保留其余结果"],
+    "dice-custom": ["制作自己的骰子", "自定义骰面与爆炸面"],
+    "dice-advantage": ["内置优势", "保留较高或较低的 D20"],
+    "dice-tracker": ["追踪生命值等数值", "滑动即可在游戏中调整数值"],
+    "dice-ipad-bags": ["一眼看到所有角色", "左侧是袋子，右侧是掷骰"],
+    "dice-ipad-keep": ["保留最佳掷骰", "保留最高或最低，例如 4d6 去掉最低"]
+  }
+}
