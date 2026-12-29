@@ -1,7 +1,7 @@
 # Localized app pages
 
 The marketing, support, and privacy pages for **Flex Fuel** (en, es, es-419, pt-BR, fr, sv, fi, de, hu),
-**Ultimate Dice Bag** (en, es-419), **Graveyard Cartographer**, **Brink Tracker**, **Clue Worksheet**, and **Seed Timer**
+**Ultimate Dice Bag** (en, es, es-419, de, fr, it, pt-BR, pt-PT, nl, pl, sv, da, nb, fi, cs, hu, ro, ja, ko, zh-Hans, zh-Hant, tr), **Graveyard Cartographer**, **Brink Tracker**, **Clue Worksheet**, and **Seed Timer**
 (`/clue-tracker/`) are generated from templates plus per-language string files.
 Don't hand-edit the generated HTML; edit the sources here and regenerate.
 

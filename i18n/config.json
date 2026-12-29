@@ -159,7 +159,27 @@
       "dir": "ultimate-dice-bag",
       "languages": [
         "en",
-        "es-419"
+        "es",
+        "es-419",
+        "de",
+        "fr",
+        "it",
+        "pt-br",
+        "pt-pt",
+        "nl",
+        "pl",
+        "sv",
+        "da",
+        "nb",
+        "fi",
+        "cs",
+        "hu",
+        "ro",
+        "ja",
+        "ko",
+        "zh-hans",
+        "zh-hant",
+        "tr"
       ],
       "languageNames": {
         "es-419": "Español (México)"
