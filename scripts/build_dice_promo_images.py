@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build localized Ultimate Dice Bag promotional banners and screenshot headers.
+"""Build localized Ultimate Dice Bag promotional banners and overlay-only screenshots.
 
-The English marketing images carry overlay titles. This script paints those
-overlay regions and redraws the translated titles from
-i18n/strings/ultimate-dice-bag/promo-overlays.json. In-app UI inside the device
-frames is left as captured.
+Native app captures already exist for dice-home, dice-characters, dice-custom,
+dice-tracker, dice-ipad-bags, and dice-ipad-keep. This script must not rewrite
+those files. It only redraws banners and the dice-advantage and dice-reroll
+overlays, which have no matching native capture.
 """
 import json
 from pathlib import Path
@@ -13,12 +13,16 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 OVERLAYS = json.loads((ROOT / "i18n/strings/ultimate-dice-bag/promo-overlays.json").read_text(encoding="utf-8"))
+# Native captures live at assets/screenshots/<stem>-<lang>.{jpg,webp}.
+# Do not add those stems here, or a rebuild will paint over the app UI.
 SHOTS = [
+    "dice-reroll",
+    "dice-advantage",
+]
+NATIVE_SHOTS = [
     "dice-home",
     "dice-characters",
-    "dice-reroll",
     "dice-custom",
-    "dice-advantage",
     "dice-tracker",
     "dice-ipad-bags",
     "dice-ipad-keep",
@@ -141,6 +145,8 @@ def main():
         build_banner(lang, jpg, webp)
         written.extend([jpg, webp])
         for stem in SHOTS:
+            if stem in NATIVE_SHOTS:
+                raise SystemExit(f"refusing to overwrite native screenshot stem: {stem}")
             jpg = out_shots / f"{stem}-{lang}.jpg"
             webp = out_shots / f"{stem}-{lang}.webp"
             build_shot(lang, stem, jpg, webp)
