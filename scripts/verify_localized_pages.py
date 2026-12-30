@@ -108,6 +108,77 @@ for app_name, app in cfg["apps"].items():
             if "issues/new" in (ROOT / "i18n" / "templates" / f"{app_name}-{page}.html").read_text() and "https://github.com/JEllis2740/JEllis2740.github.io/issues/new" not in html:
                 errors.append(f"{tag}: GitHub Issues support link missing")
 
+# Home pages: composite language list, picker, hreflang, and localized app links.
+site = json.loads((ROOT / "i18n" / "site-languages.json").read_text(encoding="utf-8"))
+home_base = site["baseUrl"]
+expected_home_alts = [lang["hreflang"] for lang in site["languages"]] + ["x-default"]
+for lang in site["languages"]:
+    rel = "index.html" if lang["code"] == "en" else f"{lang['folder']}/index.html"
+    f = ROOT / rel
+    checked += 1
+    tag = rel
+    try:
+        html = f.read_bytes().decode("utf-8")
+    except Exception as e:
+        errors.append(f"{tag}: not valid UTF-8 ({e})")
+        continue
+    p = Links(); p.feed(html)
+    want_lang = lang["htmlLang"]
+    if p.lang != want_lang:
+        errors.append(f"{tag}: html lang={p.lang!r}, expected {want_lang!r}")
+    html_tag = re.search(r"<html\b[^>]*>", html)
+    if lang.get("dir") and (not html_tag or f'dir="{lang["dir"]}"' not in html_tag.group(0)):
+        errors.append(f"{tag}: missing dir={lang['dir']}")
+    got = [h for h, _ in p.alts]
+    if got != expected_home_alts:
+        errors.append(f"{tag}: hreflang set {got} != {expected_home_alts}")
+    for h, href in p.alts:
+        if h == "x-default" or h == "en":
+            want = home_base + "/"
+        else:
+            other = next(item for item in site["languages"] if item["hreflang"] == h)
+            want = home_base + f"/{other['folder']}/"
+        if href != want:
+            errors.append(f"{tag}: hreflang {h} -> {href}, expected {want}")
+    if 'class="lang-picker"' not in html:
+        errors.append(f"{tag}: language picker missing")
+    picker_hrefs = re.findall(r'<details class="lang-picker">.*?</details>', html, re.S)
+    if not picker_hrefs:
+        errors.append(f"{tag}: language picker markup missing")
+    else:
+        links = re.findall(r'href="([^"]+)"', picker_hrefs[0])
+        want_links = ["/" if item["code"] == "en" else f"/{item['folder']}/" for item in site["languages"]]
+        if links != want_links:
+            errors.append(f"{tag}: picker links {links} != {want_links}")
+    if "{{t:" in html or "TODO" in html or "TBD" in html:
+        errors.append(f"{tag}: leftover placeholder token")
+    if "&copy; 2026 Pine River Codeworks LLC." not in html:
+        errors.append(f"{tag}: copyright line changed")
+    for ref in p.refs:
+        target = resolve(ref, f, home_base)
+        if target is not None and not target.exists():
+            errors.append(f"{tag}: broken internal reference {ref}")
+    if lang["code"] != "en":
+        body = re.sub(r'<details class="lang-picker">.*?</details>', "", html, flags=re.S)
+        body = re.sub(r'<script type="application/json" id="lang-suggest-data">.*?</script>', "", body, flags=re.S)
+        strings = json.loads((ROOT / "i18n" / "strings" / "home" / f"{lang['code']}.json").read_text(encoding="utf-8"))
+        for lab in ["Home", "Privacy Policy", "View on the App Store", "Our Apps"]:
+            if strings.get(lab) != lab and (f">{lab}<" in body or lab in body and lab != "Home"):
+                errors.append(f"{tag}: leftover English label {lab!r}")
+            if lab == "Home" and strings.get("Home") != "Home" and ">Home<" in body:
+                errors.append(f"{tag}: leftover English label {lab!r}")
+        for app in lang["apps"]:
+            if app == "trail-marker":
+                continue
+            if f'href="/{app}/{lang["folder"]}/"' not in html:
+                errors.append(f"{tag}: missing localized link for {app}")
+
+sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+for lang in site["languages"]:
+    loc = home_base + ("/" if lang["code"] == "en" else f"/{lang['folder']}/")
+    if f"<loc>{loc}</loc>" not in sitemap:
+        errors.append(f"sitemap.xml: missing {loc}")
+
 print(f"checked {checked} pages")
 for e in errors:
     print("FAIL:", e)

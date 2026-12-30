@@ -1,4 +1,4 @@
-# Localized app pages
+# Localized app pages and home page
 
 The marketing, support, and privacy pages for **Flex Fuel** (en, es, es-419, pt-BR, fr, sv, fi, de, hu),
 **Ultimate Dice Bag** (en, es-419, ja, de, fr, it, es, pt-BR, zh-Hant, pl, ko, nl, sv, da, nb, fi, cs, hu, ro, pt-PT, tr, zh-Hans), **Graveyard Cartographer**, **Brink Tracker**, **Clue Worksheet**, and **Seed Timer**
@@ -29,8 +29,13 @@ plus `x-default` (English), and a language switcher that stays on the same page 
 python3 scripts/build_localized_pages.py          # regenerate all pages
 python3 scripts/build_localized_pages.py --app brink-tracker --app clue-tracker  # only these apps
 python3 scripts/build_localized_pages.py --check  # fail if generated output differs from disk
+python3 scripts/build_site_languages.py           # recompute i18n/site-languages.json from every app locale
+python3 scripts/build_home_pages.py               # English home page plus one home page per site language
+python3 scripts/build_home_pages.py --check
 python3 scripts/verify_localized_pages.py        # UTF-8, lang, hreflang, links/assets, placeholders, leftovers
 ```
+
+The home page language list is the union of every locale used by any app. Localized home pages live at `/<folder>/`, for example `/de/` and `/zh-hant/`. English stays at `/`. Each localized home page links an app to that language when the app has it, and otherwise to the English app page with a translated English note. Apps that support the language are listed first.
 
 ## Changing the layout or English text
 
