@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Pomoc do Graveyard Cartographer — Pine River Codeworks</title>
-  <meta name="description" content="Pomoc i informacje kontaktowe dotyczące aplikacji Graveyard Cartographer.">
+  <meta name="description" content="Pomoc krok po kroku do Graveyard Cartographer: dodawanie i edytowanie cmentarzy, mapy kwater, przycinanie, dopasowywanie, notatki tekstowe, znajdowanie grobu, udostępnianie, iCloud i Archiwum społeczności.">
   <link rel="stylesheet" href="/styles.css">
   <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
   <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
 </head>
-<body>
+<body class="support-docs">
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
@@ -68,190 +69,471 @@
     </div>
   </nav>
 
-  <main class="wrap">
-    <h1>Pomoc do Graveyard Cartographer</h1>
-    <p class="lede">Pomoc dotycząca Graveyard Cartographer, w tym jak dopasować mapę kwater do widoku satelitarnego, oraz sposób kontaktu z nami.</p>
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">Przewodnik pomocy</p>
+      <h1>Pomoc do Graveyard Cartographer</h1>
+      <p class="lede">Pomoc krok po kroku do każdej części Graveyard Cartographer: dodawanie i edytowanie cmentarzy, mapy kwater, przycinanie, dopasowywanie, notatki tekstowe, znajdowanie grobu, udostępnianie, iCloud i Archiwum społeczności.</p>
+    </header>
 
-    <section class="card">
-      <h2>Co robi Graveyard Cartographer</h2>
-      <p>Graveyard Cartographer nakłada mapy kwater z biura cmentarza na widok satelitarny, dzięki czemu możesz stuknąć grób na mapie i uzyskać jego lokalizację GPS. Możesz skopiować współrzędne, uzyskać wskazówki piesze w Mapach Apple lub podążać za strzałką do tego miejsca. Każdy cmentarz jest cmentarzem w aplikacji, a każdy cmentarz trzyma swoje mapy kwater razem.</p>
-      <p>Aplikacja działa na iPhonie i iPadzie, z aplikacją towarzyszącą na Apple Watch. Na ekranie początkowym jej nazwa to Cartographer. Wymaga systemu iOS 17 lub nowszego.</p>
-    </section>
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="Na tej stronie">
+        <p class="support-sidebar-title">Na tej stronie</p>
+        <nav aria-label="Tematy pomocy">
+          <ol>
+            <li><a href="#getting-started">Pierwsze kroki</a></li>
+            <li class="nav-group" aria-hidden="true">Cmentarze</li>
+            <li><a href="#add-graveyard">Dodaj cmentarz</a></li>
+            <li><a href="#edit-graveyard">Edytuj cmentarz</a></li>
+            <li class="nav-group" aria-hidden="true">Mapy kwater</li>
+            <li><a href="#add-plot-map">Dodaj mapę kwater</a></li>
+            <li><a href="#trim-photo">Przytnij zdjęcie lub mapę</a></li>
+            <li><a href="#align-plot-map">Dopasuj mapę kwater</a></li>
+            <li><a href="#text-notes">Notatki tekstowe</a></li>
+            <li class="nav-group" aria-hidden="true">Na cmentarzu</li>
+            <li><a href="#find-a-grave">Znajdź grób</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch i Mac</a></li>
+            <li class="nav-group" aria-hidden="true">Udostępnianie i synchronizacja</li>
+            <li><a href="#bundles-and-sync">Pakiety i synchronizacja iCloud</a></li>
+            <li><a href="#community-vault">Archiwum społeczności</a></li>
+            <li class="nav-group" aria-hidden="true">Więcej pomocy</li>
+            <li><a href="#troubleshooting">Rozwiązywanie problemów i FAQ</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+          </ol>
+        </nav>
+      </aside>
 
-    <section class="card" id="getting-started">
-      <h2>Pierwsze kroki</h2>
-      <dl class="faq">
-        <dt>1. Utwórz cmentarz</dt>
-        <dd>Stuknij przycisk + u góry listy. Wyszukaj cmentarz według nazwy lub adresu, wpisz jego współrzędne lub stuknij Użyj mojej lokalizacji. Następnie stuknij Utwórz cmentarz. Widok satelitarny otwiera się wyśrodkowany na terenie cmentarza.</dd>
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>Przejdź do tematu</summary>
+          <nav aria-label="Tematy pomocy">
+            <ol>
+              <li><a href="#getting-started">Pierwsze kroki</a></li>
+              <li class="nav-group" aria-hidden="true">Cmentarze</li>
+              <li><a href="#add-graveyard">Dodaj cmentarz</a></li>
+              <li><a href="#edit-graveyard">Edytuj cmentarz</a></li>
+              <li class="nav-group" aria-hidden="true">Mapy kwater</li>
+              <li><a href="#add-plot-map">Dodaj mapę kwater</a></li>
+              <li><a href="#trim-photo">Przytnij zdjęcie lub mapę</a></li>
+              <li><a href="#align-plot-map">Dopasuj mapę kwater</a></li>
+              <li><a href="#text-notes">Notatki tekstowe</a></li>
+              <li class="nav-group" aria-hidden="true">Na cmentarzu</li>
+              <li><a href="#find-a-grave">Znajdź grób</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch i Mac</a></li>
+              <li class="nav-group" aria-hidden="true">Udostępnianie i synchronizacja</li>
+              <li><a href="#bundles-and-sync">Pakiety i synchronizacja iCloud</a></li>
+              <li><a href="#community-vault">Archiwum społeczności</a></li>
+              <li class="nav-group" aria-hidden="true">Więcej pomocy</li>
+              <li><a href="#troubleshooting">Rozwiązywanie problemów i FAQ</a></li>
+              <li><a href="#contact">Kontakt</a></li>
+            </ol>
+          </nav>
+        </details>
 
-        <dt>2. Dodaj mapę kwater</dt>
-        <dd>Stuknij Dodaj mapę kwater, pod cmentarzem na liście lub na pasku u dołu ekranu cmentarza. Wybierz zdjęcie, plik graficzny lub stronę z pliku PDF. W przypadku pliku PDF wybierz stronę i w razie potrzeby obróć ją o ćwierć obrotu. Cmentarz może zawierać tyle map kwater, ile potrzebujesz.</dd>
+        <section class="card" id="getting-started">
+          <h2>Pierwsze kroki</h2>
+          <p>Graveyard Cartographer nakłada mapy kwater z biura cmentarza na widok satelitarny, dzięki czemu możesz stuknąć grób na mapie i uzyskać jego lokalizację GPS. Możesz skopiować współrzędne, uzyskać wskazówki piesze w Mapach Apple lub podążać za strzałką do tego miejsca. Każdy cmentarz jest cmentarzem w aplikacji, a każdy cmentarz trzyma swoje mapy kwater razem.</p>
+          <p>Aplikacja działa na iPhone, iPad i Mac, z aplikacją towarzyszącą na Apple Watch. Na ekranie początkowym jej nazwa to Cartographer. Wymaga systemu iOS 17 lub nowszego.</p>
+          <ol class="steps">
+            <li><strong>Utwórz cmentarz.</strong> Stuknij przycisk <span class="ui">+</span> (jego etykieta to <span class="ui">Nowy cmentarz</span>) i znajdź cmentarz. Zobacz <a href="#add-graveyard">Dodaj cmentarz</a>.</li>
+            <li><strong>Dodaj mapę kwater.</strong> Stuknij <span class="ui">Dodaj mapę kwater</span> na pasku u dołu cmentarza i wybierz zdjęcie, plik graficzny lub stronę PDF. Zobacz <a href="#add-plot-map">Dodaj mapę kwater</a>.</li>
+            <li><strong>Dopasuj mapę.</strong> Użyj opcji <span class="ui">Szybkie dopasowanie</span>, aby przeciągać, ściskać i obracać mapę na widoku satelitarnym, lub <span class="ui">Precyzyjne dopasowanie</span>, aby dopasować punkty orientacyjne. Zobacz <a href="#align-plot-map">Dopasuj mapę kwater</a>.</li>
+            <li><strong>Znajdź grób.</strong> Stuknij miejsce, w którym grób znajduje się na mapie, aby postawić pinezkę. Karta u dołu pokazuje jego lokalizację GPS. Zobacz <a href="#find-a-grave">Znajdź grób</a>.</li>
+            <li><strong>Idź tam.</strong> Stuknij <span class="ui">Kopiuj</span> lub <span class="ui">Trasa</span>, podążaj za strzałką i odległością, a przy grobie stuknij <span class="ui">Znaleziono</span>.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: lista cmentarzy po lewej i Sunset Memorial Gardens Cemetery na widoku satelitarnym, z dwoma arkuszami map kwater narysowanymi na części terenu oraz paskiem map i suwakiem Satelita–Mapy kwater u dołu.">
+              </picture>
+              <figcaption>Cmentarz na iPadzie, z dwiema mapami kwater narysowanymi na widoku satelitarnym. Pasek u dołu zawiera mapy kwater i <span class="ui">Dodaj mapę kwater</span>.</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: mapa kwater położona na widoku satelitarnym cmentarza, przygaszona tak, że drogi i sekcje pod spodem nadal są widoczne.">
+              </picture>
+              <figcaption>Dopasowana mapa kwater na widoku satelitarnym. Suwak <span class="ui">Satelita</span>–<span class="ui">Mapy kwater</span> płynnie przechodzi między nimi.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Wskazówka: przygotuj się, zanim wyruszysz</span>
+            Dodaj i dopasuj mapy kwater w domu, gdzie masz dobre połączenie z internetem. Twoje mapy są przechowywane w aplikacji, więc są dostępne na cmentarzu nawet przy słabym zasięgu komórkowym. Same zdjęcia satelitarne potrzebują połączenia, aby się wczytać.
+          </div>
+        </section>
 
-        <dt>3. Dopasuj mapę</dt>
-        <dd>Użyj Szybkiego dopasowania, aby przeciągać, ściskać i obracać mapę na widoku satelitarnym, aż drogi, alejki i budynki będą się pokrywać, a następnie stuknij Zapisz. Aby uzyskać dokładniejsze dopasowanie, użyj Precyzyjnego dopasowania, opisanego poniżej. Lista pokazuje stan każdej mapy, na przykład Niedopasowana, Dopasowana ręcznie lub Dopasowana z określoną liczbą punktów.</dd>
+        <section class="card" id="add-graveyard">
+          <h2>Dodaj cmentarz</h2>
+          <ol class="steps">
+            <li>Na liście cmentarzy stuknij przycisk <span class="ui">+</span> u góry. Na iPadzie i Macu ma etykietę <span class="ui">Nowy cmentarz</span>. Otwiera się ekran <span class="ui">Nowy cmentarz</span>.</li>
+            <li>W sekcji <strong>Znajdź cmentarz</strong> wpisz nazwę lub adres cmentarza w polu <span class="ui">Nazwa lub adres cmentarza</span> i stuknij <span class="ui">Szukaj</span>.</li>
+            <li>Stuknij właściwy wynik. Jest oznaczony jako <span class="ui">Wybrany</span>.</li>
+            <li>Jeśli wyszukiwanie go nie znajdzie, użyj opcji <strong>Lub wpisz współrzędne</strong>: wpisz szerokość i długość geograficzną w stopniach dziesiętnych, na przykład <span class="ui">43.0350, -82.4888</span>, lub stuknij <span class="ui">Użyj mojej lokalizacji</span>, gdy jesteś na cmentarzu.</li>
+            <li>W sekcji <strong>Cmentarz</strong> sprawdź lub zmień pole <span class="ui">Nazwa cmentarza</span>. Mały podgląd satelitarny pokazuje wybrane miejsce.</li>
+            <li>Stuknij <span class="ui">Utwórz cmentarz</span>. Cmentarz otwiera się na widoku satelitarnym, wyśrodkowany na terenie.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Wskazówka</span>
+            Wyszukiwanie wymaga połączenia z internetem. Bez niego nadal możesz utworzyć cmentarz ze współrzędnych.
+          </div>
+        </section>
 
-        <dt>4. Znajdź grób</dt>
-        <dd>Otwórz cmentarz. Wszystkie jego dopasowane mapy są rysowane na widoku satelitarnym. Użyj suwaka, aby płynnie przechodzić między satelitą a mapami kwater. Stuknij miejsce, w którym grób znajduje się na mapie, aby postawić pinezkę (jeśli mapy się nakładają, pinezka trafia na najwyższą, którą widzisz) lub wybierz Wpisz współrzędne z menu ••• i wpisz szerokość i długość geograficzną. Karta u dołu pokazuje lokalizację GPS pinezki, na której mapie kwater się znajduje i jak bardzo ta mapa może odbiegać.</dd>
+        <section class="card" id="edit-graveyard">
+          <h2>Edytuj cmentarz</h2>
+          <p>Otwórz cmentarz i stuknij <span class="ui">Edytuj cmentarz</span> na karcie u dołu (widocznej, gdy nie postawiono pinezki). Możesz też dotknąć i przytrzymać cmentarz na liście i wybrać <span class="ui">Edytuj cmentarz</span>.</p>
 
-        <dt>5. Idź tam</dt>
-        <dd>Stuknij Kopiuj, aby skopiować współrzędne, lub Trasa, aby otworzyć wskazówki piesze w Mapach Apple. W pobliżu grobu podążaj za strzałką i odległością. Gdy jesteś przy grobie, stuknij Znaleziono.</dd>
-      </dl>
-    </section>
+          <h3>Zmień szczegóły</h3>
+          <ol class="steps">
+            <li><strong>Nazwa:</strong> zmień pole <span class="ui">Nazwa cmentarza</span>.</li>
+            <li><strong>ID cmentarza:</strong> wpisz numer cmentarza ze strony serwisu upamiętnień albo wklej łącze do tej strony. Archiwum społeczności używa go, aby dopasować cmentarze w aplikacji do prawdziwego cmentarza. Zostaw je puste, jeśli go nie znasz.</li>
+            <li><strong>Strona cmentarza</strong> i <strong>Internetowe rejestry kwater:</strong> opcjonalne adresy internetowe własnej strony cmentarza i jego internetowych rejestrów kwater.</li>
+            <li><strong>Środek:</strong> stuknij <span class="ui">Środek</span>, aby otworzyć mapę, a następnie stuknij miejsce, w którym ma się otworzyć widok satelitarny. Wybierz punkt na środku terenu.</li>
+            <li><strong>Notatki:</strong> prowadź własne notatki o cmentarzu.</li>
+            <li>Stuknij <span class="ui">Zapisz</span>. Aplikacja wraca do poprzedniego ekranu.</li>
+          </ol>
 
-    <section class="card" id="precise-alignment">
-      <h2>Precyzyjne dopasowanie — wyjaśnienie</h2>
-      <p>Precyzyjne dopasowanie dopasowuje mapę kwater do widoku satelitarnego przez łączenie punktów orientacyjnych. Stukasz miejsce na mapie kwater, potem to samo miejsce na widoku satelitarnym i powtarzasz. Przy trzech lub więcej dopasowanych punktach aplikacja oblicza najlepsze dopasowanie i mówi Ci, jak bardzo każdy punkt odbiega, dzięki czemu widzisz, jak dobre jest dopasowanie, i możesz poprawić ten, który jest błędny.</p>
-      <p>Nie musisz z niego korzystać. Szybkie dopasowanie często wystarcza. Precyzyjne dopasowanie jest warte zachodu, gdy chcesz, aby groby wypadały z dokładnością do kilku metrów, lub gdy mapy nie da się ręcznie dopasować wszędzie naraz. Najłatwiej zacząć od Szybkiego dopasowania. Precyzyjne dopasowanie otwiera się wtedy z mapą już obróconą we właściwą stronę i umieszczoną mniej więcej na miejscu.</p>
+          <h3>Wybierz widok, w którym otwiera się cmentarz</h3>
+          <ol class="steps">
+            <li>Otwórz cmentarz i przesuwaj, powiększaj oraz obracaj mapę, aż będzie wyglądać tak, jak chcesz.</li>
+            <li>Stuknij przycisk <span class="ui">Więcej</span> (<span class="ui">•••</span>) u góry i wybierz <span class="ui">Zapisz bieżący widok</span>.</li>
+            <li>Krótki komunikat potwierdza: „Zapisano. … otworzy się w tym widoku.” Od tej pory cmentarz otwiera się z tym środkiem, powiększeniem i obrotem. Dopasowanie Twoich map kwater się nie zmienia.</li>
+          </ol>
+          <p>To samo menu <span class="ui">Więcej</span> zawiera <span class="ui">Pokaż cały cmentarz</span>, <span class="ui">Pokaż pinezkę i mnie</span> (gdy pinezka jest postawiona), <span class="ui">Udostępnij pakiet cmentarza</span> i <span class="ui">Zapisane pomiary</span>.</p>
 
-      <dl class="faq">
-        <dt>Wybieranie punktów orientacyjnych</dt>
-        <dd>Wybierz od trzech do sześciu miejsc, które widzisz zarówno na mapie kwater, jak i na widoku satelitarnym: narożniki dróg i alejek, miejsca, gdzie spotykają się dwie alejki, narożniki budynków, kaplic lub mauzoleów, bramę, maszt flagowy lub koniec żywopłotu. Rozmieść je na całej mapie, najlepiej w pobliżu jej rogów. Unikaj nagrobków i drzew, które trudno zobaczyć z góry, a drzewa zmieniają się wraz z porami roku.</dd>
+          <h3>Udostępnij lub opublikuj z ekranu Edytuj cmentarz</h3>
+          <p>Sekcja <span class="ui">Udostępnij</span> zawiera <span class="ui">Udostępnij pakiet cmentarza</span> i <span class="ui">Udostępnij plik bez obrazów</span> (zobacz <a href="#bundles-and-sync">Pakiety i synchronizacja iCloud</a>). Sekcja <span class="ui">Archiwum społeczności</span> pokazuje stan cmentarza i przycisk do publikowania lub zaproponowania aktualizacji (zobacz <a href="#community-vault">Archiwum społeczności</a>).</p>
 
-        <dt>Jak je otworzyć</dt>
-        <dd>Otwórz mapę kwater z listy, a następnie stuknij Precyzyjne dopasowanie. Możesz też dotknąć i przytrzymać mapę kwater na liście i wybrać Precyzyjne dopasowanie.</dd>
+          <h3>Usuń cmentarz</h3>
+          <ol class="steps">
+            <li>Na ekranie <span class="ui">Edytuj cmentarz</span> stuknij czerwony przycisk <span class="ui">Usuń cmentarz</span>. Albo przesuń cmentarz w lewo na liście i stuknij <span class="ui">Usuń</span>, lub dotknij i przytrzymaj go i wybierz <span class="ui">Usuń cmentarz…</span>.</li>
+            <li>Potwierdź przyciskiem <span class="ui">Usuń cmentarz</span>. Jego mapy kwater, ich obrazy i Twoje zapisane pomiary zostaną usunięte. Jeśli korzystasz z iCloud, zostaną też usunięte z Twoich innych urządzeń.</li>
+          </ol>
+        </section>
 
-        <dt>Ekran</dt>
-        <dd>Mapa kwater jest po jednej stronie (u góry na iPhonie trzymanym pionowo), a satelita po drugiej. Ściśnij, aby powiększyć, przeciągnij, aby przesunąć, i obróć mapę kwater dwoma palcami. Przyciski obok powiększają, obracają ją o 90° lub dopasowują całą mapę do ekranu. Pasek u góry mówi, co stuknąć dalej, a dolny pasek pokazuje Cofnij punkt i podsumowanie, na przykład „4 punkty · średni błąd 1,2 m”.</dd>
+        <section class="card" id="add-plot-map">
+          <h2>Dodaj mapę kwater</h2>
+          <p>Mapa kwater to obraz mapy cmentarza, zwykle od zarządcy: zdjęcie papierowej mapy, plik graficzny lub strona z pliku PDF. Cmentarz może zawierać tyle map kwater, ile potrzebujesz.</p>
+          <ol class="steps">
+            <li>Otwórz cmentarz i stuknij <span class="ui">Dodaj mapę kwater</span>, przerywany kafelek na końcu paska u dołu.</li>
+            <li>Na ekranie <span class="ui">Obraz mapy</span> stuknij <span class="ui">Wybierz ze Zdjęć</span>, aby użyć obrazu lub zdjęcia, które już masz, lub <span class="ui">Wybierz plik PDF lub obraz</span>, aby wybrać plik.</li>
+            <li>W przypadku pliku PDF z więcej niż jedną stroną użyj <span class="ui">Strona … z …</span>, aby wybrać stronę.</li>
+            <li>Jeśli mapa jest bokiem, stukaj <span class="ui">Obróć o 90° w prawo</span>, aż będzie ustawiona pionowo.</li>
+            <li>Stuknij <span class="ui">Użyj obrazu</span>. Mapa kwater zostaje dodana i otwiera się jej ekran, na którym możesz zmienić jej nazwę.</li>
+            <li>Dopasuj ją do widoku satelitarnego. Zobacz <a href="#align-plot-map">Dopasuj mapę kwater</a>.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Wskazówka: mapy z PDF pozostają ostre</span>
+            Mapy dodane z pliku PDF pozostają ostre przy każdym powiększeniu. Zdjęcie papierowej mapy też działa; zrób je na wprost, w równym świetle, aby krawędzie nie były przekrzywione.
+          </div>
 
-        <dt>Dopasowywanie punktu</dt>
-        <dd>Najpierw stuknij dokładnie punkt orientacyjny na mapie kwater. Następnie stuknij to samo miejsce na widoku satelitarnym. Pomarańczowy znak ? na widoku satelitarnym pokazuje, gdzie według obecnego dopasowania znajduje się Twoje pierwsze stuknięcie. To tylko wskazówka, więc stuknij tam, gdzie punkt orientacyjny naprawdę się znajduje. Para staje się zielonym ponumerowanym punktem na obu. Powtórz dla następnego punktu orientacyjnego, obchodząc mapę dookoła. Jeśli stukniesz złe miejsce, Anuluj stuknięcie zapomina pierwsze stuknięcie, a Cofnij punkt usuwa ostatnią parę.</dd>
+          <h3>Ekran mapy kwater</h3>
+          <p>Stuknij miniaturę mapy kwater na pasku, aby ją otworzyć. Tutaj możesz zmienić jej nazwę, dodać lub zastąpić jej obraz (<span class="ui">Dodaj obraz</span> lub <span class="ui">Zastąp obraz</span>), zobaczyć stan dopasowania, otworzyć <span class="ui">Szybkie dopasowanie</span> lub <span class="ui">Precyzyjne dopasowanie</span>, przyciąć ją i dodać <strong>Źródło lub autor mapy</strong>. Stuknij <span class="ui">Zapisz</span>, aby zachować zmiany nazwy i źródła.</p>
 
-        <dt>Zapisywanie</dt>
-        <dd>Zapisz jest dostępne, gdy masz trzy punkty i dopasowanie działa. Aplikacja zapisuje Twoje punkty i nowe dopasowanie oraz wraca do poprzedniego ekranu. Nic się nie zmienia, dopóki nie stukniesz Zapisz, a Wstecz pozostawia stare dopasowanie bez zmian.</dd>
+          <h3>Zastąp obraz mapy</h3>
+          <p>Stuknij <span class="ui">Zastąp obraz</span> i wybierz nowy obraz. Zamiana na obraz o tym samym kształcie zachowuje dopasowanie. Użyj tego, aby zastąpić rozmazane zdjęcie plikiem PDF od zarządcy, tak aby napisy pozostały ostre.</p>
 
-        <dt>Wskazówki dotyczące dokładnych punktów</dt>
-        <dd>Powiększ zarówno mapę kwater, jak i widok satelitarny przed stuknięciem, ponieważ stuknięcie jest dokładne tylko na tyle, na ile widzisz szczegóły. Stuknij ten sam element na obu, na przykład ten sam narożnik tego samego budynku. Zdjęcia satelitarne są często robione pod lekkim kątem, więc wysokie obiekty, takie jak kaplice i drzewa, są pochylone. Użyj miejsca, w którym budynek styka się z ziemią, lub płaskich elementów, takich jak narożniki dróg. Trzy punkty to minimum, ale przy dokładnie wystarczającej liczbie punktów dopasowanie zawsze wygląda idealnie. Od czterech do sześciu punktów rozmieszczonych na mapie daje Ci prawdziwą kontrolę.</dd>
-      </dl>
-    </section>
+          <h3>Usuń mapę kwater</h3>
+          <p>Na ekranie mapy kwater stuknij czerwony przycisk <span class="ui">Usuń mapę kwater</span> i potwierdź. Mapa, jej obraz i jej dopasowanie zostaną usunięte. Zapisane przez Ciebie pomiary pozostają.</p>
+        </section>
 
-    <section class="card" id="reshape">
-      <h2>Parametry przekształcenia</h2>
-      <p>Parametry przekształcenia określają, jak mapa kwater może zmieniać kształt, aby dopasować się do Twoich punktów, i pokazują, jak dobrze pasuje. Na iPadzie to panel obok map. Na iPhonie otwiera się jako arkusz, a Gotowe go zamyka.</p>
-      <dl class="faq">
-        <dt>Zachowaj kształt</dt>
-        <dd>Zwykły wybór. Mapa jest przesuwana, obracana i skalowana jako całość, ale nigdy nie jest zniekształcana. Najlepiej sprawdza się w przypadku map narysowanych w skali, takich jak plany geodezyjne i większość map z biura cmentarza.</dd>
+        <section class="card" id="trim-photo">
+          <h2>Przytnij zdjęcie lub mapę</h2>
+          <p>Przycinanie wyznacza część mapy kwater rysowaną na widoku satelitarnym, aby reszta (tytuł, legenda, tło zdjęcia lub sąsiedni obszar) nie przeszkadzała. Sam obraz nigdy nie jest zmieniany.</p>
+          <ol class="steps">
+            <li>Stuknij miniaturę mapy kwater na pasku, aby ją otworzyć.</li>
+            <li>W sekcji <strong>Przytnij</strong> stuknij <span class="ui">Przytnij mapę</span>. Kształt zaczyna się jako prostokąt wokół całej mapy.</li>
+            <li>Przeciągnij rogi wokół części, którą chcesz rysować na widoku satelitarnym.</li>
+            <li>Stuknij mapę, aby dodać punkt dla kształtu, który nie jest prostokątem. Aby usunąć punkt, zaznacz go i stuknij <span class="ui">Usuń punkt</span>.</li>
+            <li>Użyj <span class="ui">Powiększ</span> i <span class="ui">Pomniejsz</span>, aby dokładnie umieścić rogi. <span class="ui">Resetuj</span> przywraca prostokąt.</li>
+            <li>Stuknij <span class="ui">Zapisz</span>.</li>
+          </ol>
 
-        <dt>Zezwól na rozciąganie</dt>
-        <dd>Mapa może też rozciągać się bardziej w jednym kierunku niż w drugim. Użyj tego do map szkicowych, które nie są w skali, lub do zdjęcia papierowej mapy zrobionego pod kątem, z czterema lub więcej rozmieszczonymi punktami. Jeśli mapa, która powinna być w skali, wymaga dużego rozciągnięcia, prawdopodobnie któryś punkt jest błędny, a panel ostrzega Cię, gdy rozciągnięcie jest duże.</dd>
+          <h3>Wyłącz przycięcie lub je usuń</h3>
+          <ul>
+            <li><strong>Zobacz całą mapę bez utraty kształtu:</strong> wyłącz <span class="ui">Przytnij na satelicie</span> na ekranie mapy kwater lub dotknij i przytrzymaj mapę na pasku i wybierz <span class="ui">Pokaż całą mapę</span>. Wybierz <span class="ui">Przytnij na satelicie</span>, aby włączyć je ponownie.</li>
+            <li><strong>Usuń kształt:</strong> stuknij czerwony przycisk <span class="ui">Usuń przycięcie</span> na ekranie mapy kwater i potwierdź.</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">Warto wiedzieć</span>
+            Ekran mapy kwater i ekrany dopasowania zawsze pokazują całą mapę. Pinezka postawiona poza przycięciem mapy trafia na mapę pod spodem, jeśli taka jest.
+          </div>
+        </section>
 
-        <dt>Stała skala</dt>
-        <dd>Skala jest ustalona na wartość w metrach na piksel, którą wpisujesz, a Twoje punkty tylko przesuwają i obracają mapę. Użyj tego, gdy ufasz skali, na przykład z podziałki liniowej, ale możesz znaleźć tylko jeden lub dwa punkty orientacyjne.</dd>
+        <section class="card" id="align-plot-map">
+          <h2>Dopasuj mapę kwater</h2>
+          <p>Dopasowanie mówi aplikacji, gdzie mapa kwater leży na Ziemi. Otwórz mapę kwater z paska; sekcja <strong>Dopasowanie</strong> pokazuje jej stan, na przykład <em>Niedopasowana</em>, <em>Dopasowana ręcznie</em> lub <em>Dopasowana z 4 punktami</em>, wraz z informacją, jak bardzo może odbiegać.</p>
 
-        <dt>Skala, Średni błąd i Najgorszy punkt</dt>
-        <dd>Skala to metry w terenie przypadające na każdy piksel mapy kwater. Średni błąd to typowa odległość między miejscem, które stuknąłeś na widoku satelitarnym, a miejscem, w którym dopasowana mapa umieszcza ten sam punkt. Poniżej około 2 m to bardzo dobry wynik dla cmentarza, a powyżej 5 m oznacza, że coś jest nie tak. Najgorszy punkt to największy pojedynczy błąd.</dd>
+          <h3 id="quick-align">Szybkie dopasowanie</h3>
+          <ol class="steps">
+            <li>Na ekranie mapy kwater stuknij <span class="ui">Szybkie dopasowanie</span>.</li>
+            <li>Przeciągnij mapę, aby ją przesunąć, ściśnij, aby zmienić rozmiar, i obróć dwoma palcami, aż drogi, alejki i budynki będą się pokrywać z widokiem satelitarnym. Przyciski pozwalają na precyzyjną kontrolę: <span class="ui">Obróć</span>, <span class="ui">Większa</span> i <span class="ui">Mniejsza</span>.</li>
+            <li>Aby zamiast tego przesuwać satelitę pod spodem, przełącz <strong>Gesty przesuwają</strong> na <span class="ui">Przesuń satelitę</span>, a następnie przełącz z powrotem na <span class="ui">Przesuń obraz mapy</span>.</li>
+            <li>Włącz <span class="ui">Pokaż inne mapy kwater</span>, jeśli chcesz widzieć pozostałe mapy i tekst pod spodem jako punkt odniesienia.</li>
+            <li>Stuknij <span class="ui">Zapisz</span>.</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">Uwaga</span>
+            Szybkie dopasowanie i Precyzyjne dopasowanie zastępują się nawzajem. Zapisanie Szybkiego dopasowania po Precyzyjnym dopasowaniu usuwa dopasowane punkty, a ekran Szybkiego dopasowania najpierw Cię ostrzega.
+          </div>
 
-        <dt>Usuwanie punktu</dt>
-        <dd>Stuknij Parametry przekształcenia na dolnym pasku. W sekcji Punkty przesuń w lewo punkt, który chcesz usunąć, stuknij Usuń, a następnie potwierdź. Aby usunąć ostatnio dodany punkt, możesz też stuknąć Cofnij punkt na dolnym pasku. Dopasowanie i lista błędów aktualizują się od razu, a zapisane dopasowanie nie zmienia się, dopóki nie stukniesz Zapisz. Punkty, które nadal mają domyślną nazwę, na przykład „Punkt 7”, są po usunięciu przenumerowywane zgodnie z mapą. Punkty, którym sam nadałeś nazwy, zachowują swoje nazwy.</dd>
+          <h3 id="precise-alignment">Precyzyjne dopasowanie</h3>
+          <p>Precyzyjne dopasowanie dopasowuje punkty orientacyjne. Stukasz miejsce na mapie kwater, potem to samo miejsce na widoku satelitarnym i powtarzasz. Przy trzech lub więcej dopasowanych punktach aplikacja oblicza najlepsze dopasowanie i mówi Ci, jak bardzo każdy punkt odbiega. Jest warte zachodu, gdy chcesz, aby groby wypadały z dokładnością do kilku metrów, lub gdy mapy nie da się ręcznie dopasować wszędzie naraz. Najłatwiej zacząć od Szybkiego dopasowania, aby Precyzyjne dopasowanie otworzyło się z mapą już obróconą we właściwą stronę.</p>
+          <ol class="steps">
+            <li>Na ekranie mapy kwater stuknij <span class="ui">Precyzyjne dopasowanie</span>. Mapa kwater jest po jednej stronie (u góry na iPhone trzymanym pionowo), a satelita po drugiej.</li>
+            <li><strong>Krok 1:</strong> stuknij dokładnie punkt orientacyjny na mapie kwater, na przykład narożnik drogi, narożnik budynku lub bramę.</li>
+            <li><strong>Krok 2:</strong> stuknij to samo miejsce na widoku satelitarnym. Pomarańczowy <strong>?</strong> pokazuje, gdzie według obecnego dopasowania znajduje się Twoje pierwsze stuknięcie; to tylko wskazówka. Para staje się zielonym ponumerowanym punktem na obu.</li>
+            <li>Powtórz dla kolejnych punktów orientacyjnych, rozmieszczonych na całej mapie, najlepiej w pobliżu jej rogów. Od czterech do sześciu punktów daje prawdziwą kontrolę dopasowania.</li>
+            <li>Jeśli stukniesz złe miejsce, <span class="ui">Anuluj stuknięcie</span> zapomina pierwsze stuknięcie, a <span class="ui">Cofnij punkt</span> usuwa ostatnią parę.</li>
+            <li>Stuknij <span class="ui">Zapisz</span>, gdy masz trzy punkty i dopasowanie działa. Nic się nie zmienia, dopóki nie zapiszesz; powrót pozostawia stare dopasowanie bez zmian.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: ekran Precyzyjne dopasowanie z mapą kwater u góry i satelitą u dołu, z 12 odpowiadającymi sobie zielonymi ponumerowanymi punktami rozmieszczonymi na cmentarzu.">
+              </picture>
+              <figcaption>Precyzyjne dopasowanie: odpowiadające sobie ponumerowane punkty na mapie kwater (u góry) i na widoku satelitarnym (u dołu).</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: arkusz Parametry przekształcenia nad Precyzyjnym dopasowaniem, z opcjami Zachowaj kształt, Zezwól na rozciąganie (zaznaczone) i Stała skala oraz wynikiem pokazującym skalę, średni błąd i najgorszy punkt.">
+              </picture>
+              <figcaption>Parametry przekształcenia: wybierz, jak mapa może zmieniać kształt, i sprawdź dopasowanie.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Wskazówki dotyczące dokładnych punktów</span>
+            Powiększ oba widoki przed stuknięciem. Użyj płaskich elementów, takich jak narożniki dróg lub miejsce, w którym budynek styka się z ziemią, ponieważ wysokie obiekty są pochylone na zdjęciach satelitarnych. Unikaj nagrobków i drzew.
+          </div>
 
-        <dt>Błąd w każdym punkcie</dt>
-        <dd>Każdy punkt jest wymieniony ze swoim błędem, najgorszy na początku. Punkt znacznie gorszy od pozostałych jest oznaczony jako „sprawdź”. Zwykle oznacza to, że dwa stuknięcia nie były w tym samym miejscu. Usuń ten punkt i dopasuj go ponownie, staranniej lub z innym punktem orientacyjnym. Jeśli wszystkie błędy są podobne, ale duże, mapa może nie być w skali, więc wypróbuj Zezwól na rozciąganie.</dd>
-      </dl>
-    </section>
+          <h3 id="reshape">Parametry przekształcenia</h3>
+          <p><span class="ui">Parametry przekształcenia</span>, na dolnym pasku Precyzyjnego dopasowania, określają, jak mapa kwater może zmieniać kształt, aby dopasować się do Twoich punktów, i pokazują, jak dobrze pasuje. Na iPadzie i Macu to panel obok map. Na iPhone otwiera się jako arkusz, a <span class="ui">Gotowe</span> go zamyka.</p>
+          <ul>
+            <li><strong>Zachowaj kształt:</strong> zwykły wybór. Mapa jest przesuwana, obracana i skalowana jako całość, ale nigdy nie jest zniekształcana. Najlepiej sprawdza się w przypadku map narysowanych w skali.</li>
+            <li><strong>Zezwól na rozciąganie:</strong> mapa może też rozciągać się bardziej w jednym kierunku niż w drugim. Użyj tego do map szkicowych, które nie są w skali, lub do zdjęcia zrobionego pod kątem, z czterema lub więcej rozmieszczonymi punktami.</li>
+            <li><strong>Stała skala:</strong> skala pozostaje na wpisanej przez Ciebie wartości w metrach na piksel, a Twoje punkty tylko przesuwają i obracają mapę. Użyj tego, gdy ufasz skali, ale możesz znaleźć tylko jeden lub dwa punkty orientacyjne.</li>
+          </ul>
+          <p><strong>Skala</strong>, <strong>Średni błąd</strong> i <strong>Najgorszy punkt</strong> podsumowują dopasowanie. Średni błąd poniżej około 2 m to bardzo dobry wynik dla cmentarza, a powyżej 5 m oznacza, że coś jest nie tak. W sekcji <strong>Błąd w każdym punkcie</strong> każdy punkt jest wymieniony, najgorszy na początku, a punkt znacznie gorszy od pozostałych jest oznaczony jako „sprawdź”.</p>
+          <p>Aby usunąć punkt, otwórz <span class="ui">Parametry przekształcenia</span>, przesuń punkt w lewo w sekcji <strong>Punkty</strong>, stuknij <span class="ui">Usuń</span> i potwierdź. Zapisane dopasowanie nie zmienia się, dopóki nie stukniesz <span class="ui">Zapisz</span>.</p>
 
-    <section class="card" id="layers">
-      <h2>Warstwy, przycinanie i tekst</h2>
-      <p>Gdy cmentarz ma więcej niż jedną mapę kwater lub dodasz tekst, mapy i tekst są warstwami na widoku satelitarnym. Możesz wybrać, która jest na wierzchu, ukryć niektóre, przyciąć mapę do istotnej części i pisać notatki na mapie. Same obrazy map kwater nigdy nie są zmieniane.</p>
-      <dl class="faq">
-        <dt>Wybieranie, która mapa jest na wierzchu</dt>
-        <dd>Dotknij i przytrzymaj miniaturę mapy na pasku u dołu ekranu cmentarza lub dotknij i przytrzymaj mapę kwater na liście. Wybierz Przesuń na wierzch, aby rysować ją nad pozostałymi, lub Przesuń na spód, aby rysować ją pod nimi. Kolejność jest zapisywana z cmentarzem. Gdy stawiasz pinezkę w miejscu, gdzie mapy się nakładają, trafia ona na najwyższą mapę, którą widzisz, więc karta pokazuje nazwę i dokładność tej mapy.</dd>
+          <h3 id="layers">Warstwy: kolejność i ukrywanie</h3>
+          <p>Gdy cmentarz ma więcej niż jedną mapę kwater lub dodasz tekst, są one warstwami na widoku satelitarnym.</p>
+          <ul>
+            <li><strong>Która mapa jest na wierzchu:</strong> dotknij i przytrzymaj miniaturę mapy na pasku i wybierz <span class="ui">Przesuń na wierzch</span> lub <span class="ui">Przesuń na spód</span>. Pinezka postawiona w miejscu, gdzie mapy się nakładają, trafia na najwyższą mapę, którą widzisz.</li>
+            <li><strong>Ukryj mapę:</strong> dotknij ją i przytrzymaj, a następnie wybierz <span class="ui">Ukryj na mapie</span>. Pozostaje na pasku, przygaszona, z plakietką przekreślonego oka. Dotknij ją i przytrzymaj ponownie, a następnie wybierz <span class="ui">Pokaż na mapie</span>, aby ją przywrócić.</li>
+            <li><strong>Płynne przejście:</strong> przeciągnij suwak <span class="ui">Satelita</span>–<span class="ui">Mapy kwater</span>, aby płynnie przechodzić między satelitą a mapami kwater.</li>
+          </ul>
+        </section>
 
-        <dt>Ukrywanie mapy</dt>
-        <dd>W tym samym menu wywoływanym dotknięciem i przytrzymaniem wybierz Ukryj na mapie. Mapa nie jest już rysowana na widoku satelitarnym. Jej miniatura pozostaje na pasku i na liście, przygaszona, z plakietką przekreślonego oka. Aby ją przywrócić, dotknij ją i przytrzymaj, a następnie wybierz Pokaż na mapie. Ukryta mapa nie jest używana do nazwy „Na …” pinezki, ale nadal jest używana, gdy wyszukujesz kwaterę.</dd>
+        <section class="card" id="text-notes">
+          <h2>Notatki tekstowe</h2>
+          <p>Notatki tekstowe to etykiety rysowane na widoku satelitarnym, na przykład nazwa sekcji lub przypomnienie. Są warstwami jak mapy kwater, ale nie są używane do znajdowania grobów.</p>
+          <h3>Dodaj tekst</h3>
+          <ol class="steps">
+            <li>Otwórz cmentarz i stuknij <span class="ui">Dodaj tekst</span>, obok <span class="ui">Dodaj mapę kwater</span> na pasku u dołu.</li>
+            <li>Wpisz tekst w polu <span class="ui">Wpisz tekst</span>. Może mieć więcej niż jeden wiersz.</li>
+            <li>Wybierz kolor z palety lub stuknij <span class="ui">Inny kolor</span>, aby wybrać dowolny kolor. Wybierz grubość <strong>Zwykła</strong>, <strong>Pogrubiona</strong> lub <strong>Bardzo pogrubiona</strong>.</li>
+            <li>Stuknij <span class="ui">Umieść na mapie</span>. Przeciągnij, aby przesunąć tekst, ściśnij, aby zmienić rozmiar, i obróć dwoma palcami. Przyciski pozwalają precyzyjnie ustawić obrót i rozmiar.</li>
+            <li>Stuknij <span class="ui">Zapisz</span>.</li>
+          </ol>
+          <h3>Zmień, przesuń lub usuń tekst</h3>
+          <ul>
+            <li>Stuknij miniaturę tekstu na pasku, aby zmienić jego treść, kolor lub grubość.</li>
+            <li>Dotknij go i przytrzymaj, aby wybrać <span class="ui">Edytuj tekst i kolor</span>, <span class="ui">Przesuń i skaluj</span>, <span class="ui">Przesuń na wierzch</span>, <span class="ui">Przesuń na spód</span>, <span class="ui">Ukryj na mapie</span> lub <span class="ui">Usuń tekst…</span>.</li>
+            <li>W edytorze tekstu czerwony przycisk <span class="ui">Usuń tekst</span> usuwa go. Usuwanie zawsze najpierw prosi o potwierdzenie.</li>
+          </ul>
+          <p>Tekst ma cienki kontur, dzięki czemu jest czytelny na trawie i drzewach, i zanika razem z mapami kwater, gdy przesuwasz suwak.</p>
+        </section>
 
-        <dt>Przycinanie mapy</dt>
-        <dd>Jeśli jedna mapa zasłania drugą lub pokazuje tytuł, legendę albo sąsiedni obszar, którego nie potrzebujesz na widoku satelitarnym, otwórz mapę kwater i stuknij Przytnij mapę. Kształt zaczyna się jako prostokąt wokół całej mapy. Przeciągnij jego rogi wokół części, którą chcesz widzieć, stuknij mapę, aby dodać punkt, a następnie zaznacz punkt i stuknij Usuń punkt, aby go usunąć. Powiększ i Pomniejsz pomagają dokładnie umieścić rogi, a Resetuj przywraca prostokąt. Stuknij Zapisz, aby zachować kształt. Części poza kształtem są pomijane tylko w widoku satelitarnym. Obraz nie jest zmieniany, a ekran mapy kwater i ekrany dopasowania zawsze pokazują całą mapę.</dd>
+        <section class="card" id="find-a-grave">
+          <h2>Znajdź grób</h2>
+          <ol class="steps">
+            <li>Otwórz cmentarz. Wszystkie jego dopasowane mapy są rysowane na widoku satelitarnym. Użyj suwaka, aby płynnie przechodzić między satelitą a mapami kwater.</li>
+            <li>Stuknij miejsce, w którym grób znajduje się na mapie, aby postawić pinezkę. Albo stuknij <span class="ui">Wpisz współrzędne</span> na karcie u dołu, wpisz szerokość i długość geograficzną (południe i zachód są ujemne) i stuknij <span class="ui">Postaw pinezkę</span>.</li>
+            <li>Karta pokazuje lokalizację GPS pinezki, na której mapie kwater się znajduje i jak bardzo ta mapa może odbiegać, na przykład „Na mapie Hartwell · ± 4 m”.</li>
+            <li>Stuknij <span class="ui">Kopiuj</span>, aby skopiować współrzędne, lub <span class="ui">Trasa</span>, aby otworzyć wskazówki piesze w Mapach Apple.</li>
+            <li>W pobliżu grobu podążaj za strzałką i odległością na karcie.</li>
+            <li>Przy grobie stuknij <span class="ui">Znaleziono</span>, aby zapisać dokładny pomiar, lub stuknij <span class="ui">Usuń pinezkę</span>, aby usunąć pinezkę.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: czerwona pinezka postawiona na mapie kwater na widoku satelitarnym, z kartą u dołu pokazującą współrzędne, Kopiuj i Trasa, niebieską strzałkę z odległością i kierunkiem, Usuń pinezkę oraz Znaleziono.">
+              </picture>
+              <figcaption>Postawiona pinezka ze współrzędnymi, <span class="ui">Kopiuj</span>, <span class="ui">Trasa</span>, strzałką pieszą i odległością oraz <span class="ui">Znaleziono</span>.</figcaption>
+            </figure>
+          </div>
 
-        <dt>Wyłączanie przycięcia lub jego usuwanie</dt>
-        <dd>Zapisane przycięcie jest domyślnie używane na widoku satelitarnym. Aby ponownie zobaczyć całą mapę bez utraty kształtu, wyłącz Przytnij na satelicie na ekranie mapy kwater lub dotknij i przytrzymaj mapę na pasku albo na liście i wybierz Pokaż całą mapę. Przytnij na satelicie w tym menu włącza je ponownie. Aby usunąć kształt, stuknij Usuń przycięcie na ekranie mapy kwater i potwierdź. Pinezka postawiona poza przycięciem mapy trafia na mapę pod spodem, jeśli taka jest.</dd>
+          <h3 id="found-it">Znaleziono i zapisane pomiary</h3>
+          <ol class="steps">
+            <li>Stań przy grobie i stuknij <span class="ui">Znaleziono</span>. Aplikacja uśrednia odczyty GPS, gdy stoisz nieruchomo, przez około 15 sekund.</li>
+            <li>Jeśli nie możesz czekać, stuknij <span class="ui">Użyj tego, co mam</span>.</li>
+            <li>Gdy pozycja zostanie uchwycona, dodaj opcjonalne <span class="ui">ID upamiętnienia</span> i <span class="ui">Nazwa</span>, a następnie stuknij <span class="ui">Zapisz pomiar</span> lub <span class="ui">Odrzuć</span>.</li>
+          </ol>
+          <p>Po trzech pomiarach na tej samej mapie kwater aplikacja doprecyzowuje na ich podstawie dopasowanie tej mapy. Aby zobaczyć swoje pomiary, stuknij <span class="ui">Więcej</span> (<span class="ui">•••</span>) i wybierz <span class="ui">Zapisane pomiary</span>, gdzie możesz zmieniać ich nazwy, usuwać je lub eksportować. Pomiary należą do Ciebie: synchronizują się z innymi urządzeniami przez iCloud, ale nigdy nie są częścią udostępnionego cmentarza ani pakietu.</p>
 
-        <dt>Dodawanie tekstu</dt>
-        <dd>Stuknij Dodaj tekst, obok Dodaj mapę kwater na pasku lub pod cmentarzem na liście. Wpisz tekst; może mieć więcej niż jeden wiersz. Wybierz kolor z palety lub stuknij Inny kolor, aby wybrać dowolny kolor, i wybierz grubość Zwykła, Pogrubiona lub Bardzo pogrubiona. Następnie stuknij Umieść na mapie. Tekst pojawia się na widoku satelitarnym, gdzie przeciągasz go, aby przesunąć, ściskasz, aby zmienić rozmiar, i obracasz dwoma palcami, tak samo jak w Szybkim dopasowaniu. Przyciski pozwalają precyzyjnie ustawić obrót i rozmiar. Stuknij Zapisz, aby go zachować. Tekst ma cienki kontur, dzięki czemu jest czytelny na trawie i drzewach, i zanika razem z mapami kwater, gdy przesuwasz suwak Satelita–Mapy kwater.</dd>
+          <h3 id="live-activity">Aktywność na żywo podczas drogi</h3>
+          <p>Na iPhone postawienie pinezki uruchamia aktywność na żywo, która pokazuje odległość do pinezki i strzałkę wskazującą w jej kierunku, na ekranie blokady i w Dynamic Island, nawet gdy telefon jest zablokowany. Stuknij ją, aby wrócić do cmentarza. Kończy się, gdy stukniesz <span class="ui">Usuń pinezkę</span>, oznaczysz grób jako znaleziony lub zamkniesz aplikację. Jeśli się nie pojawia, sprawdź Ustawienia, potem Cartographer, potem Aktywności na żywo.</p>
+        </section>
 
-        <dt>Zmienianie lub usuwanie tekstu</dt>
-        <dd>Stuknij miniaturę tekstu na pasku lub tekst na liście, aby zmienić jego treść, kolor lub grubość. Dotknij go i przytrzymaj, aby wybrać Edytuj tekst i kolor, Przesuń i skaluj, Przesuń na wierzch, Przesuń na spód, Ukryj na mapie lub Usuń tekst. Usuwanie zawsze najpierw prosi o potwierdzenie. Tekst jest warstwą jak mapa kwater, więc może być nad lub pod mapami, ale nie jest używany do znajdowania grobów.</dd>
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch i Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>Postaw pinezkę na iPhone. Pinezka jest wysyłana na zegarek, który pokazuje strzałkę i odległość.</li>
+            <li>Zegarek stuka w nadgarstek, gdy pinezka dociera, gdy się zbliżasz i gdy docierasz na miejsce.</li>
+            <li>Przy grobie stuknij <span class="ui">Znaleziono</span> na zegarku. Pomiar jest wysyłany na iPhone; gdy Cartographer następnym razem będzie tam na pierwszym planie, możesz go przejrzeć i stuknąć <span class="ui">Zapisz pomiar</span> lub <span class="ui">Odrzuć</span>.</li>
+            <li>Stuknij <span class="ui">Wstrzymaj prowadzenie</span>, aby przestać używać lokalizacji, oraz <span class="ui">Wznów prowadzenie</span>, aby zacząć ponownie.</li>
+          </ol>
+          <p>Na sparowanym Apple Watch z systemem watchOS 11 lub nowszym aktywność na żywo pojawia się też w Stosie Smart. Aby aplikacja na zegarku przechodziła na pierwszy plan, gdy pinezka jest aktywna, otwórz Ustawienia na zegarku, potem Stos Smart, potem Aktywności na żywo, włącz Automatycznie uruchamiaj aktywności na żywo i ustaw Cartographer tak, aby otwierał aplikację.</p>
 
-        <dt>Inne mapy w Szybkim dopasowaniu</dt>
-        <dd>Szybkie dopasowanie ukrywa Twoje pozostałe mapy kwater i tekst, gdy dopasowujesz mapę, aby nie zasłaniały mapy, którą umieszczasz. Włącz Pokaż inne mapy kwater, aby zobaczyć je pod spodem jako punkt odniesienia.</dd>
-      </dl>
-    </section>
+          <h3>Mac</h3>
+          <p>Aplikacja na Mac służy do przygotowywania cmentarzy: dodawanie cmentarzy i map kwater, dopasowywanie, przycinanie, notatki tekstowe, stawianie pinezek, <span class="ui">Wpisz współrzędne</span>, <span class="ui">Kopiuj</span>, <span class="ui">Trasa</span>, udostępnianie i Archiwum społeczności działają tak samo. Dojście do pinezki ze strzałką i odległością oraz <span class="ui">Znaleziono</span> są dostępne na iPhone, iPadzie i Apple Watch, gdzie jest GPS. Zapisane tam pomiary synchronizują się z Mac przez iCloud. Pasek menu ma polecenia <span class="ui">Nowy cmentarz</span>, <span class="ui">Importuj cmentarz</span>, <span class="ui">Edytuj cmentarz</span>, <span class="ui">Wpisz współrzędne</span>, <span class="ui">Zapisz bieżący widok</span>, <span class="ui">Archiwum</span> i <span class="ui">Pomoc</span>.</p>
+        </section>
 
-    <section class="card" id="live-activity">
-      <h2>Aktywność na żywo podczas drogi do pinezki</h2>
-      <p>Na iPhonie postawienie pinezki uruchamia aktywność na żywo, która pokazuje odległość do pinezki i zieloną strzałkę wskazującą w jej kierunku. Pozostaje na ekranie, gdy idziesz, nawet przy zablokowanym telefonie lub gdy używasz innej aplikacji.</p>
-      <dl class="faq">
-        <dt>Gdzie się pojawia</dt>
-        <dd>Na ekranie blokady oraz w Dynamic Island na iPhone’ach, które go mają. Dotknij i przytrzymaj Dynamic Island, aby zobaczyć pełny widok z pinezką, mapą kwater, na której się znajduje, odległością, strzałką i informacją, jak bardzo pinezka może odbiegać. Na sparowanym Apple Watch z systemem watchOS 11 lub nowszym pojawia się też w Stosie Smart.</dd>
+        <section class="card" id="bundles-and-sync">
+          <h2>Pakiety i synchronizacja iCloud</h2>
+          <h3>Udostępnij pakiet cmentarza</h3>
+          <ol class="steps">
+            <li>Wybierz <span class="ui">Udostępnij pakiet cmentarza</span> na ekranie <span class="ui">Edytuj cmentarz</span>, w menu <span class="ui">Więcej</span> (<span class="ui">•••</span>), lub dotykając i przytrzymując cmentarz na liście.</li>
+            <li>Wyślij plik .zip w dowolny sposób, na przykład przez AirDrop, Mail lub Messages. Zawiera cmentarz i wszystkie obrazy jego map kwater, w tym kolejność warstw, ukryte mapy, przycięcia i tekst. Zapisane pomiary nigdy nie są dołączane.</li>
+          </ol>
+          <p><span class="ui">Udostępnij plik bez obrazów</span> na ekranie Edytuj cmentarz (lub <span class="ui">Udostępnij plik cmentarza (bez obrazów)</span> w menu listy) wysyła tylko dopasowania. Jest znacznie mniejszy, a drugie urządzenie samo dodaje każdy obraz.</p>
 
-        <dt>Stuknięcie jej</dt>
-        <dd>Stuknij aktywność na żywo na iPhonie, aby wrócić do widoku satelitarnego tego cmentarza. Na zegarku stuknij kartę w Stosie Smart, aby otworzyć aplikację Cartographer na zegarku, która już prowadzi Cię do tej samej pinezki.</dd>
+          <h3>Importuj cmentarz, który ktoś udostępnił</h3>
+          <ol class="steps">
+            <li>Stuknij <span class="ui">Importuj cmentarz</span> u dołu listy cmentarzy albo otwórz plik .zip i wybierz Cartographer.</li>
+            <li>Sprawdź podgląd. Jeśli masz już ten cmentarz, wybierz <span class="ui">Zastąp</span> (Twoje pomiary i nazwa cmentarza zostają zachowane) lub <span class="ui">Zachowaj obie</span>. W przeciwnym razie stuknij <span class="ui">Importuj</span>.</li>
+            <li>Jeśli kilka plików jest importowanych naraz, cmentarze, które już masz, są pomijane.</li>
+          </ol>
 
-        <dt>Automatyczne otwieranie aplikacji na zegarku</dt>
-        <dd>Na zegarku otwórz Ustawienia, potem Stos Smart, potem Aktywności na żywo. Włącz Automatycznie uruchamiaj aktywności na żywo i ustaw Cartographer tak, aby otwierał aplikację. Od tej pory aplikacja Cartographer na zegarku przechodzi na pierwszy plan, gdy podnosisz nadgarstek, gdy pinezka jest aktywna.</dd>
+          <h3>Synchronizacja iCloud</h3>
+          <p>Gdy jesteś zalogowany w iCloud z włączonym iCloud Drive, Twoje cmentarze, mapy kwater, tekst i zapisane pomiary synchronizują się między iPhone, iPad i Mac, a lista cmentarzy informuje, kiedy synchronizacja jest używana. Mapy pobierają się w tle, więc działają offline na cmentarzu. Jeśli ten sam cmentarz zostanie zmieniony na dwóch urządzeniach jednocześnie, obie wersje są zachowywane, a starsza otrzymuje „(kopia)” po nazwie. Bez iCloud wszystko pozostaje na urządzeniu; udostępnij pakiet cmentarza jako kopię zapasową.</p>
+          <div class="callout">
+            <span class="callout-title">Wersje deweloperskie i z App Store</span>
+            Synchronizacja iCloud Drive używa tych samych plików dla wersji zainstalowanych z Xcode, TestFlight i App Store, więc Twoje cmentarze przenoszą się między nimi.
+          </div>
+        </section>
 
-        <dt>Kiedy się kończy</dt>
-        <dd>Aktywność na żywo kończy się, gdy stukniesz Usuń pinezkę, gdy grób zostanie oznaczony jako znaleziony za pomocą Znaleziono na iPhonie lub zegarku albo gdy zamkniesz aplikację. Postawienie nowej pinezki ją aktualizuje. Aby oszczędzać baterię, kończy się też po 30 minutach, w których iPhone był zablokowany lub wyświetlał inną aplikację, lub 5 minut po dotarciu do pinezki, gdy aplikacja nie jest na ekranie. Jeśli pinezka jest nadal ustawiona, aktywność na żywo wraca, gdy ponownie otworzysz Cartographer.</dd>
+        <section class="card" id="community-vault">
+          <h2>Archiwum społeczności</h2>
+          <p>Archiwum społeczności to publiczna biblioteka cmentarzy, które zmapowali inni. Stuknij <span class="ui">Archiwum</span> u dołu listy cmentarzy, aby je otworzyć. Publikowanie i propozycje wymagają zalogowania do iCloud.</p>
 
-        <dt>Lokalizacja przy zablokowanym telefonie</dt>
-        <dd>Gdy postawiona pinezka jest aktywna na iPhonie, aplikacja nadal używa Twojej lokalizacji, gdy telefon jest zablokowany lub inna aplikacja jest na pierwszym planie, dzięki czemu aktywność na żywo oraz strzałka i odległość w aplikacji pozostają aktualne. W tym czasie wyświetlany jest niebieski wskaźnik. Aplikacja używa tylko uprawnienia do lokalizacji, które przyznałeś na czas korzystania z aplikacji, i nigdy nie prosi o używanie lokalizacji zawsze. Gdy telefon jest zablokowany lub inna aplikacja jest na pierwszym planie, kompas nadal działa, więc strzałka na ekranie blokady nadal obraca się razem z Tobą. Zatrzymuje się to, gdy stukniesz Usuń pinezkę, oznaczysz grób jako znaleziony za pomocą Znaleziono na iPhonie lub zegarku, przejdziesz do innego cmentarza lub zamkniesz aplikację. Zatrzymuje się też, aby oszczędzać baterię, po 30 minutach poza ekranem lub 5 minut po dotarciu do pinezki i zaczyna się ponownie, gdy otworzysz Cartographer. Twoja lokalizacja pozostaje na Twoich urządzeniach.</dd>
+          <h3>Znajdź i pobierz cmentarz</h3>
+          <ol class="steps">
+            <li>Zajrzyj do <span class="ui">W pobliżu</span>, użyj <span class="ui">Szukaj</span> według nazwy cmentarza lub miejscowości albo otwórz <span class="ui">Mapa</span> i stuknij pinezkę. <span class="ui">Moje</span> wymienia cmentarze, którymi zarządzasz, i wysłane przez Ciebie propozycje.</li>
+            <li>Otwórz cmentarz, aby zobaczyć jego mapy kwater, kto nim zarządza i jego historię.</li>
+            <li>Stuknij <span class="ui">Pobierz</span>. Zostaje zapisany jako zwykły cmentarz, który możesz zmieniać; Twoje zmiany nigdy nie wpływają na publiczną kopię.</li>
+            <li>Jeśli masz już ten cmentarz, wybierz <span class="ui">Zastąp</span> lub <span class="ui">Zachowaj obie</span>.</li>
+          </ol>
+          <p>Gdy pobrany cmentarz ma nowszą wersję w Archiwum, jego ekran oferuje <span class="ui">Aktualizuj</span>; <span class="ui">Nie teraz</span> ukrywa to, dopóki nie pojawi się jeszcze nowsza wersja. Jeśli zmieniłeś swoją kopię, oferuje <span class="ui">Zapisz jako kopię</span> lub <span class="ui">Zastąp</span> zamiast tego. Wyniki są przechowywane przez jakiś czas; stuknij <span class="ui">Odśwież</span>, aby sprawdzić ponownie.</p>
 
-        <dt>Jeśli aktywność na żywo się nie pojawia</dt>
-        <dd>Aktywności na żywo można wyłączyć. Sprawdź Ustawienia, potem Cartographer, potem Aktywności na żywo. Aktywność na żywo jest dostępna tylko na iPhonie.</dd>
-      </dl>
-    </section>
+          <h3>Opublikuj cmentarz</h3>
+          <ol class="steps">
+            <li>Otwórz cmentarz, stuknij <span class="ui">Edytuj cmentarz</span> i najpierw zapisz wszelkie zmiany.</li>
+            <li>W sekcji <strong>Archiwum społeczności</strong> stuknij <span class="ui">Opublikuj w Archiwum społeczności</span>.</li>
+            <li>Jeśli cmentarz nie ma ID cmentarza, znajdź stronę cmentarza i stuknij <span class="ui">Użyj tego cmentarza</span>.</li>
+            <li>Przejrzyj, co stanie się publiczne. W sekcji <strong>Tekst, który staje się publiczny</strong> wyłącz wszystko, czego nie chcesz udostępniać. Pomiary ze Znaleziono i Twoje osobiste notatki nigdy nie są dołączane.</li>
+            <li>Potrzebne jest potwierdzenie na miejscu: bądź na cmentarzu albo miej tam zapisany pomiar ze Znaleziono. Dodaj opcjonalną notatkę do wersji, potwierdź <span class="ui">Udostępniam tylko mapy, które mogę udostępniać.</span>, zaakceptuj Warunki korzystania za pierwszym razem i stuknij <span class="ui">Opublikuj</span>.</li>
+          </ol>
+          <p>Pierwsza publiczna kopia czyni Cię zarządcą cmentarza. Ponowne opublikowanie tworzy jego następną wersję. Jeśli publikowałeś do testowego Archiwum podczas tworzenia aplikacji, publikacja z wersji App Store lub TestFlight publikuje go poprawnie w publicznym Archiwum.</p>
 
-    <section class="card" id="faq">
-      <h2>Często zadawane pytania</h2>
-      <dl class="faq">
-        <dt>Co oznacza „± 4 m” na mapie?</dt>
-        <dd>To informacja, jak bardzo pozycja grobu uzyskana z tej mapy kwater może odbiegać. Dla mapy dopasowanej za pomocą punktów to około 1,6 raza średni błąd plus 2 m. Mapa dopasowana ręcznie za pomocą Szybkiego dopasowania pokazuje typowy błąd 8 m.</dd>
+          <h3>Zaproponuj aktualizację</h3>
+          <p>Jeśli cmentarzem zarządza ktoś inny, Edytuj cmentarz pokazuje <span class="ui">Zaproponuj aktualizację</span> zamiast tego. Przejrzyj zmiany, dodaj opcjonalną notatkę dla zarządcy i stuknij <span class="ui">Wyślij propozycję</span>. Zarządca akceptuje lub odrzuca każdą zmianę.</p>
 
-        <dt>W jakich jednostkach są pokazywane odległości?</dt>
-        <dd>Na iPhonie i iPadzie odległości i wartości dokładności są zgodne z ustawieniem System miar Twojego urządzenia w Ustawieniach, Ogólne, Język i region. Przy ustawieniu USA lub Wielka Brytania widzisz stopy i mile; przy Metryczny metry i kilometry. Na przykład odległość podczas drogi do pinezki, dokładność GPS w Znaleziono i błędy w Precyzyjnym dopasowaniu używają jednego systemu. Apple Watch stosuje to samo ustawienie.</dd>
+          <h3>Przejrzyj propozycje</h3>
+          <p>Jeśli zarządzasz cmentarzem i czekają propozycje, cmentarz pokazuje <span class="ui">Przejrzyj propozycje</span>, a przycisk <span class="ui">Archiwum</span> dostaje kropkę. Otwórz propozycję, aby zobaczyć każdą zmianę przed i po, wyłącz każdą zmianę, której nie chcesz, i stuknij <span class="ui">Zaakceptuj wszystkie</span>, <span class="ui">Zaakceptuj zaznaczone</span> lub <span class="ui">Odmów</span>. <span class="ui">Podgląd</span> najpierw pokazuje wynik.</p>
 
-        <dt>Czy potrzebuję połączenia z internetem?</dt>
-        <dd>Zdjęcia satelitarne i wyszukiwanie cmentarzy go potrzebują. Twoje cmentarze i mapy kwater są przechowywane w aplikacji, a przy włączonym iCloud pobierają się w tle, więc są dostępne, gdy jesteś na cmentarzu.</dd>
+          <h3>Przejmij zarządzanie</h3>
+          <p>Jeśli cmentarz w Archiwum nie ma zarządcy, otwórz go i stuknij <span class="ui">Przejmij zarządzanie</span>. Wymaga to potwierdzenia na miejscu. Następnie publikujesz swoją kopię i odpowiadasz na propozycje dotyczące tego cmentarza.</p>
 
-        <dt>Czym jest Znaleziono?</dt>
-        <dd>Gdy jesteś przy grobie, stuknij Znaleziono. Aplikacja uśrednia około 15 odczytów GPS, gdy stoisz nieruchomo, a następnie stukasz Zapisz pomiar, z opcjonalnym ID upamiętnienia i opcjonalną Nazwą. Po trzech pomiarach na tej samej mapie kwater aplikacja doprecyzowuje na ich podstawie dopasowanie tej mapy. Twoje pomiary są wymienione w •••, a potem Zapisane pomiary. Znaleziono potrzebuje Twojej lokalizacji, więc jeśli go brakuje, sprawdź w Ustawieniach, czy Lokalizacja jest dozwolona dla Cartographer.</dd>
+          <h3>Zgłoś problem</h3>
+          <p>Aby zgłosić opublikowany obraz, użyj <span class="ui">Zgłoś</span> lub <span class="ui">Zgłoś ten obraz</span> na stronie cmentarza lub przy propozycji, wybierz powód i stuknij <span class="ui">Wyślij zgłoszenie</span>. Właściciele praw autorskich i każdy, kto potrzebuje administratora Archiwum, mogą napisać na <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+        </section>
 
-        <dt>Jak sprawić, aby cmentarz otwierał się w wybranym widoku?</dt>
-        <dd>Powiększ i obróć mapę tak, jak chcesz, a następnie wybierz Zapisz bieżący widok z menu •••. Od tej pory cmentarz otwiera się z tym środkiem, powiększeniem i obrotem. Dopasowanie Twoich map kwater się nie zmienia. Cmentarze zapisane przed dodaniem tej funkcji otwierają się z północą u góry.</dd>
+        <section class="card" id="troubleshooting">
+          <h2>Rozwiązywanie problemów i FAQ</h2>
+          <dl class="faq">
+            <dt>Zapisz jest wyszarzone w Precyzyjnym dopasowaniu.</dt>
+            <dd>Potrzebujesz co najmniej trzech punktów lub jednego ze Stałą skalą oraz działającego dopasowania. Sprawdź komunikat w Parametrach przekształcenia. Na przykład „Punkty leżą w jednej linii” oznacza, że powinieneś dodać punkt z boku.</dd>
 
-        <dt>Jak używać Apple Watch?</dt>
-        <dd>Postaw pinezkę na iPhonie, a pinezka zostanie wysłana na zegarek. Zegarek pokazuje strzałkę i odległość. Stuka w nadgarstek, gdy pinezka dociera, gdy się zbliżasz i gdy docierasz na miejsce. Jeśli aplikacja na zegarku nie jest na ekranie, ale nadal działa, gdy pinezka zostaje postawiona, zamiast tego krótkie powiadomienie „Postawiono pinezkę” stuka w nadgarstek. Jeśli aplikacja na zegarku jest całkowicie zamknięta, pinezka i tak dociera do zegarka, ale zegarek nie zastuka. Nadal możesz zobaczyć pinezkę w aktywności na żywo na zegarku, a aplikacja na zegarku pokazuje ją przy następnym otwarciu. Sam iPhone nie wibruje, gdy stawiasz pinezkę. Gdy aplikacja na zegarku nie jest na ekranie, używa energooszczędnego GPS, aby oszczędzać baterię, i przestaje używać GPS po 30 minutach, 5 minut po tym, jak dotrzesz i tam zostaniesz, lub gdy Znaleziono zakończy się na zegarku albo zostanie zapisane na iPhonie. Otwarcie aplikacji na zegarku ponownie uruchamia prowadzenie. Możesz też stuknąć Wstrzymaj prowadzenie, aby zatrzymać lokalizację, lub stuknąć Znaleziono na zegarku. Pomiar jest wysyłany na iPhone’a, a gdy aplikacja następnym razem będzie na pierwszym planie, możesz go przejrzeć i stuknąć Zapisz pomiar lub Odrzuć.</dd>
+            <dt>Moja mapa wyszła przekręcona, ściśnięta lub daleko od miejsca.</dt>
+            <dd>Prawdopodobnie dwa punkty zostały zamienione, na przykład punkt 2 na mapie kwater dopasowany do miejsca punktu 3 na widoku satelitarnym. Spójrz na listę błędów, usuń najgorszy punkt i dopasuj go ponownie.</dd>
 
-        <dt>Jak działa synchronizacja iCloud?</dt>
-        <dd>Jeśli jesteś zalogowany w iCloud z włączonym iCloud Drive, Twoje cmentarze, mapy kwater i zapisane pomiary synchronizują się między iPhone’em a iPadem, a pasek boczny informuje, kiedy jest ona używana. Kolejność warstw, ukryte mapy, przycięcia i tekst są częścią cmentarza, więc też się synchronizują. Jeśli ten sam cmentarz zostanie zmieniony na dwóch urządzeniach jednocześnie, obie wersje są zachowywane, a starsza otrzymuje „(kopia)” po nazwie. Bez iCloud wszystko pozostaje na urządzeniu. Jako kopię zapasową możesz udostępnić pakiet cmentarza.</dd>
+            <dt>Czy Szybkie dopasowanie zastępuje Precyzyjne dopasowanie?</dt>
+            <dd>Tak, każde zastępuje drugie. Zapisanie Szybkiego dopasowania po Precyzyjnym dopasowaniu usuwa dopasowane punkty, a ekran Szybkiego dopasowania najpierw Cię ostrzega.</dd>
 
-        <dt>Jak udostępnić cmentarz?</dt>
-        <dd>Wybierz Udostępnij pakiet cmentarza, w Edytuj cmentarz, w menu ••• lub dotykając i przytrzymując cmentarz na liście. Powstaje jeden plik .zip z cmentarzem i wszystkimi jego mapami kwater, w tym z kolejnością warstw, ukrytymi mapami, przycięciami i tekstem. Aby otworzyć pakiet, który ktoś Ci wysłał, stuknij Importuj cmentarz. Udostępnij plik bez obrazów wysyła tylko dopasowania, a drugie urządzenie samo dodaje każdy obraz. Zapisane pomiary nigdy nie są dołączane.</dd>
+            <dt>Co oznacza „± 4 m” na mapie?</dt>
+            <dd>To informacja, jak bardzo pozycja grobu uzyskana z tej mapy kwater może odbiegać. Dla mapy dopasowanej za pomocą punktów to około 1,6 raza średni błąd plus 2 m. Mapa dopasowana ręcznie za pomocą Szybkiego dopasowania pokazuje typowy błąd 8 m.</dd>
 
-        <dt>Drobne napisy na mapie są rozmazane, gdy powiększam.</dt>
-        <dd>Mapy dodane z pliku PDF pozostają ostre przy każdym powiększeniu. Jeśli mapa została dodana ze zdjęcia lub z pliku PDF, zanim aplikacja zaczęła zachowywać stronę, nie jest to możliwe. Aby naprawić mapę z PDF, otwórz mapę kwater i użyj Zastąp obraz z tą samą stroną PDF. Dopasowanie zostaje zachowane, gdy kształt jest taki sam.</dd>
+            <dt>Drobne napisy na mapie są rozmazane, gdy powiększam.</dt>
+            <dd>Mapy dodane z pliku PDF pozostają ostre przy każdym powiększeniu. Jeśli mapa została dodana ze zdjęcia, otwórz mapę kwater i użyj <span class="ui">Zastąp obraz</span> z tą samą stroną PDF. Dopasowanie zostaje zachowane, gdy kształt jest taki sam.</dd>
 
-        <dt>Zapisz jest wyszarzone w Precyzyjnym dopasowaniu.</dt>
-        <dd>Potrzebujesz co najmniej trzech punktów lub jednego ze Stałą skalą oraz działającego dopasowania. Sprawdź komunikat w Parametrach przekształcenia. Na przykład „Punkty leżą w jednej linii” oznacza, że powinieneś dodać punkt z boku.</dd>
+            <dt>Brakuje strzałki, odległości lub Znaleziono.</dt>
+            <dd>Lokalizacja może być wyłączona dla aplikacji. Sprawdź Ustawienia, potem Prywatność i ochrona, potem Usługi lokalizacji, potem Cartographer, i zezwól na lokalizację podczas korzystania z aplikacji. Na Macu te funkcje nie są pokazywane, ponieważ prowadzenie piesze wymaga GPS.</dd>
 
-        <dt>Moja mapa wyszła przekręcona, ściśnięta lub daleko od miejsca.</dt>
-        <dd>Prawdopodobnie dwa punkty zostały zamienione, na przykład punkt 2 na mapie kwater dopasowany do miejsca punktu 3 na widoku satelitarnym. Spójrz na listę błędów, usuń najgorszy punkt i dopasuj go ponownie.</dd>
+            <dt>W jakich jednostkach są pokazywane odległości?</dt>
+            <dd>Odległości są zgodne z ustawieniem System miar Twojego urządzenia w Ustawieniach, Ogólne, Język i region. Przy ustawieniu USA lub Wielka Brytania widzisz stopy i mile; przy Metryczny metry i kilometry. Apple Watch stosuje to samo ustawienie.</dd>
 
-        <dt>Czy Szybkie dopasowanie zastępuje Precyzyjne dopasowanie?</dt>
-        <dd>Tak, każde zastępuje drugie. Zapisanie Szybkiego dopasowania po Precyzyjnym dopasowaniu usuwa dopasowane punkty, a ekran Szybkiego dopasowania najpierw Cię ostrzega.</dd>
+            <dt>Czy potrzebuję połączenia z internetem?</dt>
+            <dd>Zdjęcia satelitarne i wyszukiwanie cmentarzy go potrzebują. Twoje cmentarze i mapy kwater są przechowywane w aplikacji, a przy włączonym iCloud pobierają się w tle, więc są dostępne, gdy jesteś na cmentarzu.</dd>
 
-        <dt>Gdzie są przechowywane moje dane?</dt>
-        <dd>Twoje cmentarze, mapy kwater i zapisane pomiary pozostają na Twoim urządzeniu oraz w Twoim własnym iCloud, jeśli z niego korzystasz. Nie są do nas wysyłane. Usunięcie aplikacji usuwa to, co jest przechowywane tylko na urządzeniu.</dd>
+            <dt>Moje cmentarze nie synchronizują się między urządzeniami.</dt>
+            <dd>Upewnij się, że każde urządzenie jest zalogowane na to samo konto iCloud i że iCloud Drive jest włączony. Dół listy cmentarzy informuje, czy synchronizacja jest używana, czy cmentarze są zapisane tylko na tym urządzeniu.</dd>
 
-        <dt>Czy aplikacja ma reklamy lub zakupy w aplikacji?</dt>
-        <dd>Nie. Graveyard Cartographer nie ma reklam ani zakupów w aplikacji.</dd>
-      </dl>
-    </section>
+            <dt>Gdzie są przechowywane moje dane?</dt>
+            <dd>Twoje cmentarze, mapy kwater i zapisane pomiary pozostają na Twoim urządzeniu oraz w Twoim własnym iCloud, jeśli z niego korzystasz. Nie są do nas wysyłane. Usunięcie aplikacji usuwa to, co jest przechowywane tylko na urządzeniu.</dd>
 
-    <section class="card" id="contact">
-      <h2>Kontakt</h2>
-      <p>Jeśli masz pytanie, problem lub sugestię, napisz do nas na adres <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>. To najlepszy sposób, aby się z nami skontaktować.</p>
-      <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Napisz e-mail do pomocy</a></p>
-    </section>
-  </main>
+            <dt>Czy aplikacja ma reklamy lub zakupy w aplikacji?</dt>
+            <dd>Nie. Graveyard Cartographer nie ma reklam ani zakupów w aplikacji.</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>Kontakt</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>Pomoc dotycząca aplikacji</h3>
+              <p>Pytania, problemy lub sugestie dotyczące Graveyard Cartographer? Napisz na adres <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>.</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Napisz e-mail do pomocy</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>Archiwum społeczności</h3>
+              <p>Sprawy dotyczące praw autorskich lub cokolwiek, co wymaga administratora Archiwum: napisz na adres <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/pl/">Przegląd Graveyard Cartographer</a> · <a href="/graveyard-cartographer/pl/privacy/">Polityka prywatności</a></p>
+          <a class="back-to-top" href="#top">Wróć na górę</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
 
   <footer class="site">
     <div class="wrap">

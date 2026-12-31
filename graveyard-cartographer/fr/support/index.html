@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Assistance Graveyard Cartographer — Pine River Codeworks</title>
-  <meta name="description" content="Aide et coordonnées pour l’app Graveyard Cartographer.">
+  <meta name="description" content="Aide pas à pas pour Graveyard Cartographer : ajout et modification de cimetières, plans de parcelles, rognage, alignement, notes de texte, recherche d’une tombe, partage, iCloud et Le Coffre communautaire.">
   <link rel="stylesheet" href="/styles.css">
   <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
   <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
 </head>
-<body>
+<body class="support-docs">
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
@@ -68,190 +69,471 @@
     </div>
   </nav>
 
-  <main class="wrap">
-    <h1>Assistance Graveyard Cartographer</h1>
-    <p class="lede">Aide pour Graveyard Cartographer, notamment comment aligner un plan de parcelles sur la vue satellite, et un moyen de nous contacter.</p>
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">Guide d’assistance</p>
+      <h1>Assistance Graveyard Cartographer</h1>
+      <p class="lede">Aide pas à pas pour chaque partie de Graveyard Cartographer : ajout et modification de cimetières, plans de parcelles, rognage, alignement, notes de texte, recherche d’une tombe, partage, iCloud et Le Coffre communautaire.</p>
+    </header>
 
-    <section class="card">
-      <h2>Ce que fait Graveyard Cartographer</h2>
-      <p>Graveyard Cartographer superpose les plans de parcelles fournis par le bureau d’un cimetière à la vue satellite, pour que vous puissiez toucher une tombe sur le plan et obtenir sa position GPS. Vous pouvez copier les coordonnées, obtenir un itinéraire à pied dans Plans, ou suivre une flèche jusqu’à l’endroit. Chaque cimetière est un cimetière dans l’app, et chaque cimetière garde ses propres plans de parcelles ensemble.</p>
-      <p>L’app fonctionne sur iPhone et iPad, avec une app compagnon pour Apple Watch. Sur l’écran d’accueil, elle s’appelle Cartographer. Elle nécessite iOS 17 ou version ultérieure.</p>
-    </section>
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="Sur cette page">
+        <p class="support-sidebar-title">Sur cette page</p>
+        <nav aria-label="Sujets d’assistance">
+          <ol>
+            <li><a href="#getting-started">Premiers pas</a></li>
+            <li class="nav-group" aria-hidden="true">Cimetières</li>
+            <li><a href="#add-graveyard">Ajouter un cimetière</a></li>
+            <li><a href="#edit-graveyard">Modifier un cimetière</a></li>
+            <li class="nav-group" aria-hidden="true">Plans de parcelles</li>
+            <li><a href="#add-plot-map">Ajouter un plan de parcelles</a></li>
+            <li><a href="#trim-photo">Rogner une photo ou un plan</a></li>
+            <li><a href="#align-plot-map">Aligner un plan de parcelles</a></li>
+            <li><a href="#text-notes">Notes de texte</a></li>
+            <li class="nav-group" aria-hidden="true">Au cimetière</li>
+            <li><a href="#find-a-grave">Trouver une tombe</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch et Mac</a></li>
+            <li class="nav-group" aria-hidden="true">Partage et synchronisation</li>
+            <li><a href="#bundles-and-sync">Paquets et synchronisation iCloud</a></li>
+            <li><a href="#community-vault">Le Coffre communautaire</a></li>
+            <li class="nav-group" aria-hidden="true">Aide supplémentaire</li>
+            <li><a href="#troubleshooting">Dépannage et FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ol>
+        </nav>
+      </aside>
 
-    <section class="card" id="getting-started">
-      <h2>Premiers pas</h2>
-      <dl class="faq">
-        <dt>1. Créez un cimetière</dt>
-        <dd>Touchez le bouton + en haut de la liste. Recherchez le cimetière par nom ou par adresse, saisissez ses coordonnées, ou touchez Utiliser ma position. Touchez ensuite Créer un cimetière. La vue satellite s’ouvre, centrée sur le terrain du cimetière.</dd>
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>Aller à un sujet</summary>
+          <nav aria-label="Sujets d’assistance">
+            <ol>
+              <li><a href="#getting-started">Premiers pas</a></li>
+              <li class="nav-group" aria-hidden="true">Cimetières</li>
+              <li><a href="#add-graveyard">Ajouter un cimetière</a></li>
+              <li><a href="#edit-graveyard">Modifier un cimetière</a></li>
+              <li class="nav-group" aria-hidden="true">Plans de parcelles</li>
+              <li><a href="#add-plot-map">Ajouter un plan de parcelles</a></li>
+              <li><a href="#trim-photo">Rogner une photo ou un plan</a></li>
+              <li><a href="#align-plot-map">Aligner un plan de parcelles</a></li>
+              <li><a href="#text-notes">Notes de texte</a></li>
+              <li class="nav-group" aria-hidden="true">Au cimetière</li>
+              <li><a href="#find-a-grave">Trouver une tombe</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch et Mac</a></li>
+              <li class="nav-group" aria-hidden="true">Partage et synchronisation</li>
+              <li><a href="#bundles-and-sync">Paquets et synchronisation iCloud</a></li>
+              <li><a href="#community-vault">Le Coffre communautaire</a></li>
+              <li class="nav-group" aria-hidden="true">Aide supplémentaire</li>
+              <li><a href="#troubleshooting">Dépannage et FAQ</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ol>
+          </nav>
+        </details>
 
-        <dt>2. Ajoutez un plan de parcelles</dt>
-        <dd>Touchez Ajouter un plan de parcelles, sous le cimetière dans la liste ou dans la bande en bas de l’écran du cimetière. Choisissez une photo, un fichier image ou une page d’un PDF. Pour un PDF, choisissez la page et faites-la pivoter par quarts de tour si besoin. Un cimetière peut contenir autant de plans de parcelles que nécessaire.</dd>
+        <section class="card" id="getting-started">
+          <h2>Premiers pas</h2>
+          <p>Graveyard Cartographer superpose les plans de parcelles fournis par le bureau d’un cimetière à la vue satellite, pour que vous puissiez toucher une tombe sur le plan et obtenir sa position GPS. Vous pouvez copier les coordonnées, obtenir un itinéraire à pied dans Plans, ou suivre une flèche jusqu’à l’endroit. Chaque cimetière est un cimetière dans l’app, et chaque cimetière garde ses propres plans de parcelles ensemble.</p>
+          <p>L’app fonctionne sur iPhone, iPad et Mac, avec une app compagnon pour Apple Watch. Sur l’écran d’accueil, elle s’appelle Cartographer. Elle nécessite iOS 17 ou version ultérieure.</p>
+          <ol class="steps">
+            <li><strong>Créez un cimetière.</strong> Touchez le bouton <span class="ui">+</span> (son libellé est <span class="ui">Nouveau cimetière</span>) et trouvez le cimetière. Voir <a href="#add-graveyard">Ajouter un cimetière</a>.</li>
+            <li><strong>Ajoutez un plan de parcelles.</strong> Touchez <span class="ui">Ajouter un plan de parcelles</span> dans la bande en bas du cimetière et choisissez une photo, un fichier image ou une page de PDF. Voir <a href="#add-plot-map">Ajouter un plan de parcelles</a>.</li>
+            <li><strong>Alignez le plan.</strong> Utilisez <span class="ui">Alignement rapide</span> pour faire glisser, pincer et pivoter le plan sur la vue satellite, ou <span class="ui">Alignement précis</span> pour faire correspondre des repères. Voir <a href="#align-plot-map">Aligner un plan de parcelles</a>.</li>
+            <li><strong>Trouvez la tombe.</strong> Touchez l’emplacement de la tombe sur le plan pour placer un repère. La fiche en bas affiche sa position GPS. Voir <a href="#find-a-grave">Trouver une tombe</a>.</li>
+            <li><strong>Rendez-vous sur place.</strong> Touchez <span class="ui">Copier</span> ou <span class="ui">Itinéraire</span>, suivez la flèche et la distance, et touchez <span class="ui">Trouvé</span> à la tombe.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad : la liste des cimetières à gauche et Sunset Memorial Gardens Cemetery sur la vue satellite, avec deux feuilles de plans de parcelles dessinées sur une partie du terrain, ainsi que la bande des plans et le curseur Satellite vers Plans de parcelles en bas.">
+              </picture>
+              <figcaption>Un cimetière sur iPad, avec deux plans de parcelles dessinés sur la vue satellite. La bande en bas contient les plans de parcelles et <span class="ui">Ajouter un plan de parcelles</span>.</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad : un plan de parcelles posé sur la vue satellite d’un cimetière, estompé pour que les routes et les sections en dessous restent visibles.">
+              </picture>
+              <figcaption>Un plan de parcelles aligné sur la vue satellite. Le curseur <span class="ui">Satellite</span>–<span class="ui">Plans de parcelles</span> passe en fondu de l’un à l’autre.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Conseil : préparez-vous avant de partir</span>
+            Ajoutez et alignez vos plans de parcelles à la maison, où vous avez une bonne connexion Internet. Vos plans sont stockés avec l’app : ils sont donc disponibles au cimetière même avec un faible signal cellulaire. L’imagerie satellite elle-même a besoin d’une connexion pour se charger.
+          </div>
+        </section>
 
-        <dt>3. Alignez le plan</dt>
-        <dd>Utilisez Alignement rapide pour faire glisser, pincer et pivoter le plan sur la vue satellite jusqu’à ce que les routes, les allées et les bâtiments coïncident, puis touchez Enregistrer. Pour un ajustement plus précis, utilisez Alignement précis, expliqué ci-dessous. La liste affiche l’état de chaque plan, par exemple Non aligné, Aligné à la main, ou Aligné avec un nombre de points.</dd>
+        <section class="card" id="add-graveyard">
+          <h2>Ajouter un cimetière</h2>
+          <ol class="steps">
+            <li>Dans la liste des cimetières, touchez le bouton <span class="ui">+</span> en haut. Sur iPad et Mac, il est libellé <span class="ui">Nouveau cimetière</span>. L’écran <span class="ui">Nouveau cimetière</span> s’ouvre.</li>
+            <li>Sous <strong>Trouver le cimetière</strong>, saisissez le nom ou l’adresse du cimetière dans <span class="ui">Nom ou adresse du cimetière</span> et touchez <span class="ui">Rechercher</span>.</li>
+            <li>Touchez le bon résultat. Il est marqué <span class="ui">Choisi</span>.</li>
+            <li>Si la recherche ne le trouve pas, utilisez plutôt <strong>Ou saisir des coordonnées</strong> : saisissez la latitude et la longitude en degrés décimaux, par exemple <span class="ui">43.0350, -82.4888</span>, ou touchez <span class="ui">Utiliser ma position</span> lorsque vous êtes au cimetière.</li>
+            <li>Sous <strong>Cimetière</strong>, vérifiez ou modifiez le <span class="ui">Nom du cimetière</span>. Un petit aperçu satellite montre l’endroit que vous avez choisi.</li>
+            <li>Touchez <span class="ui">Créer un cimetière</span>. Le cimetière s’ouvre sur la vue satellite, centré sur le terrain.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Conseil</span>
+            La recherche nécessite une connexion Internet. Sans connexion, vous pouvez quand même créer le cimetière à partir de coordonnées.
+          </div>
+        </section>
 
-        <dt>4. Trouvez la tombe</dt>
-        <dd>Ouvrez le cimetière. Tous ses plans alignés sont dessinés sur la vue satellite. Utilisez le curseur pour passer en fondu de la vue satellite aux plans de parcelles. Touchez l’emplacement de la tombe sur le plan pour placer un repère (si des plans se chevauchent, le repère est placé sur celui du dessus que vous voyez), ou choisissez Saisir des coordonnées dans le menu ••• et saisissez une latitude et une longitude. La fiche en bas affiche la position GPS du repère, le plan de parcelles sur lequel il se trouve et la marge d’erreur possible de ce plan.</dd>
+        <section class="card" id="edit-graveyard">
+          <h2>Modifier un cimetière</h2>
+          <p>Ouvrez le cimetière et touchez <span class="ui">Modifier le cimetière</span> dans la fiche en bas (affichée tant qu’aucun repère n’est placé). Vous pouvez aussi toucher le cimetière dans la liste et le maintenir, puis choisir <span class="ui">Modifier le cimetière</span>.</p>
 
-        <dt>5. Rendez-vous sur place</dt>
-        <dd>Touchez Copier pour copier les coordonnées, ou Itinéraire pour ouvrir un itinéraire à pied dans Plans. Près de la tombe, suivez la flèche et la distance. Quand vous êtes à la tombe, touchez Trouvé.</dd>
-      </dl>
-    </section>
+          <h3>Modifier les détails</h3>
+          <ol class="steps">
+            <li><strong>Nom :</strong> modifiez le <span class="ui">Nom du cimetière</span>.</li>
+            <li><strong>ID du cimetière :</strong> saisissez le numéro du cimetière figurant sur sa page de site mémorial, ou collez le lien de la page. Le Coffre communautaire s’en sert pour associer les cimetières de l’app à leur cimetière. Laissez le champ vide si vous ne le connaissez pas.</li>
+            <li><strong>Site web du cimetière</strong> et <strong>Registres de parcelles en ligne :</strong> adresses web facultatives de la page du cimetière et de ses registres de parcelles en ligne.</li>
+            <li><strong>Centre :</strong> touchez <span class="ui">Centre</span> pour ouvrir une carte, puis touchez l’endroit où la vue satellite doit s’ouvrir. Choisissez un point au milieu du terrain.</li>
+            <li><strong>Notes :</strong> conservez vos propres notes sur le cimetière.</li>
+            <li>Touchez <span class="ui">Enregistrer</span>. L’app revient à l’écran précédent.</li>
+          </ol>
 
-    <section class="card" id="precise-alignment">
-      <h2>Alignement précis, expliqué</h2>
-      <p>Alignement précis aligne un plan de parcelles sur la vue satellite en faisant correspondre des repères. Vous touchez un endroit sur le plan de parcelles, puis le même endroit sur la vue satellite, et vous recommencez. Avec trois points correspondants ou plus, l’app calcule le meilleur ajustement et vous indique l’écart de chaque point, pour que vous puissiez juger la qualité de l’alignement et corriger celui qui est faux.</p>
-      <p>Vous n’êtes pas obligé de l’utiliser. Alignement rapide suffit souvent. Alignement précis vaut la peine quand vous voulez que les tombes tombent à quelques mètres près, ou quand le plan ne s’aligne pas partout à la fois à la main. Pour commencer facilement, faites d’abord un Alignement rapide. Alignement précis s’ouvre alors avec le plan déjà orienté dans le bon sens et placé à peu près au bon endroit.</p>
+          <h3>Choisir la vue sur laquelle le cimetière s’ouvre</h3>
+          <ol class="steps">
+            <li>Ouvrez le cimetière, puis déplacez, zoomez et faites pivoter la carte jusqu’à obtenir la vue souhaitée.</li>
+            <li>Touchez le bouton <span class="ui">Plus</span> (<span class="ui">•••</span>) en haut et choisissez <span class="ui">Enregistrer la vue</span>.</li>
+            <li>Un court message confirme : « Enregistré. … s’ouvrira sur cette vue. » Dès lors, le cimetière s’ouvre sur ce centre, ce zoom et cette rotation. L’alignement de vos plans de parcelles ne change pas.</li>
+          </ol>
+          <p>Le même menu <span class="ui">Plus</span> propose <span class="ui">Afficher tout le cimetière</span>, <span class="ui">Afficher le repère et moi</span> (lorsqu’un repère est placé), <span class="ui">Partager le paquet de cimetière</span> et <span class="ui">Relevés enregistrés</span>.</p>
 
-      <dl class="faq">
-        <dt>Choisir des repères</dt>
-        <dd>Choisissez de trois à six endroits visibles à la fois sur le plan de parcelles et sur la vue satellite : des angles de routes et d’allées, l’endroit où deux allées se rejoignent, les angles de bâtiments, de chapelles ou de mausolées, un portail, un mât de drapeau ou l’extrémité d’une haie. Répartissez-les sur tout le plan, idéalement près de ses coins. Évitez les pierres tombales et les arbres, difficiles à voir d’en haut, et les arbres changent avec les saisons.</dd>
+          <h3>Partager ou publier depuis Modifier le cimetière</h3>
+          <p>La section <span class="ui">Partager</span> propose <span class="ui">Partager le paquet de cimetière</span> et <span class="ui">Partager le fichier sans images</span> (voir <a href="#bundles-and-sync">Paquets et synchronisation iCloud</a>). La section <span class="ui">Le Coffre communautaire</span> affiche l’état du cimetière et le bouton pour publier ou suggérer une mise à jour (voir <a href="#community-vault">Le Coffre communautaire</a>).</p>
 
-        <dt>L’ouvrir</dt>
-        <dd>Ouvrez le plan de parcelles depuis la liste, puis touchez Alignement précis. Vous pouvez aussi toucher le plan de parcelles dans la liste et maintenir le doigt dessus, puis choisir Alignement précis.</dd>
+          <h3>Supprimer un cimetière</h3>
+          <ol class="steps">
+            <li>Dans <span class="ui">Modifier le cimetière</span>, touchez le bouton rouge <span class="ui">Supprimer le cimetière</span>. Ou balayez le cimetière vers la gauche dans la liste et touchez <span class="ui">Supprimer</span>, ou touchez-le et maintenez-le, puis choisissez <span class="ui">Supprimer le cimetière…</span>.</li>
+            <li>Confirmez avec <span class="ui">Supprimer le cimetière</span>. Ses plans de parcelles, leurs images et vos relevés enregistrés sont retirés. Si vous utilisez iCloud, ils sont aussi retirés de vos autres appareils.</li>
+          </ol>
+        </section>
 
-        <dt>L’écran</dt>
-        <dd>Le plan de parcelles est d’un côté (en haut sur un iPhone tenu à la verticale), et la vue satellite de l’autre. Pincez pour zoomer, faites glisser pour déplacer, et faites pivoter le plan de parcelles avec deux doigts. Les boutons à côté permettent de zoomer, de le faire pivoter de 90° ou d’afficher le plan entier. La bande en haut indique ce qu’il faut toucher ensuite, et la barre du bas affiche Annuler le point ainsi qu’un résumé tel que « 4 points · erreur moyenne 1,2 m ».</dd>
+        <section class="card" id="add-plot-map">
+          <h2>Ajouter un plan de parcelles</h2>
+          <p>Un plan de parcelles est une image de plan du cimetière, généralement fournie par le gardien du cimetière : une photo d’un plan papier, un fichier image ou une page d’un PDF. Un cimetière peut contenir autant de plans de parcelles que nécessaire.</p>
+          <ol class="steps">
+            <li>Ouvrez le cimetière et touchez <span class="ui">Ajouter un plan de parcelles</span>, la tuile en pointillés au bout de la bande en bas.</li>
+            <li>Sur l’écran <span class="ui">Image du plan</span>, touchez <span class="ui">Choisir dans Photos</span> pour utiliser une image ou une photo que vous avez déjà, ou <span class="ui">Choisir un PDF ou un fichier image</span> pour choisir un fichier.</li>
+            <li>Pour un PDF de plusieurs pages, utilisez <span class="ui">Page … sur …</span> pour choisir la page.</li>
+            <li>Si le plan est de travers, touchez <span class="ui">Pivoter de 90° dans le sens horaire</span> jusqu’à ce qu’il soit droit.</li>
+            <li>Touchez <span class="ui">Utiliser l’image</span>. Le plan de parcelles est ajouté et son écran s’ouvre, où vous pouvez le renommer.</li>
+            <li>Alignez-le sur la vue satellite. Voir <a href="#align-plot-map">Aligner un plan de parcelles</a>.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Conseil : les plans PDF restent nets</span>
+            Les plans ajoutés depuis un PDF restent nets quel que soit le zoom. Une photo d’un plan papier fonctionne aussi ; prenez-la bien de face, avec une lumière uniforme, pour que les bords ne soient pas déformés.
+          </div>
 
-        <dt>Faire correspondre un point</dt>
-        <dd>Touchez d’abord exactement le repère sur le plan de parcelles. Touchez ensuite le même endroit sur la vue satellite. Un ? orange sur la vue satellite indique où l’alignement actuel situe votre premier toucher. Ce n’est qu’une indication : touchez donc l’endroit où se trouve réellement le repère. La paire devient un point vert numéroté sur les deux. Recommencez pour le repère suivant, en faisant le tour du plan. Si vous touchez le mauvais endroit, Annuler le toucher oublie le premier toucher, et Annuler le point supprime la dernière paire.</dd>
+          <h3>L’écran du plan de parcelles</h3>
+          <p>Touchez la vignette d’un plan de parcelles dans la bande pour l’ouvrir. Vous pouvez ici le renommer, ajouter ou remplacer son image (<span class="ui">Ajouter une image</span> ou <span class="ui">Remplacer l’image</span>), voir son état d’alignement, ouvrir <span class="ui">Alignement rapide</span> ou <span class="ui">Alignement précis</span>, le rogner et ajouter un <strong>Crédit ou source du plan</strong>. Touchez <span class="ui">Enregistrer</span> pour conserver les modifications de nom et de crédit.</p>
 
-        <dt>Enregistrer</dt>
-        <dd>Enregistrer est disponible dès que vous avez trois points et que l’ajustement fonctionne. L’app enregistre vos points et le nouvel alignement, puis revient à l’écran précédent. Rien ne change tant que vous ne touchez pas Enregistrer, et Retour laisse l’ancien alignement tel quel.</dd>
+          <h3>Remplacer l’image d’un plan</h3>
+          <p>Touchez <span class="ui">Remplacer l’image</span> et choisissez la nouvelle image. Un remplacement de même forme conserve l’alignement. Utilisez ceci pour remplacer une image floue par le PDF du gardien, afin que l’écriture reste nette.</p>
 
-        <dt>Conseils pour des points précis</dt>
-        <dd>Zoomez sur le plan de parcelles et sur la vue satellite avant de toucher, car un toucher n’est précis que dans la mesure de ce que vous voyez. Touchez le même élément sur les deux, par exemple le même angle du même bâtiment. Les photos satellite sont souvent prises légèrement de biais, si bien que les objets hauts comme les chapelles et les arbres penchent. Utilisez l’endroit où un bâtiment touche le sol, ou des éléments plats comme les angles de routes. Trois points est le minimum, mais avec tout juste assez de points, l’ajustement paraît toujours parfait. Quatre à six points répartis sur le plan vous donnent une vraie vérification.</dd>
-      </dl>
-    </section>
+          <h3>Supprimer un plan de parcelles</h3>
+          <p>Sur l’écran du plan de parcelles, touchez le bouton rouge <span class="ui">Supprimer le plan de parcelles</span> et confirmez. Le plan, son image et son alignement sont retirés. Les relevés que vous avez enregistrés restent.</p>
+        </section>
 
-    <section class="card" id="reshape">
-      <h2>Paramètres de remodelage</h2>
-      <p>Paramètres de remodelage détermine comment le plan de parcelles peut se déformer pour rejoindre vos points, et montre la qualité de l’ajustement. Sur iPad, c’est un panneau à côté des cartes. Sur iPhone, il s’ouvre sous forme de feuille, et Terminé la ferme.</p>
-      <dl class="faq">
-        <dt>Garder la forme</dt>
-        <dd>Le choix habituel. Le plan est déplacé, pivoté et mis à l’échelle dans son ensemble, mais jamais déformé. C’est le meilleur choix pour les plans dessinés à l’échelle, comme les plans d’arpentage et la plupart des plans fournis par un bureau de cimetière.</dd>
+        <section class="card" id="trim-photo">
+          <h2>Rogner une photo ou un plan</h2>
+          <p>Le rognage délimite la partie d’un plan de parcelles à dessiner sur la vue satellite, afin que le reste (un titre, une légende, l’arrière-plan de la photo ou une zone voisine) ne gêne pas. L’image elle-même n’est jamais modifiée.</p>
+          <ol class="steps">
+            <li>Touchez la vignette du plan de parcelles dans la bande pour l’ouvrir.</li>
+            <li>Sous <strong>Rognage</strong>, touchez <span class="ui">Rogner le plan</span>. La forme commence comme un rectangle autour du plan entier.</li>
+            <li>Faites glisser les coins autour de la partie que vous voulez dessiner sur la vue satellite.</li>
+            <li>Touchez le plan pour ajouter un point si la forme n’est pas un rectangle. Pour en retirer un, sélectionnez le point et touchez <span class="ui">Retirer le point</span>.</li>
+            <li>Utilisez <span class="ui">Zoomer</span> et <span class="ui">Dézoomer</span> pour placer les coins exactement. <span class="ui">Réinitialiser</span> remet le rectangle.</li>
+            <li>Touchez <span class="ui">Enregistrer</span>.</li>
+          </ol>
 
-        <dt>Autoriser l’étirement</dt>
-        <dd>Le plan peut aussi s’étirer davantage dans un sens que dans l’autre. Utilisez-le pour les plans dessinés à main levée qui ne sont pas à l’échelle, ou pour la photo d’un plan papier prise de biais, avec quatre points ou plus bien répartis. Si un plan qui devrait être à l’échelle nécessite beaucoup d’étirement, un point est probablement faux, et le panneau vous avertit quand l’étirement est important.</dd>
+          <h3>Désactiver un rognage, ou le supprimer</h3>
+          <ul>
+            <li><strong>Voir le plan entier sans perdre la forme :</strong> désactivez <span class="ui">Rogner sur satellite</span> sur l’écran du plan de parcelles, ou touchez le plan dans la bande et maintenez-le, puis choisissez <span class="ui">Tout le plan</span>. Choisissez <span class="ui">Rogner sur satellite</span> pour le réactiver.</li>
+            <li><strong>Supprimer la forme :</strong> touchez le bouton rouge <span class="ui">Retirer le rognage</span> sur l’écran du plan de parcelles et confirmez.</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">Bon à savoir</span>
+            L’écran du plan de parcelles et les écrans d’alignement montrent toujours le plan entier. Un repère placé en dehors du rognage d’un plan se pose sur le plan en dessous, s’il y en a un.
+          </div>
+        </section>
 
-        <dt>Échelle fixe</dt>
-        <dd>L’échelle est fixée à la valeur en mètres par pixel que vous saisissez, et vos points ne font que déplacer et pivoter le plan. Utilisez-la quand vous avez confiance dans l’échelle, tirée d’une barre d’échelle par exemple, mais que vous ne trouvez qu’un ou deux repères.</dd>
+        <section class="card" id="align-plot-map">
+          <h2>Aligner un plan de parcelles</h2>
+          <p>L’alignement indique à l’app où le plan de parcelles se trouve sur la Terre. Ouvrez le plan de parcelles depuis la bande ; la section <strong>Alignement</strong> affiche son état, par exemple <em>Non aligné</em>, <em>Aligné à la main</em> ou <em>Aligné avec 4 points</em>, avec la marge d’erreur possible.</p>
 
-        <dt>Échelle, Erreur moyenne et Pire point</dt>
-        <dd>Échelle correspond aux mètres sur le terrain pour chaque pixel du plan de parcelles. Erreur moyenne est la distance typique entre l’endroit que vous avez touché sur la vue satellite et l’endroit où le plan ajusté place ce même point. Moins d’environ 2 m est très bon pour un cimetière, et plus de 5 m signifie que quelque chose ne va pas. Pire point est la plus grande erreur individuelle.</dd>
+          <h3 id="quick-align">Alignement rapide</h3>
+          <ol class="steps">
+            <li>Sur l’écran du plan de parcelles, touchez <span class="ui">Alignement rapide</span>.</li>
+            <li>Faites glisser le plan pour le déplacer, pincez pour le redimensionner et pivotez avec deux doigts pour le tourner, jusqu’à ce que les routes, les allées et les bâtiments correspondent à la vue satellite. Les boutons permettent un réglage fin : <span class="ui">Pivoter</span>, <span class="ui">Agrandir</span> et <span class="ui">Réduire</span>.</li>
+            <li>Pour déplacer plutôt la vue satellite en dessous, passez <strong>Les gestes déplacent</strong> sur <span class="ui">Déplacer la vue satellite</span>, puis revenez à <span class="ui">Déplacer l’image du plan</span>.</li>
+            <li>Activez <span class="ui">Afficher les autres plans</span> si vous voulez voir vos autres plans et le texte en dessous comme référence.</li>
+            <li>Touchez <span class="ui">Enregistrer</span>.</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">Remarque</span>
+            Alignement rapide et Alignement précis se remplacent l’un l’autre. Enregistrer un Alignement rapide après un Alignement précis supprime les points correspondants, et l’écran Alignement rapide vous avertit d’abord.
+          </div>
 
-        <dt>Supprimer un point</dt>
-        <dd>Touchez Paramètres de remodelage dans la barre du bas. Sous Points, balayez vers la gauche le point à supprimer et touchez Supprimer, puis confirmez. Pour supprimer le dernier point ajouté, vous pouvez aussi toucher Annuler le point dans la barre du bas. L’ajustement et la liste des erreurs se mettent à jour immédiatement, et l’alignement enregistré ne change pas tant que vous ne touchez pas Enregistrer. Les points qui ont encore leur nom par défaut, comme « Point 7 », sont renumérotés pour correspondre au plan après une suppression. Les points que vous avez nommés vous-même gardent leur nom.</dd>
+          <h3 id="precise-alignment">Alignement précis</h3>
+          <p>Alignement précis fait correspondre des repères. Vous touchez un endroit sur le plan de parcelles, puis le même endroit sur la vue satellite, et vous recommencez. Avec trois points correspondants ou plus, l’app calcule le meilleur ajustement et vous indique l’écart de chaque point. Cela vaut la peine quand vous voulez que les tombes tombent à quelques mètres près, ou quand le plan ne s’aligne pas partout à la fois à la main. Pour commencer facilement, faites d’abord un Alignement rapide, afin qu’Alignement précis s’ouvre avec le plan déjà orienté dans le bon sens.</p>
+          <ol class="steps">
+            <li>Sur l’écran du plan de parcelles, touchez <span class="ui">Alignement précis</span>. Le plan de parcelles est d’un côté (en haut sur un iPhone tenu à la verticale) et la vue satellite de l’autre.</li>
+            <li><strong>Étape 1 :</strong> touchez exactement un repère sur le plan de parcelles, par exemple un coin de route, un coin de bâtiment ou un portail.</li>
+            <li><strong>Étape 2 :</strong> touchez le même endroit sur la vue satellite. Un <strong>?</strong> orange montre où l’alignement actuel pense que se trouve votre premier toucher ; ce n’est qu’une indication. La paire devient un point vert numéroté sur les deux.</li>
+            <li>Recommencez pour d’autres repères, répartis sur tout le plan, idéalement près de ses coins. Quatre à six points donnent une vraie vérification de l’ajustement.</li>
+            <li>Si vous touchez le mauvais endroit, <span class="ui">Annuler le toucher</span> oublie le premier toucher, et <span class="ui">Annuler le point</span> retire la dernière paire.</li>
+            <li>Touchez <span class="ui">Enregistrer</span> dès que vous avez trois points et que l’ajustement fonctionne. Rien ne change tant que vous n’enregistrez pas ; revenir en arrière laisse l’ancien alignement tel quel.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad : l’écran Alignement précis avec le plan de parcelles en haut et la vue satellite en bas, chacun montrant 12 points verts numérotés correspondants répartis sur le cimetière.">
+              </picture>
+              <figcaption>Alignement précis : points numérotés correspondants sur le plan de parcelles (en haut) et sur la vue satellite (en bas).</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad : la feuille Paramètres de remodelage par-dessus Alignement précis, avec Garder la forme, Autoriser l’étirement (coché) et Échelle fixe, et le résultat indiquant l’échelle, l’erreur moyenne et le pire point.">
+              </picture>
+              <figcaption>Paramètres de remodelage : choisissez comment le plan peut se déformer et vérifiez l’ajustement.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Conseils pour des points précis</span>
+            Zoomez sur les deux vues avant de toucher. Utilisez des éléments plats comme les angles de routes ou l’endroit où un bâtiment touche le sol, car les objets hauts penchent sur les photos satellite. Évitez les pierres tombales et les arbres.
+          </div>
 
-        <dt>Erreur à chaque point</dt>
-        <dd>Chaque point est listé avec son erreur, le pire en premier. Un point bien moins bon que les autres est marqué « vérifier ». Cela signifie généralement que les deux touchers n’étaient pas au même endroit. Supprimez ce point et refaites la correspondance, plus soigneusement ou avec un autre repère. Si toutes les erreurs sont semblables mais importantes, le plan n’est peut-être pas à l’échelle : essayez alors Autoriser l’étirement.</dd>
-      </dl>
-    </section>
+          <h3 id="reshape">Paramètres de remodelage</h3>
+          <p><span class="ui">Paramètres de remodelage</span>, dans la barre du bas d’Alignement précis, choisit comment le plan de parcelles peut changer de forme pour rejoindre vos points, et montre la qualité de l’ajustement. Sur iPad et Mac, c’est un panneau à côté des plans. Sur iPhone, il s’ouvre comme une feuille, et <span class="ui">Terminé</span> le ferme.</p>
+          <ul>
+            <li><strong>Garder la forme :</strong> le choix habituel. Le plan est déplacé, pivoté et mis à l’échelle dans son ensemble, sans jamais être déformé. Idéal pour les plans dessinés à l’échelle.</li>
+            <li><strong>Autoriser l’étirement :</strong> le plan peut aussi s’étirer davantage dans un sens que dans l’autre. Utilisez-le pour des plans croquis qui ne sont pas à l’échelle, ou pour une photo prise de biais, avec quatre points ou plus bien répartis.</li>
+            <li><strong>Échelle fixe :</strong> l’échelle reste à la valeur en mètres par pixel que vous saisissez, et vos points ne font que déplacer et pivoter le plan. Utilisez-la lorsque vous faites confiance à l’échelle mais ne trouvez qu’un ou deux repères.</li>
+          </ul>
+          <p><strong>Échelle</strong>, <strong>Erreur moyenne</strong> et <strong>Pire point</strong> résument l’ajustement. Une erreur moyenne inférieure à environ 2 m est très bonne pour un cimetière, et au-delà de 5 m, quelque chose ne va pas. Sous <strong>Erreur à chaque point</strong>, chaque point est listé, le pire en premier, et un point bien pire que les autres est marqué « vérifier ».</p>
+          <p>Pour supprimer un point, ouvrez <span class="ui">Paramètres de remodelage</span>, balayez le point vers la gauche sous <strong>Points</strong>, touchez <span class="ui">Supprimer</span> et confirmez. L’alignement enregistré ne change pas tant que vous n’avez pas touché <span class="ui">Enregistrer</span>.</p>
 
-    <section class="card" id="layers">
-      <h2>Calques, rognage et texte</h2>
-      <p>Quand un cimetière compte plusieurs plans de parcelles, ou que vous ajoutez du texte, les plans et le texte sont des calques sur la vue satellite. Vous pouvez choisir lequel est au-dessus, en masquer certains, rogner un plan pour ne garder que la partie utile, et écrire des notes sur la carte. Les images des plans de parcelles elles-mêmes ne sont jamais modifiées.</p>
-      <dl class="faq">
-        <dt>Choisir le plan au-dessus</dt>
-        <dd>Touchez et maintenez la vignette d’un plan dans la bande en bas de l’écran du cimetière, ou touchez et maintenez le plan de parcelles dans la liste. Choisissez Premier plan pour le dessiner au-dessus des autres, ou Arrière-plan pour le dessiner en dessous. L’ordre est enregistré avec le cimetière. Quand vous placez un repère là où des plans se chevauchent, il se pose sur le plan du dessus que vous voyez, et la fiche affiche donc le nom et la précision de ce plan.</dd>
+          <h3 id="layers">Calques : ordre et masquage</h3>
+          <p>Quand un cimetière compte plusieurs plans de parcelles, ou que vous ajoutez du texte, ce sont des calques sur la vue satellite.</p>
+          <ul>
+            <li><strong>Quel plan est au-dessus :</strong> touchez la vignette d’un plan dans la bande et maintenez-la, puis choisissez <span class="ui">Premier plan</span> ou <span class="ui">Arrière-plan</span>. Un repère placé là où les plans se chevauchent se pose sur le plan du dessus que vous voyez.</li>
+            <li><strong>Masquer un plan :</strong> touchez-le et maintenez-le, puis choisissez <span class="ui">Masquer sur la carte</span>. Il reste dans la bande, atténué, avec un badge d’œil barré. Touchez-le à nouveau et maintenez-le, puis choisissez <span class="ui">Afficher sur la carte</span> pour le faire revenir.</li>
+            <li><strong>Fondu :</strong> faites glisser le curseur <span class="ui">Satellite</span>–<span class="ui">Plans de parcelles</span> pour passer en fondu de la vue satellite aux plans de parcelles.</li>
+          </ul>
+        </section>
 
-        <dt>Masquer un plan</dt>
-        <dd>Dans le même menu obtenu par toucher prolongé, choisissez Masquer sur la carte. Le plan n’est plus dessiné sur la vue satellite. Sa vignette reste dans la bande et dans la liste, estompée, avec un badge en forme d’œil barré. Pour le faire réapparaître, touchez-le et maintenez, puis choisissez Afficher sur la carte. Un plan masqué n’est pas utilisé pour le nom « Sur le plan … » d’un repère, mais il sert toujours quand vous recherchez une parcelle.</dd>
+        <section class="card" id="text-notes">
+          <h2>Notes de texte</h2>
+          <p>Les notes de texte sont des libellés dessinés sur la vue satellite, comme un nom de section ou un rappel. Ce sont des calques comme les plans de parcelles, mais elles ne servent pas à trouver des tombes.</p>
+          <h3>Ajouter du texte</h3>
+          <ol class="steps">
+            <li>Ouvrez le cimetière et touchez <span class="ui">Ajouter du texte</span>, à côté de <span class="ui">Ajouter un plan de parcelles</span> dans la bande en bas.</li>
+            <li>Saisissez le texte dans <span class="ui">Saisissez le texte</span>. Il peut avoir plusieurs lignes.</li>
+            <li>Choisissez une couleur dans la palette, ou touchez <span class="ui">Autre couleur</span> pour n’importe quelle couleur. Choisissez la graisse <strong>Normal</strong>, <strong>Gras</strong> ou <strong>Très gras</strong>.</li>
+            <li>Touchez <span class="ui">Placer sur la carte</span>. Faites glisser pour déplacer le texte, pincez pour le redimensionner et pivotez avec deux doigts pour le tourner. Les boutons permettent un réglage fin de la rotation et de la taille.</li>
+            <li>Touchez <span class="ui">Enregistrer</span>.</li>
+          </ol>
+          <h3>Modifier, déplacer ou supprimer du texte</h3>
+          <ul>
+            <li>Touchez la vignette du texte dans la bande pour modifier ses mots, sa couleur ou sa graisse.</li>
+            <li>Touchez-le et maintenez-le pour choisir <span class="ui">Modifier texte et couleur</span>, <span class="ui">Déplacer et redimensionner</span>, <span class="ui">Premier plan</span>, <span class="ui">Arrière-plan</span>, <span class="ui">Masquer sur la carte</span> ou <span class="ui">Supprimer le texte…</span>.</li>
+            <li>Dans l’éditeur de texte, le bouton rouge <span class="ui">Supprimer le texte</span> le retire. La suppression demande toujours une confirmation.</li>
+          </ul>
+          <p>Le texte a un fin contour pour rester lisible sur l’herbe et les arbres, et il s’estompe avec les plans de parcelles quand vous déplacez le curseur.</p>
+        </section>
 
-        <dt>Rogner un plan</dt>
-        <dd>Si un plan en recouvre un autre, ou montre un titre, une légende ou une zone voisine dont vous n’avez pas besoin sur la vue satellite, ouvrez le plan de parcelles et touchez Rogner le plan. La forme commence comme un rectangle autour du plan entier. Faites glisser ses coins autour de la partie que vous voulez voir, touchez le plan pour ajouter un point, et sélectionnez un point puis touchez Retirer le point pour l’enlever. Zoomer et Dézoomer vous aident à placer les coins exactement, et Réinitialiser remet le rectangle en place. Touchez Enregistrer pour conserver la forme. Les parties en dehors de la forme sont exclues uniquement de la vue satellite. L’image n’est pas modifiée, et l’écran du plan de parcelles ainsi que les écrans d’alignement montrent toujours le plan entier.</dd>
+        <section class="card" id="find-a-grave">
+          <h2>Trouver une tombe</h2>
+          <ol class="steps">
+            <li>Ouvrez le cimetière. Tous ses plans alignés sont dessinés sur la vue satellite. Utilisez le curseur pour passer en fondu de la vue satellite aux plans de parcelles.</li>
+            <li>Touchez l’emplacement de la tombe sur le plan pour placer un repère. Ou touchez <span class="ui">Saisir des coordonnées</span> dans la fiche en bas, saisissez la latitude et la longitude (le sud et l’ouest sont négatifs), et touchez <span class="ui">Placer le repère</span>.</li>
+            <li>La fiche affiche la position GPS du repère, le plan de parcelles sur lequel il se trouve et la marge d’erreur possible de ce plan, par exemple « Sur le plan Hartwell · ± 4 m ».</li>
+            <li>Touchez <span class="ui">Copier</span> pour copier les coordonnées, ou <span class="ui">Itinéraire</span> pour ouvrir un itinéraire à pied dans Plans.</li>
+            <li>Près de la tombe, suivez la flèche et la distance dans la fiche.</li>
+            <li>À la tombe, touchez <span class="ui">Trouvé</span> pour enregistrer un relevé précis, ou touchez <span class="ui">Retirer le repère</span> pour effacer le repère.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad : un repère rouge placé sur un plan de parcelles par-dessus la vue satellite, avec la fiche en dessous montrant les coordonnées, Copier et Itinéraire, une flèche bleue avec la distance et la direction, Retirer le repère et Trouvé.">
+              </picture>
+              <figcaption>Un repère placé, avec ses coordonnées, <span class="ui">Copier</span>, <span class="ui">Itinéraire</span>, la flèche de marche et la distance, et <span class="ui">Trouvé</span>.</figcaption>
+            </figure>
+          </div>
 
-        <dt>Désactiver un rognage, ou le supprimer</dt>
-        <dd>Un rognage enregistré est utilisé sur la vue satellite par défaut. Pour revoir le plan entier sans perdre la forme, désactivez Rogner sur satellite sur l’écran du plan de parcelles, ou touchez et maintenez le plan dans la bande ou la liste et choisissez Tout le plan. Rogner sur satellite dans ce menu le réactive. Pour supprimer la forme, touchez Retirer le rognage sur l’écran du plan de parcelles et confirmez. Un repère placé en dehors du rognage d’un plan se pose sur le plan en dessous, s’il y en a un.</dd>
+          <h3 id="found-it">Trouvé et relevés enregistrés</h3>
+          <ol class="steps">
+            <li>Tenez-vous à la tombe et touchez <span class="ui">Trouvé</span>. L’app moyenne les lectures GPS pendant que vous restez immobile, pendant environ 15 secondes.</li>
+            <li>Si vous ne pouvez pas attendre, touchez <span class="ui">Utiliser ce que j’ai</span>.</li>
+            <li>Lorsque la position est capturée, ajoutez éventuellement un <span class="ui">ID de mémorial</span> et un <span class="ui">Nom</span>, puis touchez <span class="ui">Enregistrer le relevé</span>, ou <span class="ui">Ignorer</span>.</li>
+          </ol>
+          <p>Après trois relevés sur le même plan de parcelles, l’app affine l’alignement de ce plan à partir d’eux. Pour voir vos relevés, touchez <span class="ui">Plus</span> (<span class="ui">•••</span>) et choisissez <span class="ui">Relevés enregistrés</span>, où vous pouvez les renommer, les supprimer ou les exporter. Les relevés vous appartiennent : ils se synchronisent vers vos autres appareils avec iCloud, mais ne font jamais partie d’un cimetière ou d’un paquet partagé.</p>
 
-        <dt>Ajouter du texte</dt>
-        <dd>Touchez Ajouter du texte, à côté de Ajouter un plan de parcelles dans la bande ou sous le cimetière dans la liste. Saisissez le texte ; il peut comporter plusieurs lignes. Choisissez une couleur dans la palette, ou touchez Autre couleur pour n’importe quelle couleur, et choisissez une graisse Normal, Gras ou Très gras. Touchez ensuite Placer sur la carte. Le texte apparaît sur la vue satellite, où vous le faites glisser pour le déplacer, le pincez pour le dimensionner et le faites pivoter avec deux doigts, exactement comme dans Alignement rapide. Les boutons permettent de régler finement la rotation et la taille. Touchez Enregistrer pour le conserver. Le texte a un fin contour pour rester lisible sur l’herbe et les arbres, et il s’estompe avec les plans de parcelles quand vous déplacez le curseur Satellite–Plans de parcelles.</dd>
+          <h3 id="live-activity">Activité en direct pendant que vous marchez</h3>
+          <p>Sur iPhone, placer un repère démarre une activité en direct qui affiche la distance jusqu’au repère et une flèche pointant vers lui, sur l’écran verrouillé et dans la Dynamic Island, même lorsque le téléphone est verrouillé. Touchez-la pour revenir au cimetière. Elle se termine lorsque vous touchez <span class="ui">Retirer le repère</span>, marquez la tombe comme trouvée ou quittez l’app. Si elle n’apparaît pas, vérifiez Réglages, puis Cartographer, puis Activités en direct.</p>
+        </section>
 
-        <dt>Modifier ou supprimer du texte</dt>
-        <dd>Touchez la vignette du texte dans la bande, ou le texte dans la liste, pour modifier ses mots, sa couleur ou sa graisse. Touchez-le et maintenez pour choisir Modifier texte et couleur, Déplacer et redimensionner, Premier plan, Arrière-plan, Masquer sur la carte ou Supprimer le texte. La suppression demande toujours une confirmation au préalable. Le texte est un calque comme un plan de parcelles : il peut donc être au-dessus ou en dessous des plans, mais il ne sert pas à trouver des tombes.</dd>
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch et Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>Placez un repère sur votre iPhone. Le repère est envoyé à la Watch, qui affiche une flèche et la distance.</li>
+            <li>La Watch vous tapote le poignet quand le repère arrive, quand vous approchez et quand vous arrivez.</li>
+            <li>À la tombe, touchez <span class="ui">Trouvé</span> sur la Watch. Le relevé est envoyé à votre iPhone ; la prochaine fois que Cartographer y est au premier plan, vous pouvez le vérifier et toucher <span class="ui">Enregistrer le relevé</span> ou <span class="ui">Ignorer</span>.</li>
+            <li>Touchez <span class="ui">Mettre en pause</span> pour cesser d’utiliser la localisation, et <span class="ui">Reprendre le guidage</span> pour recommencer.</li>
+          </ol>
+          <p>Sur une Apple Watch jumelée avec watchOS 11 ou version ultérieure, l’activité en direct apparaît aussi dans la pile intelligente. Pour que l’app de la Watch passe au premier plan tant qu’un repère est actif, ouvrez Réglages sur la Watch, puis Pile intelligente, puis Activités en direct, activez Lancement automatique des activités en direct, et réglez Cartographer pour qu’il ouvre l’app.</p>
 
-        <dt>Les autres plans dans Alignement rapide</dt>
-        <dd>Alignement rapide masque vos autres plans de parcelles et le texte pendant que vous alignez un plan, pour qu’ils ne recouvrent pas le plan que vous placez. Activez Afficher les autres plans pour les voir en dessous comme référence.</dd>
-      </dl>
-    </section>
+          <h3>Mac</h3>
+          <p>L’app Mac sert à préparer les cimetières : ajouter des cimetières et des plans de parcelles, aligner, rogner, notes de texte, placer des repères, <span class="ui">Saisir des coordonnées</span>, <span class="ui">Copier</span>, <span class="ui">Itinéraire</span>, le partage et Le Coffre communautaire fonctionnent de la même façon. Marcher jusqu’à un repère avec la flèche et la distance, et <span class="ui">Trouvé</span>, sont disponibles sur iPhone, iPad et Apple Watch, où il y a le GPS. Les relevés enregistrés là se synchronisent vers le Mac avec iCloud. La barre des menus propose des commandes pour <span class="ui">Nouveau cimetière</span>, <span class="ui">Importer un cimetière</span>, <span class="ui">Modifier le cimetière</span>, <span class="ui">Saisir des coordonnées</span>, <span class="ui">Enregistrer la vue</span>, <span class="ui">Coffre</span> et <span class="ui">Aide</span>.</p>
+        </section>
 
-    <section class="card" id="live-activity">
-      <h2>Activité en direct pendant que vous marchez vers un repère</h2>
-      <p>Sur iPhone, placer un repère démarre une activité en direct qui affiche la distance jusqu’au repère et une flèche verte pointant vers lui. Elle reste à l’écran pendant que vous marchez, même si le téléphone est verrouillé ou si vous utilisez une autre app.</p>
-      <dl class="faq">
-        <dt>Où elle s’affiche</dt>
-        <dd>Sur l’écran verrouillé, et dans la Dynamic Island sur les iPhone qui en ont une. Touchez la Dynamic Island et maintenez pour voir la vue complète, avec le repère, le plan de parcelles sur lequel il se trouve, la distance, la flèche et la marge d’erreur possible du repère. Sur une Apple Watch jumelée avec watchOS 11 ou version ultérieure, elle apparaît aussi dans la pile intelligente.</dd>
+        <section class="card" id="bundles-and-sync">
+          <h2>Paquets et synchronisation iCloud</h2>
+          <h3>Partager un paquet de cimetière</h3>
+          <ol class="steps">
+            <li>Choisissez <span class="ui">Partager le paquet de cimetière</span> dans <span class="ui">Modifier le cimetière</span>, dans le menu <span class="ui">Plus</span> (<span class="ui">•••</span>), ou en touchant le cimetière dans la liste et en le maintenant.</li>
+            <li>Envoyez le fichier .zip comme vous le souhaitez, par exemple avec AirDrop, Mail ou Messages. Il contient le cimetière et toutes ses images de plans de parcelles, y compris l’ordre des calques, les plans masqués, les rognages et le texte. Les relevés enregistrés ne sont jamais inclus.</li>
+          </ol>
+          <p><span class="ui">Partager le fichier sans images</span> dans Modifier le cimetière (ou <span class="ui">Partager le fichier de cimetière (sans images)</span> dans le menu de la liste) n’envoie que les alignements. Le fichier est bien plus petit, et l’autre appareil ajoute chaque image lui-même.</p>
 
-        <dt>La toucher</dt>
-        <dd>Touchez l’activité en direct sur l’iPhone pour revenir à la vue satellite de ce cimetière. Sur la Watch, touchez la carte dans la pile intelligente pour ouvrir l’app Cartographer sur la Watch, qui vous guide déjà vers le même repère.</dd>
+          <h3>Importer un cimetière partagé par quelqu’un</h3>
+          <ol class="steps">
+            <li>Touchez <span class="ui">Importer un cimetière</span> en bas de la liste des cimetières, ou ouvrez le fichier .zip et choisissez Cartographer.</li>
+            <li>Vérifiez l’aperçu. Si vous avez déjà ce cimetière, choisissez <span class="ui">Remplacer</span> (vos relevés et le nom du cimetière sont conservés) ou <span class="ui">Conserver les deux</span>. Sinon, touchez <span class="ui">Importer</span>.</li>
+            <li>Si plusieurs fichiers sont importés en même temps, les cimetières que vous avez déjà sont ignorés.</li>
+          </ol>
 
-        <dt>Ouvrir l’app de la Watch automatiquement</dt>
-        <dd>Sur la Watch, ouvrez Réglages, puis Pile intelligente, puis Activités en direct. Activez Lancement automatique des activités en direct, et réglez Cartographer pour qu’il ouvre l’app. Ensuite, l’app Cartographer sur la Watch passe au premier plan quand vous levez le poignet alors qu’un repère est actif.</dd>
+          <h3>Synchronisation iCloud</h3>
+          <p>Quand vous êtes connecté à iCloud avec iCloud Drive activé, vos cimetières, plans de parcelles, textes et relevés enregistrés se synchronisent entre votre iPhone, votre iPad et votre Mac, et la liste des cimetières indique quand la synchronisation est utilisée. Les plans se téléchargent en arrière-plan pour fonctionner hors ligne au cimetière. Si le même cimetière est modifié sur deux appareils en même temps, les deux versions sont conservées, et la plus ancienne reçoit « (copie) » après son nom. Sans iCloud, tout reste sur l’appareil ; partagez un paquet de cimetière comme sauvegarde.</p>
+          <div class="callout">
+            <span class="callout-title">Versions de développement et App Store</span>
+            La synchronisation iCloud Drive utilise les mêmes fichiers pour les versions installées depuis Xcode, TestFlight et l’App Store : vos cimetières passent donc de l’une à l’autre.
+          </div>
+        </section>
 
-        <dt>Quand elle se termine</dt>
-        <dd>L’activité en direct se termine quand vous touchez Retirer le repère, quand la tombe est marquée comme trouvée avec Trouvé sur l’iPhone ou la Watch, ou quand vous quittez l’app. Placer un nouveau repère la met à jour. Pour économiser la batterie, elle se termine aussi après 30 minutes pendant lesquelles l’iPhone est resté verrouillé ou a affiché une autre app, ou 5 minutes après votre arrivée au repère si l’app n’est pas à l’écran. Si le repère est toujours en place, l’activité en direct revient quand vous rouvrez Cartographer.</dd>
+        <section class="card" id="community-vault">
+          <h2>Le Coffre communautaire</h2>
+          <p>Le Coffre communautaire est la bibliothèque publique des cimetières que d’autres personnes ont cartographiés. Touchez <span class="ui">Coffre</span> en bas de la liste des cimetières pour l’ouvrir. La publication et les suggestions nécessitent d’être connecté à iCloud.</p>
 
-        <dt>La position quand le téléphone est verrouillé</dt>
-        <dd>Tant qu’un repère placé est actif sur iPhone, l’app continue d’utiliser votre position quand le téléphone est verrouillé ou qu’une autre app est au premier plan, pour que l’activité en direct ainsi que la flèche et la distance dans l’app restent à jour. Un indicateur bleu s’affiche pendant ce temps. L’app utilise uniquement l’autorisation de localisation que vous avez accordée pour l’utilisation de l’app, et ne demande jamais à utiliser votre position en permanence. Quand le téléphone est verrouillé ou qu’une autre app est au premier plan, la boussole continue de fonctionner, si bien que la flèche sur l’écran verrouillé continue de tourner avec vous. Cela s’arrête quand vous touchez Retirer le repère, marquez la tombe comme trouvée avec Trouvé sur l’iPhone ou la Watch, passez à un autre cimetière, ou quittez l’app. Cela s’arrête aussi pour économiser la batterie après 30 minutes hors de l’écran, ou 5 minutes après votre arrivée au repère, et reprend quand vous ouvrez Cartographer. Votre position reste sur vos appareils.</dd>
+          <h3>Trouver et télécharger un cimetière</h3>
+          <ol class="steps">
+            <li>Regardez sous <span class="ui">Près de moi</span>, utilisez <span class="ui">Rechercher</span> par nom de cimetière ou par ville, ou ouvrez <span class="ui">Carte</span> et touchez un repère. <span class="ui">Les miens</span> liste les cimetières que vous gérez et les suggestions que vous avez envoyées.</li>
+            <li>Ouvrez un cimetière pour voir ses plans de parcelles, qui le gère et son historique.</li>
+            <li>Touchez <span class="ui">Télécharger</span>. Il est enregistré comme un cimetière ordinaire que vous pouvez modifier ; vos modifications ne touchent jamais la copie publique.</li>
+            <li>Si vous avez déjà ce cimetière, choisissez <span class="ui">Remplacer</span> ou <span class="ui">Conserver les deux</span>.</li>
+          </ol>
+          <p>Lorsqu’un cimetière que vous avez téléchargé a une version plus récente dans le Coffre, son écran propose <span class="ui">Mettre à jour</span> ; <span class="ui">Plus tard</span> masque cela jusqu’à l’apparition d’une version encore plus récente. Si vous avez modifié votre copie, il propose plutôt <span class="ui">Enregistrer comme copie</span> ou <span class="ui">Remplacer</span>. Les résultats sont conservés un moment ; touchez <span class="ui">Actualiser</span> pour vérifier à nouveau.</p>
 
-        <dt>Si l’activité en direct ne s’affiche pas</dt>
-        <dd>Les activités en direct peuvent être désactivées. Vérifiez Réglages, puis Cartographer, puis Activités en direct. L’activité en direct n’existe que sur iPhone.</dd>
-      </dl>
-    </section>
+          <h3>Publier un cimetière</h3>
+          <ol class="steps">
+            <li>Ouvrez le cimetière, touchez <span class="ui">Modifier le cimetière</span>, et enregistrez d’abord toute modification.</li>
+            <li>Sous <strong>Le Coffre communautaire</strong>, touchez <span class="ui">Publier dans Le Coffre communautaire</span>.</li>
+            <li>Si le cimetière n’a pas d’ID de cimetière, trouvez la page du cimetière et touchez <span class="ui">Utiliser ce cimetière</span>.</li>
+            <li>Vérifiez ce qui devient public. Sous <strong>Texte rendu public</strong>, désactivez tout ce que vous ne voulez pas partager. Les relevés Trouvé et vos notes personnelles ne sont jamais inclus.</li>
+            <li>Une preuve sur place est nécessaire : soyez au cimetière, ou ayez un relevé Trouvé enregistré là. Ajoutez une note de version facultative, confirmez <span class="ui">Je ne partage que les plans que j’ai le droit de partager.</span>, acceptez les Conditions d’utilisation la première fois, et touchez <span class="ui">Publier</span>.</li>
+          </ol>
+          <p>La première copie publique fait de vous le gestionnaire du cimetière. Publier à nouveau crée sa version suivante. Si vous avez publié dans un Coffre de test pendant le développement, publier depuis la version App Store ou TestFlight le publie proprement dans le Coffre public.</p>
 
-    <section class="card" id="faq">
-      <h2>Questions fréquentes</h2>
-      <dl class="faq">
-        <dt>Que signifie « ± 4 m » sur un plan ?</dt>
-        <dd>C’est la marge d’erreur possible d’une position de tombe tirée de ce plan de parcelles. Pour un plan aligné avec des points, c’est environ 1,6 fois l’erreur moyenne plus 2 m. Un plan aligné à la main avec Alignement rapide affiche une erreur typique de 8 m.</dd>
+          <h3>Suggérer une mise à jour</h3>
+          <p>Si quelqu’un d’autre gère le cimetière, Modifier le cimetière affiche plutôt <span class="ui">Suggérer une mise à jour</span>. Vérifiez les modifications, ajoutez une note facultative au gestionnaire, et touchez <span class="ui">Envoyer la suggestion</span>. Le gestionnaire accepte ou refuse chaque modification.</p>
 
-        <dt>Dans quelles unités les distances sont-elles affichées ?</dt>
-        <dd>Sur iPhone et iPad, les distances et les valeurs de précision suivent le réglage Système de mesure de votre appareil, dans Réglages, Général, Langue et région. Avec États-Unis ou Royaume-Uni, vous voyez des pieds et des miles ; avec Métrique, des mètres et des kilomètres. Par exemple, la distance pendant que vous marchez vers un repère, la précision GPS dans Trouvé et les erreurs dans Alignement précis utilisent tous un seul système. L’Apple Watch suit le même réglage.</dd>
+          <h3>Examiner les suggestions</h3>
+          <p>Si vous gérez un cimetière et que des suggestions sont en attente, le cimetière affiche <span class="ui">Examiner les suggestions</span>, et le bouton <span class="ui">Coffre</span> reçoit un point. Ouvrez une suggestion pour voir chaque modification avant et après, désactivez toute modification que vous ne voulez pas, et touchez <span class="ui">Tout accepter</span>, <span class="ui">Accepter la sélection</span> ou <span class="ui">Refuser</span>. <span class="ui">Aperçu</span> montre d’abord le résultat.</p>
 
-        <dt>Ai-je besoin d’une connexion Internet ?</dt>
-        <dd>L’imagerie satellite et la recherche de cimetières en ont besoin. Vos cimetières et plans de parcelles sont stockés avec l’app et, quand iCloud est activé, ils se téléchargent en arrière-plan pour être disponibles quand vous êtes au cimetière.</dd>
+          <h3>Prendre la gestion</h3>
+          <p>Si un cimetière du Coffre n’a pas de gestionnaire, ouvrez-le et touchez <span class="ui">Prendre la gestion</span>. Cela nécessite une preuve sur place. Vous publiez ensuite votre copie et répondez aux suggestions qui la concernent.</p>
 
-        <dt>Qu’est-ce que Trouvé ?</dt>
-        <dd>Quand vous êtes à la tombe, touchez Trouvé. L’app fait la moyenne d’environ 15 relevés GPS pendant que vous restez immobile, puis vous touchez Enregistrer le relevé, avec un ID de mémorial et un Nom facultatifs. Après trois relevés sur le même plan de parcelles, l’app en tire un alignement affiné de ce plan. Vos relevés sont listés sous ••• puis Relevés enregistrés. Trouvé a besoin de votre position : s’il est absent, vérifiez que la localisation est autorisée pour Cartographer dans Réglages.</dd>
+          <h3>Signaler un problème</h3>
+          <p>Pour signaler une image publiée, utilisez <span class="ui">Signaler</span> ou <span class="ui">Signaler cette image</span> sur la page du cimetière ou sur une suggestion, choisissez un motif et touchez <span class="ui">Envoyer le signalement</span>. Les titulaires de droits d’auteur, et toute personne qui a besoin de l’admin du Coffre, peuvent écrire à <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+        </section>
 
-        <dt>Comment faire pour qu’un cimetière s’ouvre sur la vue que je veux ?</dt>
-        <dd>Zoomez et faites pivoter la carte comme vous le souhaitez, puis choisissez Enregistrer la vue dans le menu •••. Le cimetière s’ouvre désormais sur ce centre, ce zoom et cette rotation. L’alignement de vos plans de parcelles ne change pas. Les cimetières enregistrés avant l’ajout de cette fonction s’ouvrent avec le nord en haut.</dd>
+        <section class="card" id="troubleshooting">
+          <h2>Dépannage et FAQ</h2>
+          <dl class="faq">
+            <dt>Enregistrer est grisé dans Alignement précis.</dt>
+            <dd>Il vous faut au moins trois points, ou un seul avec Échelle fixe, et un ajustement qui fonctionne. Vérifiez le message dans Paramètres de remodelage. Par exemple, « Les points sont tous alignés » signifie que vous devez ajouter un point sur le côté.</dd>
 
-        <dt>Comment utiliser l’Apple Watch ?</dt>
-        <dd>Placez un repère sur votre iPhone, et le repère est envoyé à la Watch. La Watch affiche une flèche et la distance. Elle vous tapote le poignet quand le repère arrive, quand vous approchez et quand vous arrivez. Si l’app de la Watch n’est pas à l’écran mais fonctionne encore quand un repère est placé, une courte notification « Repère placé » vous tapote le poignet à la place. Si l’app de la Watch est complètement fermée, le repère parvient quand même à la Watch, mais la Watch ne tapote pas. Vous pouvez toujours voir le repère dans l’activité en direct sur la Watch, et l’app de la Watch l’affiche la prochaine fois que vous l’ouvrez. L’iPhone lui-même ne vibre pas quand vous placez un repère. Quand l’app de la Watch n’est pas à l’écran, elle utilise un GPS basse consommation pour économiser la batterie, et cesse d’utiliser le GPS après 30 minutes, 5 minutes après votre arrivée si vous restez sur place, ou quand Trouvé se termine sur la Watch ou est enregistré sur l’iPhone. Ouvrir l’app de la Watch relance le guidage. Vous pouvez aussi toucher Mettre en pause pour arrêter la localisation, ou toucher Trouvé sur la Watch. Le relevé est envoyé à votre iPhone, et la prochaine fois que l’app est au premier plan, vous pouvez le vérifier et toucher Enregistrer le relevé ou Ignorer.</dd>
+            <dt>Mon plan s’est retrouvé tordu, écrasé ou très décalé.</dt>
+            <dd>Deux points ont probablement été inversés, par exemple le point 2 du plan de parcelles associé à l’emplacement du point 3 sur la vue satellite. Regardez la liste des erreurs, supprimez le pire point et refaites la correspondance.</dd>
 
-        <dt>Comment fonctionne la synchronisation iCloud ?</dt>
-        <dd>Si vous êtes connecté à iCloud avec iCloud Drive activé, vos cimetières, plans de parcelles et relevés enregistrés se synchronisent entre votre iPhone et votre iPad, et la barre latérale indique quand elle est utilisée. L’ordre des calques, les plans masqués, les rognages et le texte font partie du cimetière : ils se synchronisent donc aussi. Si le même cimetière est modifié sur deux appareils en même temps, les deux versions sont conservées, et la plus ancienne reçoit « (copie) » après son nom. Sans iCloud, tout reste sur l’appareil. Pour une sauvegarde, vous pouvez partager un paquet de cimetière.</dd>
+            <dt>Alignement rapide remplace-t-il Alignement précis ?</dt>
+            <dd>Oui, chacun remplace l’autre. Enregistrer un Alignement rapide après un Alignement précis supprime les points correspondants, et l’écran Alignement rapide vous avertit d’abord.</dd>
 
-        <dt>Comment partager un cimetière ?</dt>
-        <dd>Choisissez Partager le paquet de cimetière, dans Modifier le cimetière, dans le menu •••, ou en touchant et maintenant le cimetière dans la liste. Cela crée un fichier .zip contenant le cimetière et tous ses plans de parcelles, y compris l’ordre des calques, les plans masqués, les rognages et le texte. Pour ouvrir un paquet qu’on vous a envoyé, touchez Importer un cimetière. Partager le fichier sans images n’envoie que les alignements, et l’autre appareil ajoute lui-même chaque image. Les relevés enregistrés ne sont jamais inclus.</dd>
+            <dt>Que signifie « ± 4 m » sur un plan ?</dt>
+            <dd>C’est la marge d’erreur possible d’une position de tombe tirée de ce plan de parcelles. Pour un plan aligné avec des points, c’est environ 1,6 fois l’erreur moyenne plus 2 m. Un plan aligné à la main avec Alignement rapide affiche une erreur typique de 8 m.</dd>
 
-        <dt>Les petites inscriptions d’un plan sont floues quand je zoome.</dt>
-        <dd>Les plans ajoutés depuis un PDF restent nets à tout niveau de zoom. Si un plan a été ajouté depuis une image, ou depuis un PDF avant que l’app ne conserve la page, ce n’est pas possible. Pour corriger un plan issu d’un PDF, ouvrez le plan de parcelles et utilisez Remplacer l’image avec la même page du PDF. L’alignement est conservé quand la forme est la même.</dd>
+            <dt>Les petites inscriptions d’un plan sont floues quand je zoome.</dt>
+            <dd>Les plans ajoutés depuis un PDF restent nets à n’importe quel zoom. Si un plan a été ajouté depuis une image, ouvrez le plan de parcelles et utilisez <span class="ui">Remplacer l’image</span> avec la même page de PDF. L’alignement est conservé lorsque la forme est la même.</dd>
 
-        <dt>Enregistrer est grisé dans Alignement précis.</dt>
-        <dd>Il vous faut au moins trois points, ou un seul avec Échelle fixe, et un ajustement qui fonctionne. Vérifiez le message dans Paramètres de remodelage. Par exemple, « Les points sont tous alignés » signifie que vous devez ajouter un point sur le côté.</dd>
+            <dt>La flèche, la distance ou Trouvé est absent.</dt>
+            <dd>La localisation est peut-être désactivée pour l’app. Vérifiez Réglages, puis Confidentialité et sécurité, puis Service de localisation, puis Cartographer, et autorisez la localisation pendant l’utilisation de l’app. Sur Mac, ces fonctions ne s’affichent pas, car le guidage à pied nécessite le GPS.</dd>
 
-        <dt>Mon plan s’est retrouvé tordu, écrasé ou très décalé.</dt>
-        <dd>Deux points ont probablement été inversés, par exemple le point 2 du plan de parcelles associé à l’emplacement du point 3 sur la vue satellite. Regardez la liste des erreurs, supprimez le pire point et refaites la correspondance.</dd>
+            <dt>Dans quelles unités les distances sont-elles affichées ?</dt>
+            <dd>Les distances suivent le réglage Système de mesure de votre appareil, dans Réglages, Général, Langue et région. Avec États-Unis ou Royaume-Uni, vous voyez des pieds et des miles ; avec Métrique, des mètres et des kilomètres. L’Apple Watch suit le même réglage.</dd>
 
-        <dt>Alignement rapide remplace-t-il Alignement précis ?</dt>
-        <dd>Oui, chacun remplace l’autre. Enregistrer un Alignement rapide après un Alignement précis supprime les points correspondants, et l’écran Alignement rapide vous avertit d’abord.</dd>
+            <dt>Ai-je besoin d’une connexion Internet ?</dt>
+            <dd>L’imagerie satellite et la recherche de cimetières en ont besoin. Vos cimetières et plans de parcelles sont stockés avec l’app et, quand iCloud est activé, ils se téléchargent en arrière-plan pour être disponibles quand vous êtes au cimetière.</dd>
 
-        <dt>Où sont stockées mes données ?</dt>
-        <dd>Vos cimetières, plans de parcelles et relevés enregistrés restent sur votre appareil, et dans votre propre iCloud si vous l’utilisez. Ils ne nous sont pas envoyés. Supprimer l’app supprime ce qui est stocké uniquement sur l’appareil.</dd>
+            <dt>Mes cimetières ne se synchronisent pas entre les appareils.</dt>
+            <dd>Vérifiez que chaque appareil est connecté au même compte iCloud et qu’iCloud Drive est activé. Le bas de la liste des cimetières indique si la synchronisation est utilisée ou si les cimetières sont enregistrés uniquement sur cet appareil.</dd>
 
-        <dt>L’app contient-elle des publicités ou des achats intégrés ?</dt>
-        <dd>Non. Graveyard Cartographer ne contient aucune publicité ni aucun achat intégré.</dd>
-      </dl>
-    </section>
+            <dt>Où sont stockées mes données ?</dt>
+            <dd>Vos cimetières, plans de parcelles et relevés enregistrés restent sur votre appareil, et dans votre propre iCloud si vous l’utilisez. Ils ne nous sont pas envoyés. Supprimer l’app supprime ce qui est stocké uniquement sur l’appareil.</dd>
 
-    <section class="card" id="contact">
-      <h2>Contact</h2>
-      <p>Si vous avez une question, un problème ou une suggestion, écrivez-nous à <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>. C’est le meilleur moyen de nous joindre.</p>
-      <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Envoyer un e-mail au support</a></p>
-    </section>
-  </main>
+            <dt>L’app contient-elle des publicités ou des achats intégrés ?</dt>
+            <dd>Non. Graveyard Cartographer ne contient aucune publicité ni aucun achat intégré.</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>Contact</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>Assistance de l’app</h3>
+              <p>Des questions, des problèmes ou des suggestions au sujet de Graveyard Cartographer ? Écrivez à <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>.</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Envoyer un e-mail au support</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>Le Coffre communautaire</h3>
+              <p>Questions de droits d’auteur, ou tout ce qui nécessite l’administrateur du Coffre : écrivez à <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/fr/">Aperçu de Graveyard Cartographer</a> · <a href="/graveyard-cartographer/fr/privacy/">Politique de confidentialité</a></p>
+          <a class="back-to-top" href="#top">Haut de page</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
 
   <footer class="site">
     <div class="wrap">

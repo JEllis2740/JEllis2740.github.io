@@ -1,0 +1,386 @@
+{
+  "baseUrl": "https://pinerivercodeworks.com",
+  "languages": [
+    {
+      "code": "en",
+      "folder": "",
+      "name": "English",
+      "htmlLang": "en",
+      "hreflang": "en",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "es",
+        "es-419",
+        "fi",
+        "flex-fuel",
+        "fr",
+        "graveyard-cartographer",
+        "he",
+        "hu",
+        "it",
+        "ja",
+        "ko",
+        "nb",
+        "nl",
+        "pl",
+        "pt-br",
+        "pt-pt",
+        "ro",
+        "ru",
+        "seed-timer",
+        "sv",
+        "th",
+        "tr",
+        "trail-marker",
+        "uk",
+        "ultimate-dice-bag",
+        "zh-hans",
+        "zh-hant"
+      ]
+    },
+    {
+      "code": "es",
+      "folder": "es",
+      "name": "Español",
+      "htmlLang": "es",
+      "hreflang": "es",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "es-419",
+      "folder": "es-419",
+      "name": "Español (Latinoamérica)",
+      "htmlLang": "es-419",
+      "hreflang": "es-419",
+      "apps": [
+        "brink-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "pt-br",
+      "folder": "pt-br",
+      "name": "Português (Brasil)",
+      "htmlLang": "pt-BR",
+      "hreflang": "pt-BR",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "fr",
+      "folder": "fr",
+      "name": "Français",
+      "htmlLang": "fr",
+      "hreflang": "fr",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "sv",
+      "folder": "sv",
+      "name": "Svenska",
+      "htmlLang": "sv",
+      "hreflang": "sv",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "fi",
+      "folder": "fi",
+      "name": "Suomi",
+      "htmlLang": "fi",
+      "hreflang": "fi",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "de",
+      "folder": "de",
+      "name": "Deutsch",
+      "htmlLang": "de",
+      "hreflang": "de",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "hu",
+      "folder": "hu",
+      "name": "Magyar",
+      "htmlLang": "hu",
+      "hreflang": "hu",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "th",
+      "folder": "th",
+      "name": "ไทย",
+      "htmlLang": "th",
+      "hreflang": "th",
+      "apps": [
+        "flex-fuel"
+      ]
+    },
+    {
+      "code": "cs",
+      "folder": "cs",
+      "name": "Čeština",
+      "htmlLang": "cs",
+      "hreflang": "cs",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "it",
+      "folder": "it",
+      "name": "Italiano",
+      "htmlLang": "it",
+      "hreflang": "it",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "nl",
+      "folder": "nl",
+      "name": "Nederlands",
+      "htmlLang": "nl",
+      "hreflang": "nl",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "pl",
+      "folder": "pl",
+      "name": "Polski",
+      "htmlLang": "pl",
+      "hreflang": "pl",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "ru",
+      "folder": "ru",
+      "name": "Русский",
+      "htmlLang": "ru",
+      "hreflang": "ru",
+      "apps": [
+        "graveyard-cartographer"
+      ]
+    },
+    {
+      "code": "he",
+      "folder": "he",
+      "name": "עברית",
+      "htmlLang": "he",
+      "hreflang": "he",
+      "apps": [
+        "graveyard-cartographer"
+      ],
+      "dir": "rtl"
+    },
+    {
+      "code": "ja",
+      "folder": "ja",
+      "name": "日本語",
+      "htmlLang": "ja",
+      "hreflang": "ja",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "nb",
+      "folder": "nb",
+      "name": "Norsk",
+      "htmlLang": "nb",
+      "hreflang": "nb",
+      "apps": [
+        "clue-tracker",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "da",
+      "folder": "da",
+      "name": "Dansk",
+      "htmlLang": "da",
+      "hreflang": "da",
+      "apps": [
+        "clue-tracker",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "uk",
+      "folder": "uk",
+      "name": "Українська",
+      "htmlLang": "uk",
+      "hreflang": "uk",
+      "apps": [
+        "graveyard-cartographer"
+      ]
+    },
+    {
+      "code": "zh-hant",
+      "folder": "zh-hant",
+      "name": "繁體中文",
+      "htmlLang": "zh-Hant",
+      "hreflang": "zh-Hant",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "zh-hans",
+      "folder": "zh-hans",
+      "name": "简体中文",
+      "htmlLang": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "graveyard-cartographer",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "pt-pt",
+      "folder": "pt-pt",
+      "name": "Português (Portugal)",
+      "htmlLang": "pt-PT",
+      "hreflang": "pt-PT",
+      "apps": [
+        "brink-tracker",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "ro",
+      "folder": "ro",
+      "name": "Română",
+      "htmlLang": "ro",
+      "hreflang": "ro",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "ko",
+      "folder": "ko",
+      "name": "한국어",
+      "htmlLang": "ko",
+      "hreflang": "ko",
+      "apps": [
+        "clue-tracker",
+        "seed-timer",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "el",
+      "folder": "el",
+      "name": "Ελληνικά",
+      "htmlLang": "el",
+      "hreflang": "el",
+      "apps": [
+        "clue-tracker"
+      ]
+    },
+    {
+      "code": "tr",
+      "folder": "tr",
+      "name": "Türkçe",
+      "htmlLang": "tr",
+      "hreflang": "tr",
+      "apps": [
+        "clue-tracker",
+        "ultimate-dice-bag"
+      ]
+    }
+  ]
+}

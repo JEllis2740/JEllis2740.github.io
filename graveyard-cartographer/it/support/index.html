@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Supporto di Graveyard Cartographer — Pine River Codeworks</title>
-  <meta name="description" content="Aiuto e informazioni di contatto per l’app Graveyard Cartographer.">
+  <meta name="description" content="Guida passo passo per Graveyard Cartographer: aggiungere e modificare cimiteri, mappe dei lotti, ritaglio, allineamento, note di testo, trovare una tomba, condivisione, iCloud e l’Archivio della community.">
   <link rel="stylesheet" href="/styles.css">
   <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
   <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
 </head>
-<body>
+<body class="support-docs">
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
@@ -68,190 +69,471 @@
     </div>
   </nav>
 
-  <main class="wrap">
-    <h1>Supporto di Graveyard Cartographer</h1>
-    <p class="lede">Aiuto per Graveyard Cartographer, incluso come allineare una mappa dei lotti con il satellite, e un modo per contattarci.</p>
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">Guida al supporto</p>
+      <h1>Supporto di Graveyard Cartographer</h1>
+      <p class="lede">Guida passo passo per ogni parte di Graveyard Cartographer: aggiungere e modificare cimiteri, mappe dei lotti, ritaglio, allineamento, note di testo, trovare una tomba, condivisione, iCloud e l’Archivio della community.</p>
+    </header>
 
-    <section class="card">
-      <h2>Cosa fa Graveyard Cartographer</h2>
-      <p>Graveyard Cartographer sovrappone le mappe dei lotti dell’ufficio di un cimitero alla vista satellitare, così puoi toccare una tomba sulla mappa e ottenerne la posizione GPS. Puoi copiare le coordinate, ottenere indicazioni a piedi in Mappe di Apple o seguire una freccia fino al punto. Ogni cimitero è un cimitero nell’app, e ogni cimitero tiene insieme le proprie mappe dei lotti.</p>
-      <p>L’app funziona su iPhone e iPad, con un’app complementare per Apple Watch. Nella schermata Home, il suo nome è Cartographer. Richiede iOS 17 o versione successiva.</p>
-    </section>
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="In questa pagina">
+        <p class="support-sidebar-title">In questa pagina</p>
+        <nav aria-label="Argomenti del supporto">
+          <ol>
+            <li><a href="#getting-started">Per iniziare</a></li>
+            <li class="nav-group" aria-hidden="true">Cimiteri</li>
+            <li><a href="#add-graveyard">Aggiungi un cimitero</a></li>
+            <li><a href="#edit-graveyard">Modifica un cimitero</a></li>
+            <li class="nav-group" aria-hidden="true">Mappe dei lotti</li>
+            <li><a href="#add-plot-map">Aggiungi una mappa dei lotti</a></li>
+            <li><a href="#trim-photo">Ritaglia una foto o una mappa</a></li>
+            <li><a href="#align-plot-map">Allinea una mappa dei lotti</a></li>
+            <li><a href="#text-notes">Note di testo</a></li>
+            <li class="nav-group" aria-hidden="true">Al cimitero</li>
+            <li><a href="#find-a-grave">Trova una tomba</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch e Mac</a></li>
+            <li class="nav-group" aria-hidden="true">Condivisione e sincronizzazione</li>
+            <li><a href="#bundles-and-sync">Pacchetti e sincronizzazione iCloud</a></li>
+            <li><a href="#community-vault">L’Archivio della community</a></li>
+            <li class="nav-group" aria-hidden="true">Altro aiuto</li>
+            <li><a href="#troubleshooting">Risoluzione dei problemi e domande frequenti</a></li>
+            <li><a href="#contact">Contatti</a></li>
+          </ol>
+        </nav>
+      </aside>
 
-    <section class="card" id="getting-started">
-      <h2>Per iniziare</h2>
-      <dl class="faq">
-        <dt>1. Crea un cimitero</dt>
-        <dd>Tocca il pulsante + in cima all’elenco. Cerca il cimitero per nome o indirizzo, digita le sue coordinate oppure tocca Usa la mia posizione. Poi tocca Crea cimitero. La vista satellitare si apre centrata sul terreno del cimitero.</dd>
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>Vai a un argomento</summary>
+          <nav aria-label="Argomenti del supporto">
+            <ol>
+              <li><a href="#getting-started">Per iniziare</a></li>
+              <li class="nav-group" aria-hidden="true">Cimiteri</li>
+              <li><a href="#add-graveyard">Aggiungi un cimitero</a></li>
+              <li><a href="#edit-graveyard">Modifica un cimitero</a></li>
+              <li class="nav-group" aria-hidden="true">Mappe dei lotti</li>
+              <li><a href="#add-plot-map">Aggiungi una mappa dei lotti</a></li>
+              <li><a href="#trim-photo">Ritaglia una foto o una mappa</a></li>
+              <li><a href="#align-plot-map">Allinea una mappa dei lotti</a></li>
+              <li><a href="#text-notes">Note di testo</a></li>
+              <li class="nav-group" aria-hidden="true">Al cimitero</li>
+              <li><a href="#find-a-grave">Trova una tomba</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch e Mac</a></li>
+              <li class="nav-group" aria-hidden="true">Condivisione e sincronizzazione</li>
+              <li><a href="#bundles-and-sync">Pacchetti e sincronizzazione iCloud</a></li>
+              <li><a href="#community-vault">L’Archivio della community</a></li>
+              <li class="nav-group" aria-hidden="true">Altro aiuto</li>
+              <li><a href="#troubleshooting">Risoluzione dei problemi e domande frequenti</a></li>
+              <li><a href="#contact">Contatti</a></li>
+            </ol>
+          </nav>
+        </details>
 
-        <dt>2. Aggiungi una mappa dei lotti</dt>
-        <dd>Tocca Aggiungi mappa dei lotti, sotto il cimitero nell’elenco o nella striscia in fondo alla schermata del cimitero. Scegli una foto, un file immagine o una pagina di un PDF. Per un PDF, scegli la pagina e ruotala di un quarto di giro se serve. Un cimitero può contenere tutte le mappe dei lotti che ti servono.</dd>
+        <section class="card" id="getting-started">
+          <h2>Per iniziare</h2>
+          <p>Graveyard Cartographer sovrappone le mappe dei lotti dell’ufficio di un cimitero alla vista satellitare, così puoi toccare una tomba sulla mappa e ottenerne la posizione GPS. Puoi copiare le coordinate, ottenere indicazioni a piedi in Mappe di Apple o seguire una freccia fino al punto. Ogni cimitero è un cimitero nell’app, e ogni cimitero tiene insieme le proprie mappe dei lotti.</p>
+          <p>L’app funziona su iPhone, iPad e Mac, con un’app complementare per Apple Watch. Nella schermata Home, il suo nome è Cartographer. Richiede iOS 17 o versione successiva.</p>
+          <ol class="steps">
+            <li><strong>Crea un cimitero.</strong> Tocca il pulsante <span class="ui">+</span> (la sua etichetta è <span class="ui">Nuovo cimitero</span>) e trova il cimitero. Vedi <a href="#add-graveyard">Aggiungi un cimitero</a>.</li>
+            <li><strong>Aggiungi una mappa dei lotti.</strong> Tocca <span class="ui">Aggiungi mappa dei lotti</span> nella striscia in fondo al cimitero e scegli una foto, un file immagine o una pagina di un PDF. Vedi <a href="#add-plot-map">Aggiungi una mappa dei lotti</a>.</li>
+            <li><strong>Allinea la mappa.</strong> Usa <span class="ui">Allineamento rapido</span> per trascinare, pizzicare e ruotare la mappa sul satellite, oppure <span class="ui">Allineamento preciso</span> per far coincidere i punti di riferimento. Vedi <a href="#align-plot-map">Allinea una mappa dei lotti</a>.</li>
+            <li><strong>Trova la tomba.</strong> Tocca il punto della tomba sulla mappa per inserire un segnaposto. La scheda in basso mostra la sua posizione GPS. Vedi <a href="#find-a-grave">Trova una tomba</a>.</li>
+            <li><strong>Raggiungila.</strong> Tocca <span class="ui">Copia</span> o <span class="ui">Indicazioni</span>, segui la freccia e la distanza, e tocca <span class="ui">Trovato</span> alla tomba.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: l’elenco dei cimiteri a sinistra e Sunset Memorial Gardens Cemetery sul satellite, con due fogli di mappe dei lotti disegnati su una parte del terreno e, in basso, la striscia delle mappe e il cursore da Satellite a Mappe dei lotti.">
+              </picture>
+              <figcaption>Un cimitero su iPad, con due mappe dei lotti disegnate sopra il satellite. La striscia in basso contiene le mappe dei lotti e <span class="ui">Aggiungi mappa dei lotti</span>.</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: una mappa dei lotti appoggiata sulla vista satellitare di un cimitero, sfumata così che strade e sezioni sotto restino visibili.">
+              </picture>
+              <figcaption>Una mappa dei lotti allineata sopra il satellite. Il cursore <span class="ui">Satellite</span>–<span class="ui">Mappe dei lotti</span> sfuma tra i due.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Consiglio: preparati prima di andare</span>
+            Aggiungi e allinea le mappe dei lotti a casa, dove hai una buona connessione a internet. Le mappe sono archiviate con l’app, quindi sono disponibili al cimitero anche con un segnale cellulare debole. Le immagini satellitari, invece, richiedono una connessione per caricarsi.
+          </div>
+        </section>
 
-        <dt>3. Allinea la mappa</dt>
-        <dd>Usa Allineamento rapido per trascinare, pizzicare e ruotare la mappa sopra il satellite finché strade, vialetti ed edifici coincidono, poi tocca Salva. Per un allineamento più preciso, usa Allineamento preciso, spiegato più avanti. L’elenco mostra lo stato di ogni mappa, come Non allineata, Allineata a mano o Allineata con un numero di punti.</dd>
+        <section class="card" id="add-graveyard">
+          <h2>Aggiungi un cimitero</h2>
+          <ol class="steps">
+            <li>Nell’elenco dei cimiteri, tocca il pulsante <span class="ui">+</span> in alto. Su iPad e Mac è etichettato <span class="ui">Nuovo cimitero</span>. Si apre la schermata <span class="ui">Nuovo cimitero</span>.</li>
+            <li>Sotto <strong>Trova il cimitero</strong>, digita il nome o l’indirizzo del cimitero in <span class="ui">Nome o indirizzo del cimitero</span> e tocca <span class="ui">Cerca</span>.</li>
+            <li>Tocca il risultato giusto. È contrassegnato come <span class="ui">Scelto</span>.</li>
+            <li>Se la ricerca non lo trova, usa invece <strong>Oppure inserisci le coordinate</strong>: digita latitudine e longitudine in gradi decimali, per esempio <span class="ui">43.0350, -82.4888</span>, oppure tocca <span class="ui">Usa la mia posizione</span> mentre sei al cimitero.</li>
+            <li>Sotto <strong>Cimitero</strong>, controlla o cambia il <span class="ui">Nome del cimitero</span>. Una piccola anteprima satellitare mostra il punto che hai scelto.</li>
+            <li>Tocca <span class="ui">Crea cimitero</span>. Il cimitero si apre sul satellite, centrato sul terreno.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Consiglio</span>
+            La ricerca richiede una connessione a internet. Senza connessione, puoi comunque creare il cimitero dalle coordinate.
+          </div>
+        </section>
 
-        <dt>4. Trova la tomba</dt>
-        <dd>Apri il cimitero. Tutte le sue mappe allineate vengono disegnate sopra il satellite. Usa il cursore per sfumare tra il satellite e le mappe dei lotti. Tocca il punto in cui si trova la tomba sulla mappa per inserire un segnaposto (se le mappe si sovrappongono, il segnaposto va su quella più in alto che riesci a vedere), oppure scegli Inserisci coordinate dal menu ••• e digita una latitudine e una longitudine. La scheda in basso mostra la posizione GPS del segnaposto, su quale mappa dei lotti si trova e di quanto quella mappa potrebbe essere imprecisa.</dd>
+        <section class="card" id="edit-graveyard">
+          <h2>Modifica un cimitero</h2>
+          <p>Apri il cimitero e tocca <span class="ui">Modifica cimitero</span> nella scheda in basso (visibile finché non è inserito alcun segnaposto). Puoi anche toccare e tenere premuto il cimitero nell’elenco e scegliere <span class="ui">Modifica cimitero</span>.</p>
 
-        <dt>5. Raggiungila</dt>
-        <dd>Tocca Copia per copiare le coordinate, oppure Indicazioni per aprire le indicazioni a piedi in Mappe di Apple. Vicino alla tomba, segui la freccia e la distanza. Quando sei alla tomba, tocca Trovato.</dd>
-      </dl>
-    </section>
+          <h3>Modifica i dettagli</h3>
+          <ol class="steps">
+            <li><strong>Nome:</strong> cambia il <span class="ui">Nome del cimitero</span>.</li>
+            <li><strong>ID cimitero:</strong> inserisci il numero del cimitero dalla pagina del suo sito commemorativo, oppure incolla il link della pagina. L’Archivio della community lo usa per abbinare i cimiteri dell’app al loro cimitero. Lascialo vuoto se non lo conosci.</li>
+            <li><strong>Sito web del cimitero</strong> e <strong>Registri dei lotti online:</strong> indirizzi web facoltativi della pagina del cimitero e dei suoi registri dei lotti online.</li>
+            <li><strong>Centro:</strong> tocca <span class="ui">Centro</span> per aprire una mappa, poi tocca il punto in cui deve aprirsi la vista satellitare. Scegli un punto al centro del terreno.</li>
+            <li><strong>Note:</strong> conserva le tue note sul cimitero.</li>
+            <li>Tocca <span class="ui">Salva</span>. L’app torna alla schermata precedente.</li>
+          </ol>
 
-    <section class="card" id="precise-alignment">
-      <h2>Allineamento preciso, spiegato</h2>
-      <p>Allineamento preciso allinea una mappa dei lotti con il satellite facendo corrispondere punti di riferimento. Tocchi un punto sulla mappa dei lotti, poi lo stesso punto sul satellite, e ripeti. Con tre o più punti abbinati, l’app calcola l’adattamento migliore e ti dice di quanto si discosta ogni punto, così puoi vedere quanto è buono l’allineamento e correggere quello sbagliato.</p>
-      <p>Non sei obbligato a usarlo. Spesso Allineamento rapido è sufficiente. Allineamento preciso conviene quando vuoi che le tombe cadano entro un paio di metri, o quando la mappa non si allinea ovunque allo stesso tempo a mano. Per iniziare nel modo più semplice, fai prima un Allineamento rapido. Allineamento preciso si apre allora con la mappa già ruotata nel verso giusto e posizionata approssimativamente al suo posto.</p>
+          <h3>Scegli la vista con cui si apre il cimitero</h3>
+          <ol class="steps">
+            <li>Apri il cimitero e sposta, ingrandisci e ruota la mappa finché appare come vuoi.</li>
+            <li>Tocca il pulsante <span class="ui">Altro</span> (<span class="ui">•••</span>) in alto e scegli <span class="ui">Salva vista attuale</span>.</li>
+            <li>Un breve messaggio conferma: “Salvato. … si aprirà con questa vista.” Da quel momento il cimitero si apre con quel centro, quello zoom e quella rotazione. L’allineamento delle tue mappe dei lotti non cambia.</li>
+          </ol>
+          <p>Lo stesso menu <span class="ui">Altro</span> contiene <span class="ui">Mostra tutto il cimitero</span>, <span class="ui">Mostra segnaposto e me</span> (quando è inserito un segnaposto), <span class="ui">Condividi pacchetto cimitero</span> e <span class="ui">Rilevamenti salvati</span>.</p>
 
-      <dl class="faq">
-        <dt>Scegliere i punti di riferimento</dt>
-        <dd>Scegli da tre a sei punti che riesci a vedere sia sulla mappa dei lotti sia sul satellite: angoli di strade e vialetti, il punto in cui si incontrano due vialetti, gli angoli di edifici, cappelle o mausolei, un cancello, un’asta della bandiera o l’estremità di una siepe. Distribuiscili su tutta la mappa, idealmente vicino ai suoi angoli. Evita le lapidi e gli alberi, difficili da vedere dall’alto, e gli alberi cambiano con le stagioni.</dd>
+          <h3>Condividi o pubblica da Modifica cimitero</h3>
+          <p>La sezione <span class="ui">Condividi</span> contiene <span class="ui">Condividi pacchetto cimitero</span> e <span class="ui">Condividi file senza immagini</span> (vedi <a href="#bundles-and-sync">Pacchetti e sincronizzazione iCloud</a>). La sezione <span class="ui">L’Archivio della community</span> mostra lo stato del cimitero e il pulsante per pubblicare o suggerire un aggiornamento (vedi <a href="#community-vault">L’Archivio della community</a>).</p>
 
-        <dt>Come aprirlo</dt>
-        <dd>Apri la mappa dei lotti dall’elenco, poi tocca Allineamento preciso. Puoi anche toccare e tenere premuta la mappa dei lotti nell’elenco e scegliere Allineamento preciso.</dd>
+          <h3>Elimina un cimitero</h3>
+          <ol class="steps">
+            <li>In <span class="ui">Modifica cimitero</span>, tocca il pulsante rosso <span class="ui">Elimina cimitero</span>. Oppure scorri il cimitero verso sinistra nell’elenco e tocca <span class="ui">Elimina</span>, oppure toccalo e tienilo premuto e scegli <span class="ui">Elimina cimitero…</span>.</li>
+            <li>Conferma con <span class="ui">Elimina cimitero</span>. Vengono rimosse le sue mappe dei lotti, le relative immagini e i rilevamenti salvati. Se usi iCloud, vengono rimossi anche dagli altri dispositivi.</li>
+          </ol>
+        </section>
 
-        <dt>La schermata</dt>
-        <dd>La mappa dei lotti è da un lato (in alto su un iPhone tenuto in verticale) e il satellite dall’altro. Pizzica per ingrandire, trascina per spostare e ruota la mappa dei lotti con due dita. I pulsanti accanto ingrandiscono, la ruotano di 90° o adattano l’intera mappa. La striscia in alto indica cosa toccare dopo, e la barra in basso mostra Annulla punto e un riepilogo come “4 punti · errore medio 1,2 m”.</dd>
+        <section class="card" id="add-plot-map">
+          <h2>Aggiungi una mappa dei lotti</h2>
+          <p>Una mappa dei lotti è un’immagine della mappa del cimitero, di solito fornita dal custode: la foto di una mappa cartacea, un file immagine o una pagina di un PDF. Un cimitero può contenere tutte le mappe dei lotti che ti servono.</p>
+          <ol class="steps">
+            <li>Apri il cimitero e tocca <span class="ui">Aggiungi mappa dei lotti</span>, il riquadro tratteggiato in fondo alla striscia in basso.</li>
+            <li>Nella schermata <span class="ui">Immagine della mappa</span>, tocca <span class="ui">Scegli da Foto</span> per usare un’immagine o una foto che hai già, oppure <span class="ui">Scegli un PDF o un file immagine</span> per scegliere un file.</li>
+            <li>Per un PDF con più di una pagina, usa <span class="ui">Pagina … di …</span> per scegliere la pagina.</li>
+            <li>Se la mappa è di lato, tocca <span class="ui">Ruota di 90° in senso orario</span> finché non è dritta.</li>
+            <li>Tocca <span class="ui">Usa immagine</span>. La mappa dei lotti viene aggiunta e si apre la sua schermata, dove puoi rinominarla.</li>
+            <li>Allineala al satellite. Vedi <a href="#align-plot-map">Allinea una mappa dei lotti</a>.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Consiglio: le mappe PDF restano nitide</span>
+            Le mappe aggiunte da un PDF restano nitide per quanto ingrandisci. Funziona anche la foto di una mappa cartacea: scattala di fronte, con luce uniforme, così i bordi non risultano storti.
+          </div>
 
-        <dt>Abbinare un punto</dt>
-        <dd>Prima tocca esattamente il punto di riferimento sulla mappa dei lotti. Poi tocca lo stesso punto sul satellite. Un ? arancione sul satellite mostra dove l’allineamento attuale ritiene che sia il tuo primo tocco. È solo un suggerimento, quindi tocca dove il punto di riferimento si trova davvero. La coppia diventa un punto verde numerato su entrambi. Ripeti per il punto di riferimento successivo, girando intorno alla mappa. Se tocchi il punto sbagliato, Annulla tocco dimentica il primo tocco, e Annulla punto rimuove l’ultima coppia.</dd>
+          <h3>La schermata della mappa dei lotti</h3>
+          <p>Tocca la miniatura di una mappa dei lotti nella striscia per aprirla. Qui puoi rinominarla, aggiungere o sostituire la sua immagine (<span class="ui">Aggiungi immagine</span> o <span class="ui">Sostituisci immagine</span>), vedere lo stato di allineamento, aprire <span class="ui">Allineamento rapido</span> o <span class="ui">Allineamento preciso</span>, ritagliarla e aggiungere <strong>Crediti o fonte della mappa</strong>. Tocca <span class="ui">Salva</span> per conservare le modifiche a nome e crediti.</p>
 
-        <dt>Salvare</dt>
-        <dd>Salva è disponibile quando hai tre punti e l’adattamento funziona. L’app memorizza i tuoi punti e il nuovo allineamento, e torna alla schermata precedente. Nulla cambia finché non tocchi Salva, e Indietro lascia il vecchio allineamento com’era.</dd>
+          <h3>Sostituisci l’immagine di una mappa</h3>
+          <p>Tocca <span class="ui">Sostituisci immagine</span> e scegli la nuova immagine. Una sostituzione con la stessa forma mantiene l’allineamento. Usalo per sostituire un’immagine sfocata con il PDF del custode, così la scrittura resta nitida.</p>
 
-        <dt>Consigli per punti accurati</dt>
-        <dd>Ingrandisci sia la mappa dei lotti sia il satellite prima di toccare, perché un tocco è preciso solo quanto ciò che riesci a vedere. Tocca lo stesso elemento su entrambi, per esempio lo stesso angolo dello stesso edificio. Le foto satellitari sono spesso scattate con una leggera angolazione, quindi le cose alte come cappelle e alberi appaiono inclinate. Usa il punto in cui un edificio tocca il terreno, o elementi piatti come gli angoli delle strade. Tre punti è il minimo, ma con il numero esatto di punti l’adattamento sembra sempre perfetto. Da quattro a sei punti distribuiti sulla mappa ti danno una vera verifica.</dd>
-      </dl>
-    </section>
+          <h3>Elimina una mappa dei lotti</h3>
+          <p>Nella schermata della mappa dei lotti, tocca il pulsante rosso <span class="ui">Elimina mappa dei lotti</span> e conferma. Vengono rimossi la mappa, la sua immagine e il suo allineamento. I rilevamenti che hai registrato restano.</p>
+        </section>
 
-    <section class="card" id="reshape">
-      <h2>Parametri rimodellamento</h2>
-      <p>Parametri rimodellamento sceglie come la mappa dei lotti può cambiare forma per raggiungere i tuoi punti, e mostra quanto bene si adatta. Su iPad è un pannello accanto alle mappe. Su iPhone si apre come un foglio, e Fine lo chiude.</p>
-      <dl class="faq">
-        <dt>Mantieni forma</dt>
-        <dd>La scelta abituale. La mappa viene spostata, ruotata e ridimensionata nel suo insieme, ma mai deformata. È la scelta migliore per le mappe disegnate in scala, come le planimetrie rilevate e la maggior parte delle mappe di un ufficio cimiteriale.</dd>
+        <section class="card" id="trim-photo">
+          <h2>Ritaglia una foto o una mappa</h2>
+          <p>Il ritaglio delimita la parte di una mappa dei lotti da disegnare sopra il satellite, così il resto (un titolo, una legenda, lo sfondo della foto o un’area vicina) non dà fastidio. L’immagine in sé non viene mai modificata.</p>
+          <ol class="steps">
+            <li>Tocca la miniatura della mappa dei lotti nella striscia per aprirla.</li>
+            <li>Sotto <strong>Ritaglio</strong>, tocca <span class="ui">Ritaglia mappa</span>. La forma inizia come un rettangolo intorno all’intera mappa.</li>
+            <li>Trascina gli angoli intorno alla parte che vuoi disegnare sul satellite.</li>
+            <li>Tocca la mappa per aggiungere un punto se la forma non è un rettangolo. Per rimuoverne uno, seleziona il punto e tocca <span class="ui">Rimuovi punto</span>.</li>
+            <li>Usa <span class="ui">Ingrandisci</span> e <span class="ui">Riduci</span> per posizionare gli angoli con precisione. <span class="ui">Ripristina</span> rimette il rettangolo.</li>
+            <li>Tocca <span class="ui">Salva</span>.</li>
+          </ol>
 
-        <dt>Consenti distorsione</dt>
-        <dd>La mappa può anche allungarsi più in una direzione che nell’altra. Usalo per mappe schematiche che non sono in scala, o per la foto di una mappa cartacea scattata di sbieco, con quattro o più punti distribuiti. Se una mappa che dovrebbe essere in scala richiede molta distorsione, probabilmente un punto è sbagliato, e il pannello ti avvisa quando la distorsione è grande.</dd>
+          <h3>Disattiva un ritaglio, o rimuovilo</h3>
+          <ul>
+            <li><strong>Vedi tutta la mappa senza perdere la forma:</strong> disattiva <span class="ui">Ritaglia sul satellite</span> nella schermata della mappa dei lotti, oppure tocca e tieni premuta la mappa nella striscia e scegli <span class="ui">Mostra tutta la mappa</span>. Scegli <span class="ui">Ritaglia sul satellite</span> per riattivarlo.</li>
+            <li><strong>Elimina la forma:</strong> tocca il pulsante rosso <span class="ui">Rimuovi ritaglio</span> nella schermata della mappa dei lotti e conferma.</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">Buono a sapersi</span>
+            La schermata della mappa dei lotti e le schermate di allineamento mostrano sempre la mappa intera. Un segnaposto inserito fuori dal ritaglio di una mappa finisce sulla mappa sottostante, se ce n’è una.
+          </div>
+        </section>
 
-        <dt>Scala fissa</dt>
-        <dd>La scala è fissata al valore in metri per pixel che inserisci, e i tuoi punti si limitano a spostare e ruotare la mappa. Usalo quando ti fidi della scala, per esempio da una barra di scala, ma riesci a trovare solo uno o due punti di riferimento.</dd>
+        <section class="card" id="align-plot-map">
+          <h2>Allinea una mappa dei lotti</h2>
+          <p>Allineare dice all’app dove si trova la mappa dei lotti sulla Terra. Apri la mappa dei lotti dalla striscia; la sezione <strong>Allineamento</strong> mostra il suo stato, per esempio <em>Non allineata</em>, <em>Allineata a mano</em> o <em>Allineata con 4 punti</em>, insieme a quanto potrebbe essere imprecisa.</p>
 
-        <dt>Scala, Errore medio e Punto peggiore</dt>
-        <dd>Scala indica i metri sul terreno per ogni pixel della mappa dei lotti. Errore medio è la distanza tipica tra il punto che hai toccato sul satellite e il punto in cui la mappa adattata colloca lo stesso punto. Sotto circa 2 m è molto buono per un cimitero, e oltre 5 m significa che qualcosa non va. Punto peggiore è il singolo errore più grande.</dd>
+          <h3 id="quick-align">Allineamento rapido</h3>
+          <ol class="steps">
+            <li>Nella schermata della mappa dei lotti, tocca <span class="ui">Allineamento rapido</span>.</li>
+            <li>Trascina la mappa per spostarla, pizzica per ridimensionarla e ruotala con due dita, finché strade, vialetti ed edifici coincidono con il satellite. I pulsanti consentono un controllo fine: <span class="ui">Ruota</span>, <span class="ui">Più grande</span> e <span class="ui">Più piccola</span>.</li>
+            <li>Per spostare invece il satellite sottostante, imposta <strong>I gesti spostano</strong> su <span class="ui">Sposta satellite</span>, poi torna a <span class="ui">Sposta immagine della mappa</span>.</li>
+            <li>Attiva <span class="ui">Mostra altre mappe dei lotti</span> se vuoi vedere le altre mappe e il testo sottostanti come riferimento.</li>
+            <li>Tocca <span class="ui">Salva</span>.</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">Nota</span>
+            Allineamento rapido e Allineamento preciso si sostituiscono a vicenda. Salvare un Allineamento rapido dopo un Allineamento preciso scarta i punti abbinati, e la schermata Allineamento rapido ti avvisa prima.
+          </div>
 
-        <dt>Eliminare un punto</dt>
-        <dd>Tocca Parametri rimodellamento nella barra in basso. Sotto Punti, scorri verso sinistra il punto che vuoi eliminare e tocca Elimina, poi conferma. Per rimuovere l’ultimo punto aggiunto, puoi anche toccare Annulla punto nella barra in basso. L’adattamento e l’elenco degli errori si aggiornano subito, e l’allineamento salvato non cambia finché non tocchi Salva. I punti che hanno ancora il nome predefinito, come “Punto 7”, vengono rinumerati in base alla mappa dopo un’eliminazione. I punti che hai nominato tu mantengono i loro nomi.</dd>
+          <h3 id="precise-alignment">Allineamento preciso</h3>
+          <p>Allineamento preciso fa corrispondere i punti di riferimento. Tocchi un punto sulla mappa dei lotti, poi lo stesso punto sul satellite, e ripeti. Con tre o più punti abbinati, l’app calcola l’adattamento migliore e ti dice di quanto si discosta ogni punto. Conviene quando vuoi che le tombe cadano entro un paio di metri, o quando la mappa non si allinea ovunque allo stesso tempo a mano. Per iniziare nel modo più semplice, fai prima un Allineamento rapido, così Allineamento preciso si apre con la mappa già ruotata nel verso giusto.</p>
+          <ol class="steps">
+            <li>Nella schermata della mappa dei lotti, tocca <span class="ui">Allineamento preciso</span>. La mappa dei lotti è da un lato (in alto su un iPhone tenuto in verticale) e il satellite dall’altro.</li>
+            <li><strong>Passo 1:</strong> tocca esattamente un punto di riferimento sulla mappa dei lotti, per esempio l’angolo di una strada, l’angolo di un edificio o un cancello.</li>
+            <li><strong>Passo 2:</strong> tocca lo stesso punto sul satellite. Un <strong>?</strong> arancione mostra dove l’allineamento attuale ritiene che sia il tuo primo tocco; è solo un suggerimento. La coppia diventa un punto verde numerato su entrambi.</li>
+            <li>Ripeti per altri punti di riferimento, distribuiti su tutta la mappa, idealmente vicino ai suoi angoli. Da quattro a sei punti danno una vera verifica dell’adattamento.</li>
+            <li>Se tocchi il punto sbagliato, <span class="ui">Annulla tocco</span> dimentica il primo tocco, e <span class="ui">Annulla punto</span> rimuove l’ultima coppia.</li>
+            <li>Tocca <span class="ui">Salva</span> quando hai tre punti e l’adattamento funziona. Nulla cambia finché non salvi; tornando indietro, l’allineamento precedente resta com’era.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: la schermata Allineamento preciso con la mappa dei lotti in alto e il satellite in basso, ciascuno con 12 punti verdi numerati corrispondenti distribuiti sul cimitero.">
+              </picture>
+              <figcaption>Allineamento preciso: punti numerati corrispondenti sulla mappa dei lotti (in alto) e sul satellite (in basso).</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: il foglio Parametri rimodellamento sopra Allineamento preciso, con Mantieni forma, Consenti distorsione (selezionato) e Scala fissa, e il risultato che mostra scala, errore medio e punto peggiore.">
+              </picture>
+              <figcaption>Parametri rimodellamento: scegli come la mappa può cambiare forma e verifica l’adattamento.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Consigli per punti accurati</span>
+            Ingrandisci entrambe le viste prima di toccare. Usa elementi piatti come gli angoli delle strade o il punto in cui un edificio tocca il terreno, perché nelle foto satellitari le cose alte appaiono inclinate. Evita le lapidi e gli alberi.
+          </div>
 
-        <dt>Errore di ogni punto</dt>
-        <dd>Ogni punto è elencato con il suo errore, il peggiore per primo. Un punto molto peggiore degli altri è contrassegnato con “controlla”. Di solito significa che i due tocchi non erano sullo stesso punto. Elimina quel punto e abbinalo di nuovo, con più attenzione o con un altro punto di riferimento. Se tutti gli errori sono simili ma grandi, la mappa potrebbe non essere in scala: prova Consenti distorsione.</dd>
-      </dl>
-    </section>
+          <h3 id="reshape">Parametri rimodellamento</h3>
+          <p><span class="ui">Parametri rimodellamento</span>, nella barra inferiore di Allineamento preciso, sceglie come la mappa dei lotti può cambiare forma per raggiungere i tuoi punti e mostra quanto bene si adatta. Su iPad e Mac è un pannello accanto alle mappe. Su iPhone si apre come un foglio, e <span class="ui">Fine</span> lo chiude.</p>
+          <ul>
+            <li><strong>Mantieni forma:</strong> la scelta abituale. La mappa viene spostata, ruotata e ridimensionata nel suo insieme, ma mai deformata. Ideale per mappe disegnate in scala.</li>
+            <li><strong>Consenti distorsione:</strong> la mappa può anche allungarsi di più in una direzione che nell’altra. Usalo per mappe schizzate che non sono in scala, o per una foto scattata di sbieco, con quattro o più punti ben distribuiti.</li>
+            <li><strong>Scala fissa:</strong> la scala resta al valore in metri per pixel che inserisci, e i tuoi punti spostano e ruotano soltanto la mappa. Usala quando ti fidi della scala ma trovi solo uno o due punti di riferimento.</li>
+          </ul>
+          <p><strong>Scala</strong>, <strong>Errore medio</strong> e <strong>Punto peggiore</strong> riassumono l’adattamento. Un errore medio inferiore a circa 2 m è molto buono per un cimitero, e oltre 5 m significa che qualcosa non va. Sotto <strong>Errore di ogni punto</strong>, ogni punto è elencato a partire dal peggiore, e uno molto peggiore degli altri è contrassegnato con «controlla».</p>
+          <p>Per eliminare un punto, apri <span class="ui">Parametri rimodellamento</span>, scorri il punto verso sinistra sotto <strong>Punti</strong>, tocca <span class="ui">Elimina</span> e conferma. L’allineamento salvato non cambia finché non tocchi <span class="ui">Salva</span>.</p>
 
-    <section class="card" id="layers">
-      <h2>Livelli, ritaglio e testo</h2>
-      <p>Quando un cimitero ha più di una mappa dei lotti, o aggiungi del testo, le mappe e il testo sono livelli sopra il satellite. Puoi scegliere quale sta sopra, nasconderne alcuni, ritagliare una mappa sulla parte che conta e scrivere note sulla mappa. Le immagini delle mappe dei lotti non vengono mai modificate.</p>
-      <dl class="faq">
-        <dt>Scegliere quale mappa sta sopra</dt>
-        <dd>Tocca e tieni premuta la miniatura di una mappa nella striscia in fondo alla schermata del cimitero, oppure tocca e tieni premuta la mappa dei lotti nell’elenco. Scegli Porta in primo piano per disegnarla sopra le altre, o Porta sullo sfondo per disegnarla sotto. L’ordine viene salvato con il cimitero. Quando inserisci un segnaposto dove le mappe si sovrappongono, finisce sulla mappa più in alto che riesci a vedere, quindi la scheda mostra il nome e la precisione di quella mappa.</dd>
+          <h3 id="layers">Livelli: ordine e occultamento</h3>
+          <p>Quando un cimitero ha più di una mappa dei lotti, o aggiungi del testo, sono livelli sopra il satellite.</p>
+          <ul>
+            <li><strong>Quale mappa sta sopra:</strong> tocca e tieni premuta la miniatura di una mappa nella striscia e scegli <span class="ui">Porta in primo piano</span> o <span class="ui">Porta sullo sfondo</span>. Un segnaposto inserito dove le mappe si sovrappongono cade sulla mappa superiore che vedi.</li>
+            <li><strong>Nascondere una mappa:</strong> toccala e tienila premuta e scegli <span class="ui">Nascondi sulla mappa</span>. Resta nella striscia, attenuata, con un badge di occhio barrato. Toccala di nuovo e tienila premuta e scegli <span class="ui">Mostra sulla mappa</span> per farla tornare.</li>
+            <li><strong>Sfuma:</strong> trascina il cursore <span class="ui">Satellite</span>–<span class="ui">Mappe dei lotti</span> per sfumare tra il satellite e le mappe dei lotti.</li>
+          </ul>
+        </section>
 
-        <dt>Nascondere una mappa</dt>
-        <dd>Nello stesso menu che compare tenendo premuto, scegli Nascondi sulla mappa. La mappa non viene più disegnata sopra il satellite. La sua miniatura resta nella striscia e nell’elenco, attenuata, con un simbolo di occhio barrato. Per ripristinarla, toccala e tienila premuta e scegli Mostra sulla mappa. Una mappa nascosta non viene usata per il nome “Su …” di un segnaposto, ma viene comunque usata quando cerchi un lotto.</dd>
+        <section class="card" id="text-notes">
+          <h2>Note di testo</h2>
+          <p>Le note di testo sono etichette disegnate sopra il satellite, come il nome di una sezione o un promemoria. Sono livelli come le mappe dei lotti, ma non vengono usate per trovare le tombe.</p>
+          <h3>Aggiungi testo</h3>
+          <ol class="steps">
+            <li>Apri il cimitero e tocca <span class="ui">Aggiungi testo</span>, accanto a <span class="ui">Aggiungi mappa dei lotti</span> nella striscia in basso.</li>
+            <li>Digita il testo in <span class="ui">Digita il testo</span>. Può avere più di una riga.</li>
+            <li>Scegli un colore dalla tavolozza, oppure tocca <span class="ui">Altro colore</span> per qualsiasi colore. Scegli lo spessore <strong>Normale</strong>, <strong>Grassetto</strong> o <strong>Molto grassetto</strong>.</li>
+            <li>Tocca <span class="ui">Posiziona sulla mappa</span>. Trascina per spostare il testo, pizzica per ridimensionarlo e ruotalo con due dita. I pulsanti consentono un controllo fine della rotazione e delle dimensioni.</li>
+            <li>Tocca <span class="ui">Salva</span>.</li>
+          </ol>
+          <h3>Modifica, sposta o elimina il testo</h3>
+          <ul>
+            <li>Tocca la miniatura del testo nella striscia per cambiarne le parole, il colore o lo spessore.</li>
+            <li>Toccalo e tienilo premuto per scegliere <span class="ui">Modifica testo e colore</span>, <span class="ui">Sposta e ridimensiona</span>, <span class="ui">Porta in primo piano</span>, <span class="ui">Porta sullo sfondo</span>, <span class="ui">Nascondi sulla mappa</span> o <span class="ui">Elimina testo…</span>.</li>
+            <li>Nell’editor di testo, il pulsante rosso <span class="ui">Elimina testo</span> lo rimuove. L’eliminazione chiede sempre prima una conferma.</li>
+          </ul>
+          <p>Il testo ha un contorno sottile per essere leggibile su erba e alberi, e sfuma insieme alle mappe dei lotti quando muovi il cursore.</p>
+        </section>
 
-        <dt>Ritagliare una mappa</dt>
-        <dd>Se una mappa ne copre un’altra, o mostra un titolo, una legenda o un’area vicina che non ti serve sul satellite, apri la mappa dei lotti e tocca Ritaglia mappa. La forma inizia come un rettangolo intorno all’intera mappa. Trascina i suoi angoli intorno alla parte che vuoi vedere, tocca la mappa per aggiungere un punto, e seleziona un punto e tocca Rimuovi punto per toglierlo. Ingrandisci e Riduci ti aiutano a posizionare gli angoli con esattezza, e Ripristina rimette il rettangolo. Tocca Salva per mantenere la forma. Le parti fuori dalla forma vengono escluse solo dalla vista satellitare. L’immagine non viene modificata, e la schermata della mappa dei lotti e le schermate di allineamento mostrano sempre la mappa intera.</dd>
+        <section class="card" id="find-a-grave">
+          <h2>Trova una tomba</h2>
+          <ol class="steps">
+            <li>Apri il cimitero. Tutte le sue mappe allineate vengono disegnate sopra il satellite. Usa il cursore per sfumare tra il satellite e le mappe dei lotti.</li>
+            <li>Tocca il punto della tomba sulla mappa per inserire un segnaposto. Oppure tocca <span class="ui">Inserisci coordinate</span> nella scheda in basso, digita latitudine e longitudine (sud e ovest sono negativi) e tocca <span class="ui">Inserisci segnaposto</span>.</li>
+            <li>La scheda mostra la posizione GPS del segnaposto, su quale mappa dei lotti si trova e di quanto quella mappa potrebbe essere imprecisa, per esempio “Su Hartwell · ± 4 m”.</li>
+            <li>Tocca <span class="ui">Copia</span> per copiare le coordinate, oppure <span class="ui">Indicazioni</span> per aprire le indicazioni a piedi in Mappe di Apple.</li>
+            <li>Vicino alla tomba, segui la freccia e la distanza nella scheda.</li>
+            <li>Alla tomba, tocca <span class="ui">Trovato</span> per registrare un rilevamento preciso, oppure tocca <span class="ui">Rimuovi segnaposto</span> per cancellare il segnaposto.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: un segnaposto rosso inserito su una mappa dei lotti sopra il satellite, con la scheda sotto che mostra le coordinate, Copia e Indicazioni, una freccia blu con distanza e direzione, Rimuovi segnaposto e Trovato.">
+              </picture>
+              <figcaption>Un segnaposto inserito, con le sue coordinate, <span class="ui">Copia</span>, <span class="ui">Indicazioni</span>, la freccia e la distanza per camminare, e <span class="ui">Trovato</span>.</figcaption>
+            </figure>
+          </div>
 
-        <dt>Disattivare un ritaglio, o rimuoverlo</dt>
-        <dd>Un ritaglio salvato viene usato sul satellite per impostazione predefinita. Per vedere di nuovo l’intera mappa senza perdere la forma, disattiva Ritaglia sul satellite nella schermata della mappa dei lotti, oppure tocca e tieni premuta la mappa nella striscia o nell’elenco e scegli Mostra tutta la mappa. Ritaglia sul satellite in quel menu lo riattiva. Per eliminare la forma, tocca Rimuovi ritaglio nella schermata della mappa dei lotti e conferma. Un segnaposto inserito fuori dal ritaglio di una mappa finisce sulla mappa sottostante, se ce n’è una.</dd>
+          <h3 id="found-it">Trovato e rilevamenti salvati</h3>
+          <ol class="steps">
+            <li>Fermati alla tomba e tocca <span class="ui">Trovato</span>. L’app fa la media delle letture GPS mentre resti fermo, per circa 15 secondi.</li>
+            <li>Se non puoi aspettare, tocca <span class="ui">Usa quello che ho</span>.</li>
+            <li>Quando la posizione è acquisita, aggiungi un <span class="ui">ID memoriale</span> e un <span class="ui">Nome</span> facoltativi, poi tocca <span class="ui">Salva rilevamento</span> oppure <span class="ui">Scarta</span>.</li>
+          </ol>
+          <p>Dopo tre rilevamenti sulla stessa mappa dei lotti, l’app ne affina l’allineamento. Per vedere i tuoi rilevamenti, tocca <span class="ui">Altro</span> (<span class="ui">•••</span>) e scegli <span class="ui">Rilevamenti salvati</span>, dove puoi rinominarli, eliminarli o esportarli. I rilevamenti sono tuoi: si sincronizzano sugli altri dispositivi con iCloud, ma non fanno mai parte di un cimitero o di un pacchetto condiviso.</p>
 
-        <dt>Aggiungere testo</dt>
-        <dd>Tocca Aggiungi testo, accanto ad Aggiungi mappa dei lotti nella striscia o sotto il cimitero nell’elenco. Digita il testo; può avere più di una riga. Scegli un colore dalla tavolozza, oppure tocca Altro colore per qualsiasi colore, e scegli lo spessore Normale, Grassetto o Molto grassetto. Poi tocca Posiziona sulla mappa. Il testo compare sopra il satellite, dove lo trascini per spostarlo, lo pizzichi per ridimensionarlo e lo ruoti con due dita, proprio come in Allineamento rapido. I pulsanti permettono di regolare con precisione rotazione e dimensione. Tocca Salva per mantenerlo. Il testo ha un contorno sottile per essere leggibile su erba e alberi, e sfuma insieme alle mappe dei lotti quando muovi il cursore Satellite–Mappe dei lotti.</dd>
+          <h3 id="live-activity">Attività in tempo reale mentre cammini</h3>
+          <p>Su iPhone, inserire un segnaposto avvia un’Attività in tempo reale che mostra la distanza dal segnaposto e una freccia che punta verso di esso, sulla schermata di blocco e nella Dynamic Island, anche con il telefono bloccato. Toccala per tornare al cimitero. Termina quando tocchi <span class="ui">Rimuovi segnaposto</span>, segni la tomba come trovata o esci dall’app. Se non compare, controlla Impostazioni, poi Cartographer, poi Attività in tempo reale.</p>
+        </section>
 
-        <dt>Modificare o eliminare il testo</dt>
-        <dd>Tocca la miniatura del testo nella striscia, o il testo nell’elenco, per cambiarne le parole, il colore o lo spessore. Toccalo e tienilo premuto per scegliere Modifica testo e colore, Sposta e ridimensiona, Porta in primo piano, Porta sullo sfondo, Nascondi sulla mappa o Elimina testo. L’eliminazione chiede sempre prima una conferma. Il testo è un livello come una mappa dei lotti, quindi può stare sopra o sotto le mappe, ma non viene usato per trovare le tombe.</dd>
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch e Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>Inserisci un segnaposto sul tuo iPhone. Il segnaposto viene inviato al Watch, che mostra una freccia e la distanza.</li>
+            <li>Il Watch ti dà un tocco sul polso quando arriva il segnaposto, quando ti avvicini e quando arrivi.</li>
+            <li>Alla tomba, tocca <span class="ui">Trovato</span> sul Watch. Il rilevamento viene inviato al tuo iPhone; la prossima volta che Cartographer è in primo piano lì, puoi esaminarlo e toccare <span class="ui">Salva rilevamento</span> o <span class="ui">Scarta</span>.</li>
+            <li>Tocca <span class="ui">Pausa guida</span> per smettere di usare la posizione, e <span class="ui">Riprendi guida</span> per ricominciare.</li>
+          </ol>
+          <p>Su un Apple Watch abbinato con watchOS 11 o versione successiva, l’Attività in tempo reale compare anche nella Raccolta smart. Perché l’app sul Watch passi in primo piano mentre un segnaposto è attivo, apri Impostazioni sul Watch, poi Raccolta smart, poi Attività in tempo reale, attiva Avvio automatico delle attività in tempo reale e imposta Cartographer perché apra l’app.</p>
 
-        <dt>Le altre mappe in Allineamento rapido</dt>
-        <dd>Allineamento rapido nasconde le altre mappe dei lotti e il testo mentre allinei una mappa, così non coprono la mappa che stai posizionando. Attiva Mostra altre mappe dei lotti per vederle sotto come riferimento.</dd>
-      </dl>
-    </section>
+          <h3>Mac</h3>
+          <p>L’app per Mac serve a preparare i cimiteri: aggiungere cimiteri e mappe dei lotti, allineare, ritagliare, note di testo, inserire segnaposto, <span class="ui">Inserisci coordinate</span>, <span class="ui">Copia</span>, <span class="ui">Indicazioni</span>, la condivisione e L’Archivio della community funzionano allo stesso modo. Camminare fino a un segnaposto con la freccia e la distanza, e <span class="ui">Trovato</span>, sono su iPhone, iPad e Apple Watch, dove c’è il GPS. I rilevamenti registrati lì si sincronizzano sul Mac con iCloud. La barra dei menu ha comandi per <span class="ui">Nuovo cimitero</span>, <span class="ui">Importa cimitero</span>, <span class="ui">Modifica cimitero</span>, <span class="ui">Inserisci coordinate</span>, <span class="ui">Salva vista attuale</span>, <span class="ui">Archivio</span> e <span class="ui">Aiuto</span>.</p>
+        </section>
 
-    <section class="card" id="live-activity">
-      <h2>Attività in tempo reale mentre cammini verso un segnaposto</h2>
-      <p>Su iPhone, inserire un segnaposto avvia un’Attività in tempo reale che mostra la distanza dal segnaposto e una freccia verde che punta verso di esso. Resta sullo schermo mentre cammini, anche con il telefono bloccato o mentre usi un’altra app.</p>
-      <dl class="faq">
-        <dt>Dove compare</dt>
-        <dd>Sulla schermata di blocco, e nella Dynamic Island sugli iPhone che ne hanno una. Tocca e tieni premuta la Dynamic Island per vedere la vista completa, con il segnaposto, la mappa dei lotti su cui si trova, la distanza, la freccia e di quanto il segnaposto potrebbe essere impreciso. Su un Apple Watch abbinato con watchOS 11 o versione successiva, compare anche nella Raccolta smart.</dd>
+        <section class="card" id="bundles-and-sync">
+          <h2>Pacchetti e sincronizzazione iCloud</h2>
+          <h3>Condividi un pacchetto del cimitero</h3>
+          <ol class="steps">
+            <li>Scegli <span class="ui">Condividi pacchetto cimitero</span> in <span class="ui">Modifica cimitero</span>, nel menu <span class="ui">Altro</span> (<span class="ui">•••</span>), oppure toccando e tenendo premuto il cimitero nell’elenco.</li>
+            <li>Invia il file .zip come preferisci, per esempio con AirDrop, Mail o Messages. Contiene il cimitero e tutte le immagini delle sue mappe dei lotti, inclusi l’ordine dei livelli, le mappe nascoste, i ritagli e il testo. I rilevamenti salvati non sono mai inclusi.</li>
+          </ol>
+          <p><span class="ui">Condividi file senza immagini</span> in Modifica cimitero (oppure <span class="ui">Condividi file cimitero (senza immagini)</span> nel menu dell’elenco) invia solo gli allineamenti. È molto più piccolo, e l’altro dispositivo aggiunge da sé ogni immagine.</p>
 
-        <dt>Toccarla</dt>
-        <dd>Tocca l’Attività in tempo reale su iPhone per tornare alla vista satellitare di quel cimitero. Sul Watch, tocca la scheda nella Raccolta smart per aprire l’app Cartographer sul Watch, che ti sta già guidando verso lo stesso segnaposto.</dd>
+          <h3>Importa un cimitero condiviso da qualcuno</h3>
+          <ol class="steps">
+            <li>Tocca <span class="ui">Importa cimitero</span> in fondo all’elenco dei cimiteri, oppure apri il file .zip e scegli Cartographer.</li>
+            <li>Controlla l’anteprima. Se hai già quel cimitero, scegli <span class="ui">Sostituisci</span> (i tuoi rilevamenti e il nome del cimitero vengono conservati) oppure <span class="ui">Mantieni entrambi</span>. Altrimenti tocca <span class="ui">Importa</span>.</li>
+            <li>Se vengono importati più file insieme, i cimiteri che hai già vengono saltati.</li>
+          </ol>
 
-        <dt>Aprire l’app sul Watch automaticamente</dt>
-        <dd>Sul Watch, apri Impostazioni, poi Raccolta smart, poi Attività in tempo reale. Attiva Avvio automatico delle attività in tempo reale e imposta Cartographer perché apra l’app. Da quel momento, l’app Cartographer sul Watch passa in primo piano quando alzi il polso mentre un segnaposto è attivo.</dd>
+          <h3>Sincronizzazione iCloud</h3>
+          <p>Quando hai effettuato l’accesso a iCloud con iCloud Drive attivo, i tuoi cimiteri, le mappe dei lotti, il testo e i rilevamenti salvati si sincronizzano tra iPhone, iPad e Mac, e l’elenco dei cimiteri indica quando la sincronizzazione è in uso. Le mappe vengono scaricate in background, così funzionano offline al cimitero. Se lo stesso cimitero viene modificato su due dispositivi contemporaneamente, vengono conservate entrambe le versioni, e la più vecchia riceve “(copia)” dopo il nome. Senza iCloud, tutto resta sul dispositivo; condividi un pacchetto del cimitero come backup.</p>
+          <div class="callout">
+            <span class="callout-title">Build di sviluppo e dell’App Store</span>
+            La sincronizzazione di iCloud Drive usa gli stessi file per le build installate da Xcode, TestFlight e dall’App Store, così i tuoi cimiteri passano dall’una all’altra.
+          </div>
+        </section>
 
-        <dt>Quando termina</dt>
-        <dd>L’Attività in tempo reale termina quando tocchi Rimuovi segnaposto, quando la tomba viene segnata come trovata con Trovato su iPhone o sul Watch, o quando chiudi l’app. Inserire un nuovo segnaposto la aggiorna. Per risparmiare batteria, termina anche dopo che l’iPhone è rimasto bloccato o ha mostrato un’altra app per 30 minuti, o 5 minuti dopo che hai raggiunto il segnaposto mentre l’app non è sullo schermo. Se il segnaposto è ancora impostato, l’Attività in tempo reale ricompare quando riapri Cartographer.</dd>
+        <section class="card" id="community-vault">
+          <h2>L’Archivio della community</h2>
+          <p>L’Archivio della community è la biblioteca pubblica dei cimiteri che altre persone hanno mappato. Tocca <span class="ui">Archivio</span> in fondo all’elenco dei cimiteri per aprirlo. Pubblicare e inviare suggerimenti richiede l’accesso a iCloud.</p>
 
-        <dt>Posizione con il telefono bloccato</dt>
-        <dd>Mentre un segnaposto inserito è attivo su iPhone, l’app continua a usare la tua posizione quando il telefono è bloccato o un’altra app è in primo piano, così l’Attività in tempo reale e la freccia e la distanza nell’app restano aggiornate. Mentre questo avviene viene mostrato un indicatore blu. L’app usa solo l’autorizzazione alla posizione che hai concesso per l’uso dell’app, e non chiede mai di usare la tua posizione sempre. Mentre il telefono è bloccato o un’altra app è in primo piano, la bussola continua a funzionare, così la freccia sulla schermata di blocco continua a ruotare con te. Questo si interrompe quando tocchi Rimuovi segnaposto, segni la tomba come trovata con Trovato su iPhone o sul Watch, passi a un altro cimitero o chiudi l’app. Si interrompe anche per risparmiare batteria dopo 30 minuti fuori dallo schermo, o 5 minuti dopo che hai raggiunto il segnaposto, e riprende quando apri Cartographer. La tua posizione resta sui tuoi dispositivi.</dd>
+          <h3>Trova e scarica un cimitero</h3>
+          <ol class="steps">
+            <li>Guarda sotto <span class="ui">Vicino a me</span>, usa <span class="ui">Cerca</span> per nome del cimitero o città, oppure apri <span class="ui">Mappa</span> e tocca un segnaposto. <span class="ui">I miei</span> elenca i cimiteri che gestisci e i suggerimenti che hai inviato.</li>
+            <li>Apri un cimitero per vedere le sue mappe dei lotti, chi lo gestisce e la sua cronologia.</li>
+            <li>Tocca <span class="ui">Scarica</span>. Viene salvato come un cimitero normale che puoi modificare; le tue modifiche non toccano mai la copia pubblica.</li>
+            <li>Se hai già quel cimitero, scegli <span class="ui">Sostituisci</span> oppure <span class="ui">Mantieni entrambi</span>.</li>
+          </ol>
+          <p>Quando un cimitero che hai scaricato ha una versione più recente nell’Archivio, la sua schermata offre <span class="ui">Aggiorna</span>; <span class="ui">Non ora</span> lo nasconde finché non compare una versione ancora più recente. Se hai modificato la tua copia, offre invece <span class="ui">Salva come copia</span> oppure <span class="ui">Sostituisci</span>. I risultati restano per un po’; tocca <span class="ui">Ricarica</span> per controllare di nuovo.</p>
 
-        <dt>Se l’Attività in tempo reale non compare</dt>
-        <dd>Le Attività in tempo reale possono essere disattivate. Controlla Impostazioni, poi Cartographer, poi Attività in tempo reale. L’Attività in tempo reale è presente solo su iPhone.</dd>
-      </dl>
-    </section>
+          <h3>Pubblica un cimitero</h3>
+          <ol class="steps">
+            <li>Apri il cimitero, tocca <span class="ui">Modifica cimitero</span> e salva prima eventuali modifiche.</li>
+            <li>Sotto <strong>L’Archivio della community</strong>, tocca <span class="ui">Pubblica nell’Archivio della community</span>.</li>
+            <li>Se il cimitero non ha un ID cimitero, trova la pagina del cimitero e tocca <span class="ui">Usa questo cimitero</span>.</li>
+            <li>Controlla cosa diventa pubblico. Sotto <strong>Testo che diventa pubblico</strong>, disattiva tutto ciò che non vuoi condividere. I rilevamenti Trovato e le tue note personali non sono mai inclusi.</li>
+            <li>Serve una prova sul posto: essere al cimitero, oppure avere lì un rilevamento Trovato salvato. Aggiungi una nota di versione facoltativa, conferma <span class="ui">Condivido solo mappe che ho il diritto di condividere.</span>, accetta i Termini di utilizzo la prima volta e tocca <span class="ui">Pubblica</span>.</li>
+          </ol>
+          <p>La prima copia pubblica ti rende gestore del cimitero. Pubblicare di nuovo crea la versione successiva. Se durante lo sviluppo hai pubblicato in un Archivio di prova, pubblicare dalla versione App Store o TestFlight lo pubblica correttamente nell’Archivio pubblico.</p>
 
-    <section class="card" id="faq">
-      <h2>Domande frequenti</h2>
-      <dl class="faq">
-        <dt>Cosa significa “± 4 m” su una mappa?</dt>
-        <dd>Indica di quanto può essere imprecisa una posizione di una tomba ricavata da quella mappa dei lotti. Per una mappa allineata con punti, è circa 1,6 volte l’errore medio più 2 m. Una mappa allineata a mano con Allineamento rapido mostra un errore tipico di 8 m.</dd>
+          <h3>Suggerisci un aggiornamento</h3>
+          <p>Se qualcun altro gestisce il cimitero, Modifica cimitero mostra invece <span class="ui">Suggerisci aggiornamento</span>. Controlla le modifiche, aggiungi una nota facoltativa per il gestore e tocca <span class="ui">Invia suggerimento</span>. Il gestore accetta o rifiuta ogni modifica.</p>
 
-        <dt>In quali unità vengono mostrate le distanze?</dt>
-        <dd>Su iPhone e iPad, le distanze e i valori di precisione seguono l’impostazione Sistema di misura del dispositivo, in Impostazioni, Generali, Lingua e zona. Con Stati Uniti o Regno Unito vedi piedi e miglia; con Metrico, metri e chilometri. Per esempio, la distanza mentre cammini verso un segnaposto, la precisione GPS in Trovato e gli errori in Allineamento preciso usano tutti un unico sistema. L’Apple Watch segue la stessa impostazione.</dd>
+          <h3>Esamina i suggerimenti</h3>
+          <p>Se gestisci un cimitero e ci sono suggerimenti in attesa, il cimitero mostra <span class="ui">Esamina suggerimenti</span>, e il pulsante <span class="ui">Archivio</span> riceve un punto. Apri un suggerimento per vedere ogni modifica prima e dopo, disattiva qualsiasi modifica che non vuoi e tocca <span class="ui">Accetta tutti</span>, <span class="ui">Accetta selezionati</span> o <span class="ui">Rifiuta</span>. <span class="ui">Anteprima</span> mostra prima il risultato.</p>
 
-        <dt>Serve una connessione a internet?</dt>
-        <dd>Le immagini satellitari e la ricerca dei cimiteri ne hanno bisogno. I tuoi cimiteri e le mappe dei lotti sono archiviati con l’app e, con iCloud attivo, vengono scaricati in background così sono disponibili quando sei al cimitero.</dd>
+          <h3>Assumi la gestione</h3>
+          <p>Se un cimitero nell’Archivio non ha un gestore, aprilo e tocca <span class="ui">Assumi la gestione</span>. Serve una prova sul posto. Poi pubblichi la tua copia e rispondi ai suggerimenti che la riguardano.</p>
 
-        <dt>Cos’è Trovato?</dt>
-        <dd>Quando sei alla tomba, tocca Trovato. L’app fa la media di circa 15 letture GPS mentre resti fermo, poi tocchi Salva rilevamento, con un ID memoriale e un Nome facoltativi. Dopo tre rilevamenti sulla stessa mappa dei lotti, l’app ne ricava un allineamento più preciso di quella mappa. I tuoi rilevamenti sono elencati sotto ••• e poi Rilevamenti salvati. Trovato ha bisogno della tua posizione, quindi se manca, controlla in Impostazioni che la posizione sia consentita per Cartographer.</dd>
+          <h3>Segnala un problema</h3>
+          <p>Per segnalare un’immagine pubblicata, usa <span class="ui">Segnala</span> o <span class="ui">Segnala questa immagine</span> sulla pagina del cimitero o su un suggerimento, scegli un motivo e tocca <span class="ui">Invia segnalazione</span>. I titolari del copyright, e chiunque abbia bisogno dell’amministratore dell’Archivio, possono scrivere a <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+        </section>
 
-        <dt>Come faccio ad aprire un cimitero con la vista che voglio?</dt>
-        <dd>Ingrandisci e ruota la mappa come preferisci, poi scegli Salva vista attuale dal menu •••. Da quel momento il cimitero si apre con quel centro, quello zoom e quella rotazione. L’allineamento delle tue mappe dei lotti non cambia. I cimiteri salvati prima dell’aggiunta di questa funzione si aprono con il nord in alto.</dd>
+        <section class="card" id="troubleshooting">
+          <h2>Risoluzione dei problemi e domande frequenti</h2>
+          <dl class="faq">
+            <dt>Salva è disattivato in Allineamento preciso.</dt>
+            <dd>Ti servono almeno tre punti, o uno con Scala fissa, e un adattamento che funzioni. Controlla il messaggio in Parametri rimodellamento. Per esempio, “I punti sono tutti in linea” significa che dovresti aggiungere un punto di lato.</dd>
 
-        <dt>Come uso l’Apple Watch?</dt>
-        <dd>Inserisci un segnaposto sul tuo iPhone, e il segnaposto viene inviato al Watch. Il Watch mostra una freccia e la distanza. Ti dà un tocco sul polso quando arriva il segnaposto, quando ti avvicini e quando arrivi. Se l’app sul Watch non è sullo schermo ma è ancora in esecuzione quando viene inserito un segnaposto, una breve notifica “Segnaposto inserito” ti dà invece il tocco sul polso. Se l’app sul Watch è completamente chiusa, il segnaposto arriva comunque al Watch, ma il Watch non ti dà il tocco. Puoi comunque vedere il segnaposto nell’Attività in tempo reale sul Watch, e l’app sul Watch lo mostra la prossima volta che la apri. L’iPhone stesso non vibra quando inserisci un segnaposto. Mentre l’app sul Watch non è sullo schermo, usa un GPS a basso consumo per risparmiare batteria, e smette di usare il GPS dopo 30 minuti, 5 minuti dopo che sei arrivato e sei rimasto lì, o quando Trovato termina sul Watch o viene salvato sull’iPhone. Aprire l’app sul Watch riavvia la guida. Puoi anche toccare Pausa guida per interrompere la posizione, oppure toccare Trovato sul Watch. Il rilevamento viene inviato al tuo iPhone, e la prossima volta che l’app è in primo piano puoi controllarlo e toccare Salva rilevamento o Scarta.</dd>
+            <dt>La mia mappa è finita storta, schiacciata o molto spostata.</dt>
+            <dd>Probabilmente due punti sono stati scambiati, per esempio il punto 2 sulla mappa dei lotti abbinato alla posizione del punto 3 sul satellite. Guarda l’elenco degli errori, elimina il punto peggiore e abbinalo di nuovo.</dd>
 
-        <dt>Come funziona la sincronizzazione con iCloud?</dt>
-        <dd>Se hai effettuato l’accesso a iCloud con iCloud Drive attivo, i tuoi cimiteri, le mappe dei lotti e i rilevamenti salvati si sincronizzano tra iPhone e iPad, e la barra laterale indica quando è in uso. L’ordine dei livelli, le mappe nascoste, i ritagli e il testo fanno parte del cimitero, quindi si sincronizzano anche loro. Se lo stesso cimitero viene modificato su due dispositivi contemporaneamente, vengono conservate entrambe le versioni, e la più vecchia riceve “(copia)” dopo il nome. Senza iCloud, tutto resta sul dispositivo. Per un backup, puoi condividere un pacchetto del cimitero.</dd>
+            <dt>Allineamento rapido sostituisce Allineamento preciso?</dt>
+            <dd>Sì, ciascuno sostituisce l’altro. Salvare un Allineamento rapido dopo un Allineamento preciso scarta i punti abbinati, e la schermata Allineamento rapido ti avvisa prima.</dd>
 
-        <dt>Come condivido un cimitero?</dt>
-        <dd>Scegli Condividi pacchetto cimitero, in Modifica cimitero, nel menu •••, oppure toccando e tenendo premuto il cimitero nell’elenco. Viene creato un file .zip con il cimitero e tutte le sue mappe dei lotti, inclusi l’ordine dei livelli, le mappe nascoste, i ritagli e il testo. Per aprire un pacchetto che ti è stato inviato, tocca Importa cimitero. Condividi file senza immagini invia solo gli allineamenti, e l’altro dispositivo aggiunge ogni immagine da sé. I rilevamenti salvati non sono mai inclusi.</dd>
+            <dt>Cosa significa “± 4 m” su una mappa?</dt>
+            <dd>Indica di quanto può essere imprecisa una posizione di una tomba ricavata da quella mappa dei lotti. Per una mappa allineata con punti, è circa 1,6 volte l’errore medio più 2 m. Una mappa allineata a mano con Allineamento rapido mostra un errore tipico di 8 m.</dd>
 
-        <dt>Le scritte piccole su una mappa appaiono sfocate quando ingrandisco.</dt>
-        <dd>Le mappe aggiunte da un PDF restano nitide a qualsiasi ingrandimento. Se una mappa è stata aggiunta da un’immagine, o da un PDF prima che l’app conservasse la pagina, non è possibile. Per correggere una mappa da PDF, apri la mappa dei lotti e usa Sostituisci immagine con la stessa pagina del PDF. L’allineamento viene mantenuto quando la forma è la stessa.</dd>
+            <dt>Le scritte piccole su una mappa appaiono sfocate quando ingrandisco.</dt>
+            <dd>Le mappe aggiunte da un PDF restano nitide a qualsiasi zoom. Se una mappa è stata aggiunta da un’immagine, apri la mappa dei lotti e usa <span class="ui">Sostituisci immagine</span> con la stessa pagina del PDF. L’allineamento viene mantenuto quando la forma è la stessa.</dd>
 
-        <dt>Salva è disattivato in Allineamento preciso.</dt>
-        <dd>Ti servono almeno tre punti, o uno con Scala fissa, e un adattamento che funzioni. Controlla il messaggio in Parametri rimodellamento. Per esempio, “I punti sono tutti in linea” significa che dovresti aggiungere un punto di lato.</dd>
+            <dt>Mancano la freccia, la distanza o Trovato.</dt>
+            <dd>La posizione potrebbe essere disattivata per l’app. Controlla Impostazioni, poi Privacy e sicurezza, poi Localizzazione, poi Cartographer, e consenti la posizione durante l’uso dell’app. Sul Mac queste funzioni non vengono mostrate, perché la guida a piedi richiede il GPS.</dd>
 
-        <dt>La mia mappa è finita storta, schiacciata o molto spostata.</dt>
-        <dd>Probabilmente due punti sono stati scambiati, per esempio il punto 2 sulla mappa dei lotti abbinato alla posizione del punto 3 sul satellite. Guarda l’elenco degli errori, elimina il punto peggiore e abbinalo di nuovo.</dd>
+            <dt>In quali unità vengono mostrate le distanze?</dt>
+            <dd>Le distanze seguono l’impostazione Sistema di misura del dispositivo, in Impostazioni, Generali, Lingua e zona. Con Stati Uniti o Regno Unito vedi piedi e miglia; con Metrico, metri e chilometri. L’Apple Watch segue la stessa impostazione.</dd>
 
-        <dt>Allineamento rapido sostituisce Allineamento preciso?</dt>
-        <dd>Sì, ciascuno sostituisce l’altro. Salvare un Allineamento rapido dopo un Allineamento preciso scarta i punti abbinati, e la schermata Allineamento rapido ti avvisa prima.</dd>
+            <dt>Serve una connessione a internet?</dt>
+            <dd>Le immagini satellitari e la ricerca dei cimiteri ne hanno bisogno. I tuoi cimiteri e le mappe dei lotti sono archiviati con l’app e, con iCloud attivo, vengono scaricati in background così sono disponibili quando sei al cimitero.</dd>
 
-        <dt>Dove sono archiviati i miei dati?</dt>
-        <dd>I tuoi cimiteri, le mappe dei lotti e i rilevamenti salvati restano sul tuo dispositivo, e nel tuo iCloud se lo usi. Non ci vengono inviati. Eliminare l’app elimina ciò che è archiviato solo sul dispositivo.</dd>
+            <dt>I miei cimiteri non si sincronizzano tra i dispositivi.</dt>
+            <dd>Assicurati che ogni dispositivo abbia effettuato l’accesso allo stesso account iCloud e che iCloud Drive sia attivo. In fondo all’elenco dei cimiteri è indicato se la sincronizzazione è in uso o se i cimiteri sono salvati solo su questo dispositivo.</dd>
 
-        <dt>L’app ha pubblicità o acquisti in-app?</dt>
-        <dd>No. Graveyard Cartographer non ha pubblicità né acquisti in-app.</dd>
-      </dl>
-    </section>
+            <dt>Dove sono archiviati i miei dati?</dt>
+            <dd>I tuoi cimiteri, le mappe dei lotti e i rilevamenti salvati restano sul tuo dispositivo, e nel tuo iCloud se lo usi. Non ci vengono inviati. Eliminare l’app elimina ciò che è archiviato solo sul dispositivo.</dd>
 
-    <section class="card" id="contact">
-      <h2>Contatti</h2>
-      <p>Se hai una domanda, un problema o un suggerimento, scrivici a <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>. È il modo migliore per raggiungerci.</p>
-      <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Invia un’e-mail al supporto</a></p>
-    </section>
-  </main>
+            <dt>L’app ha pubblicità o acquisti in-app?</dt>
+            <dd>No. Graveyard Cartographer non ha pubblicità né acquisti in-app.</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>Contatti</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>Supporto dell’app</h3>
+              <p>Domande, problemi o suggerimenti su Graveyard Cartographer? Scrivi a <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>.</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Invia un’e-mail al supporto</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>L’Archivio della community</h3>
+              <p>Questioni di copyright, o qualsiasi cosa che richieda l’amministratore dell’Archivio: scrivi a <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/it/">Panoramica di Graveyard Cartographer</a> · <a href="/graveyard-cartographer/it/privacy/">Informativa sulla privacy</a></p>
+          <a class="back-to-top" href="#top">Torna su</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
 
   <footer class="site">
     <div class="wrap">

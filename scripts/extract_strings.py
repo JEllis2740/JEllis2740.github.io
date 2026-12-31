@@ -3,7 +3,8 @@
 
 Units are text nodes, translatable attributes (content/alt/aria-label), and whole
 paragraphs or footer lines that contain inline <a> links (so translators can move
-the link to suit their language's word order).
+the link to suit their language's word order). Blocks that contain other inline
+markup (<span>, <strong>, <em>) are kept as one unit for the same reason.
 """
 import json, re, sys
 from pathlib import Path
@@ -38,15 +39,26 @@ TOKEN_RE = re.compile(
     r"|(?P<tag></?(?P<tname>[a-zA-Z0-9]+|!DOCTYPE)(?P<attrs>[^>]*)>)",
     re.S)
 ATTR_RE = re.compile(r'(?P<name>content|alt|aria-label)="(?P<val>[^"]*)"')
+BLOCK_TAGS = {"p", "li", "h1", "h2", "h3", "figcaption", "summary", "dt", "dd"}
+INLINE_INNER_RE = re.compile(r"^(?:[^<]|</?(?:a|span|strong|em)(?:\s[^>]*)?>)*$", re.S)
 
 def ph(s):
     return "{{t:" + s + "}}"
 
+def placeholder_inner(inner, units):
+    units.append(inner.strip())
+    lead = inner[:len(inner) - len(inner.lstrip())]
+    trail = inner[len(inner.rstrip()):]
+    return lead + ph(inner.strip()) + trail
+
 def process(html, units, keep=frozenset()):
     out = []
     pos = 0
+    skip_until = 0
     in_head_title = False
     for m in TOKEN_RE.finditer(html):
+        if m.start() < skip_until:
+            continue
         # text between previous token and this one
         text = html[pos:m.start()]
         out.append(replace_text(text, units, html, pos, keep))
@@ -64,12 +76,31 @@ def process(html, units, keep=frozenset()):
             open_end = blk.index(">") + 1
             close_start = blk.rindex("</")
             inner = blk[open_end:close_start]
-            units.append(inner.strip())
-            lead = inner[:len(inner) - len(inner.lstrip())]
-            trail = inner[len(inner.rstrip()):]
-            out.append(blk[:open_end] + lead + ph(inner.strip()) + trail + blk[close_start:])
+            out.append(blk[:open_end] + placeholder_inner(inner, units) + blk[close_start:])
             continue
         tag = m.group("tag")
+        tname = (m.group("tname") or "").lower()
+        if tname in ("script", "style") and not tag.startswith("</"):
+            close = re.search(rf"</{tname}\s*>", html[m.end():], re.I)
+            if not close:
+                raise SystemExit(f"unclosed <{tname}>")
+            out.append(tag)
+            out.append(html[m.end():m.end()+close.start()])
+            out.append(close.group(0))
+            pos = m.end() + close.end()
+            skip_until = pos
+            continue
+        if tname in BLOCK_TAGS and not tag.startswith("</"):
+            close = re.search(rf"</{tname}\s*>", html[m.end():], re.I)
+            if close:
+                inner = html[m.end():m.end()+close.start()]
+                if "<" in inner and INLINE_INNER_RE.fullmatch(inner):
+                    out.append(tag)
+                    out.append(placeholder_inner(inner, units))
+                    out.append(close.group(0))
+                    pos = m.end() + close.end()
+                    skip_until = pos
+                    continue
         def arepl(a):
             v = a.group("val")
             if v in KEEP or v in keep or v.startswith("http"):

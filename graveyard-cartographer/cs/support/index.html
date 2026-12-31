@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Podpora Graveyard Cartographer — Pine River Codeworks</title>
-  <meta name="description" content="Nápověda a kontaktní údaje pro aplikaci Graveyard Cartographer.">
+  <meta name="description" content="Podrobná nápověda pro Graveyard Cartographer: přidávání a úpravy hřbitovů, plány hrobových míst, ořezávání, zarovnávání, textové poznámky, hledání hrobu, sdílení, iCloud a Komunitní archiv.">
   <link rel="stylesheet" href="/styles.css">
   <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
   <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
 </head>
-<body>
+<body class="support-docs">
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
@@ -68,190 +69,471 @@
     </div>
   </nav>
 
-  <main class="wrap">
-    <h1>Podpora Graveyard Cartographer</h1>
-    <p class="lede">Nápověda pro Graveyard Cartographer, včetně toho, jak zarovnat plán hrobových míst se satelitem, a možnost nás kontaktovat.</p>
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">Průvodce podporou</p>
+      <h1>Podpora Graveyard Cartographer</h1>
+      <p class="lede">Podrobná nápověda ke každé části Graveyard Cartographer: přidávání a úpravy hřbitovů, plány hrobových míst, ořezávání, zarovnávání, textové poznámky, hledání hrobu, sdílení, iCloud a Komunitní archiv.</p>
+    </header>
 
-    <section class="card">
-      <h2>Co Graveyard Cartographer dělá</h2>
-      <p>Graveyard Cartographer položí plány hrobových míst ze správy hřbitova přes satelitní pohled, takže můžeš klepnout na hrob na plánu a získat jeho polohu GPS. Souřadnice můžeš zkopírovat, získat pěší trasu v Apple Maps nebo sledovat šipku na místo. Každý hřbitov je v aplikaci hřbitovem a každý hřbitov drží své vlastní plány hrobových míst pohromadě.</p>
-      <p>Aplikace funguje na iPhonu a iPadu, s doprovodnou aplikací pro Apple Watch. Na ploše se jmenuje Cartographer. Vyžaduje iOS 17 nebo novější.</p>
-    </section>
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="Na této stránce">
+        <p class="support-sidebar-title">Na této stránce</p>
+        <nav aria-label="Témata podpory">
+          <ol>
+            <li><a href="#getting-started">Začínáme</a></li>
+            <li class="nav-group" aria-hidden="true">Hřbitovy</li>
+            <li><a href="#add-graveyard">Přidat hřbitov</a></li>
+            <li><a href="#edit-graveyard">Upravit hřbitov</a></li>
+            <li class="nav-group" aria-hidden="true">Plány hrobových míst</li>
+            <li><a href="#add-plot-map">Přidat plán hrobových míst</a></li>
+            <li><a href="#trim-photo">Oříznout fotku nebo plán</a></li>
+            <li><a href="#align-plot-map">Zarovnat plán hrobových míst</a></li>
+            <li><a href="#text-notes">Textové poznámky</a></li>
+            <li class="nav-group" aria-hidden="true">Na hřbitově</li>
+            <li><a href="#find-a-grave">Najít hrob</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch a Mac</a></li>
+            <li class="nav-group" aria-hidden="true">Sdílení a synchronizace</li>
+            <li><a href="#bundles-and-sync">Balíčky a synchronizace přes iCloud</a></li>
+            <li><a href="#community-vault">Komunitní archiv</a></li>
+            <li class="nav-group" aria-hidden="true">Další nápověda</li>
+            <li><a href="#troubleshooting">Řešení potíží a časté otázky</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+          </ol>
+        </nav>
+      </aside>
 
-    <section class="card" id="getting-started">
-      <h2>Začínáme</h2>
-      <dl class="faq">
-        <dt>1. Vytvoř hřbitov</dt>
-        <dd>Klepni na tlačítko + v horní části seznamu. Vyhledej hřbitov podle názvu nebo adresy, zadej jeho souřadnice, nebo klepni na Použít mou polohu. Potom klepni na Vytvořit hřbitov. Satelitní pohled se otevře vycentrovaný na areál hřbitova.</dd>
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>Přejít na téma</summary>
+          <nav aria-label="Témata podpory">
+            <ol>
+              <li><a href="#getting-started">Začínáme</a></li>
+              <li class="nav-group" aria-hidden="true">Hřbitovy</li>
+              <li><a href="#add-graveyard">Přidat hřbitov</a></li>
+              <li><a href="#edit-graveyard">Upravit hřbitov</a></li>
+              <li class="nav-group" aria-hidden="true">Plány hrobových míst</li>
+              <li><a href="#add-plot-map">Přidat plán hrobových míst</a></li>
+              <li><a href="#trim-photo">Oříznout fotku nebo plán</a></li>
+              <li><a href="#align-plot-map">Zarovnat plán hrobových míst</a></li>
+              <li><a href="#text-notes">Textové poznámky</a></li>
+              <li class="nav-group" aria-hidden="true">Na hřbitově</li>
+              <li><a href="#find-a-grave">Najít hrob</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch a Mac</a></li>
+              <li class="nav-group" aria-hidden="true">Sdílení a synchronizace</li>
+              <li><a href="#bundles-and-sync">Balíčky a synchronizace přes iCloud</a></li>
+              <li><a href="#community-vault">Komunitní archiv</a></li>
+              <li class="nav-group" aria-hidden="true">Další nápověda</li>
+              <li><a href="#troubleshooting">Řešení potíží a časté otázky</a></li>
+              <li><a href="#contact">Kontakt</a></li>
+            </ol>
+          </nav>
+        </details>
 
-        <dt>2. Přidej plán hrobových míst</dt>
-        <dd>Klepni na Přidat plán hrobových míst pod hřbitovem v seznamu nebo v pruhu v dolní části obrazovky hřbitova. Vyber fotku, obrázkový soubor nebo stránku z PDF. U PDF vyber stránku a v případě potřeby ji otoč po čtvrtotáčkách. Hřbitov může obsahovat tolik plánů hrobových míst, kolik potřebuješ.</dd>
+        <section class="card" id="getting-started">
+          <h2>Začínáme</h2>
+          <p>Graveyard Cartographer položí plány hrobových míst ze správy hřbitova přes satelitní pohled, takže můžeš klepnout na hrob na plánu a získat jeho polohu GPS. Souřadnice můžeš zkopírovat, získat pěší trasu v Apple Maps nebo sledovat šipku na místo. Každý hřbitov je v aplikaci hřbitovem a každý hřbitov drží své vlastní plány hrobových míst pohromadě.</p>
+          <p>Aplikace běží na iPhone, iPadu a Macu, s doprovodnou aplikací pro Apple Watch. Na ploše se jmenuje Cartographer. Vyžaduje iOS 17 nebo novější.</p>
+          <ol class="steps">
+            <li><strong>Vytvoř hřbitov.</strong> Klepni na tlačítko <span class="ui">+</span> (jeho popisek je <span class="ui">Nový hřbitov</span>) a najdi hřbitov. Viz <a href="#add-graveyard">Přidat hřbitov</a>.</li>
+            <li><strong>Přidej plán hrobových míst.</strong> Klepni na <span class="ui">Přidat plán hrobových míst</span> v pruhu v dolní části hřbitova a vyber fotku, obrázkový soubor nebo stránku PDF. Viz <a href="#add-plot-map">Přidat plán hrobových míst</a>.</li>
+            <li><strong>Zarovnej plán.</strong> Použij <span class="ui">Rychlé zarovnání</span> a táhni, přibližuj a otáčej plán přes satelit, nebo <span class="ui">Přesné zarovnání</span> a přiřaď orientační body. Viz <a href="#align-plot-map">Zarovnat plán hrobových míst</a>.</li>
+            <li><strong>Najdi hrob.</strong> Klepni na místo, kde je hrob na plánu, a umístíš špendlík. Karta dole ukazuje jeho polohu GPS. Viz <a href="#find-a-grave">Najít hrob</a>.</li>
+            <li><strong>Dojdi tam.</strong> Klepni na <span class="ui">Kopírovat</span> nebo <span class="ui">Trasa</span>, sleduj šipku a vzdálenost a u hrobu klepni na <span class="ui">Nalezeno</span>.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: seznam hřbitovů vlevo a Sunset Memorial Gardens Cemetery na satelitu, se dvěma plány hrobových míst vykreslenými přes část areálu a s pruhem plánů a posuvníkem Satelit–Plány hrobových míst dole.">
+              </picture>
+              <figcaption>Hřbitov na iPadu se dvěma plány hrobových míst vykreslenými přes satelit. Pruh dole obsahuje plány hrobových míst a <span class="ui">Přidat plán hrobových míst</span>.</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: plán hrobových míst položený přes satelitní pohled na hřbitov, prolnutý tak, aby cesty a části pod ním zůstaly vidět.">
+              </picture>
+              <figcaption>Zarovnaný plán hrobových míst přes satelit. Posuvník <span class="ui">Satelit</span>–<span class="ui">Plány hrobových míst</span> prolíná mezi nimi.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Tip: připrav se, než vyrazíš</span>
+            Přidej a zarovnej plány hrobových míst doma, kde máš dobré připojení k internetu. Tvé plány se ukládají v aplikaci, takže jsou na hřbitově k dispozici i při slabém mobilním signálu. Samotné satelitní snímky potřebují k načtení připojení.
+          </div>
+        </section>
 
-        <dt>3. Zarovnej plán</dt>
-        <dd>Pomocí Rychlého zarovnání táhni, přibližuj a otáčej plán přes satelit, dokud si cesty, stezky a budovy nebudou odpovídat, a potom klepni na Uložit. Pro přesnější zarovnání použij Přesné zarovnání, které je vysvětleno níže. Seznam ukazuje stav každého plánu, například Nezarovnáno, Zarovnáno ručně nebo Zarovnáno s určitým počtem bodů.</dd>
+        <section class="card" id="add-graveyard">
+          <h2>Přidat hřbitov</h2>
+          <ol class="steps">
+            <li>V seznamu hřbitovů klepni na tlačítko <span class="ui">+</span> nahoře. Na iPadu a Macu má popisek <span class="ui">Nový hřbitov</span>. Obrazovka <span class="ui">Nový hřbitov</span> se otevře.</li>
+            <li>V části <strong>Najít hřbitov</strong> zadej název nebo adresu hřbitova do <span class="ui">Název nebo adresa hřbitova</span> a klepni na <span class="ui">Hledat</span>.</li>
+            <li>Klepni na správný výsledek. Je označen <span class="ui">Vybráno</span>.</li>
+            <li>Pokud ho vyhledávání nenajde, použij místo toho <strong>Nebo zadej souřadnice</strong>: zadej zeměpisnou šířku a délku v desetinných stupních, například <span class="ui">43.0350, -82.4888</span>, nebo klepni na <span class="ui">Použít mou polohu</span>, když jsi na hřbitově.</li>
+            <li>V části <strong>Hřbitov</strong> zkontroluj nebo změň <span class="ui">Název hřbitova</span>. Malý satelitní náhled ukazuje místo, které jsi vybral.</li>
+            <li>Klepni na <span class="ui">Vytvořit hřbitov</span>. Hřbitov se otevře na satelitu, vycentrovaný na areál.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Tip</span>
+            Vyhledávání potřebuje připojení k internetu. Bez něj můžeš hřbitov stále vytvořit ze souřadnic.
+          </div>
+        </section>
 
-        <dt>4. Najdi hrob</dt>
-        <dd>Otevři hřbitov. Všechny jeho zarovnané plány se vykreslí přes satelit. Pomocí posuvníku prolínej mezi satelitem a plány hrobových míst. Klepni na místo, kde je hrob na plánu, a umístíš špendlík (pokud se plány překrývají, špendlík je na nejvyšším, který vidíš), nebo v nabídce ••• vyber Zadat souřadnice a zadej zeměpisnou šířku a délku. Karta dole ukazuje polohu GPS špendlíku, na kterém plánu hrobových míst leží a jak moc se tento plán může odchylovat.</dd>
+        <section class="card" id="edit-graveyard">
+          <h2>Upravit hřbitov</h2>
+          <p>Otevři hřbitov a klepni na <span class="ui">Upravit hřbitov</span> na kartě dole (zobrazuje se, dokud není umístěný špendlík). Můžeš také podržet hřbitov v seznamu a vybrat <span class="ui">Upravit hřbitov</span>.</p>
 
-        <dt>5. Dojdi tam</dt>
-        <dd>Klepnutím na Kopírovat zkopíruješ souřadnice, klepnutím na Trasa otevřeš pěší trasu v Apple Maps. Poblíž hrobu sleduj šipku a vzdálenost. Až budeš u hrobu, klepni na Nalezeno.</dd>
-      </dl>
-    </section>
+          <h3>Změnit údaje</h3>
+          <ol class="steps">
+            <li><strong>Název:</strong> změň <span class="ui">Název hřbitova</span>.</li>
+            <li><strong>ID hřbitova:</strong> zadej číslo hřbitova z jeho stránky na pamětním webu, nebo vlož odkaz na stránku. Komunitní archiv ho používá k přiřazení hřbitovů k příslušnému hřbitovu. Pokud ho neznáš, nech pole prázdné.</li>
+            <li><strong>Web hřbitova</strong> a <strong>Online evidence hrobových míst:</strong> volitelné webové adresy vlastní stránky hřbitova a jeho online evidence hrobových míst.</li>
+            <li><strong>Střed:</strong> klepni na <span class="ui">Střed</span> a otevře se mapa, potom klepni tam, kde se má otevřít satelitní pohled. Vyber místo uprostřed areálu.</li>
+            <li><strong>Poznámky:</strong> uchovávej si vlastní poznámky o hřbitově.</li>
+            <li>Klepni na <span class="ui">Uložit</span>. Aplikace se vrátí na předchozí obrazovku.</li>
+          </ol>
 
-    <section class="card" id="precise-alignment">
-      <h2>Přesné zarovnání vysvětlené</h2>
-      <p>Přesné zarovnání zarovná plán hrobových míst se satelitem přiřazením orientačních bodů. Klepneš na místo na plánu hrobových míst, potom na stejné místo na satelitu a opakuješ. Se třemi nebo více přiřazenými body aplikace vypočítá nejlepší přizpůsobení a řekne ti, jak moc se každý bod odchyluje, takže vidíš, jak dobré zarovnání je, a můžeš opravit ten, který je špatně.</p>
-      <p>Nemusíš ho používat. Rychlé zarovnání často stačí. Přesné zarovnání se vyplatí, když chceš, aby hroby vycházely s přesností na pár metrů, nebo když plán nejde ručně zarovnat všude najednou. Nejjednodušší je začít Rychlým zarovnáním. Přesné zarovnání se pak otevře s plánem už otočeným správným směrem a umístěným přibližně na místě.</p>
+          <h3>Vyber pohled, ve kterém se hřbitov otevře</h3>
+          <ol class="steps">
+            <li>Otevři hřbitov a posouvej, přibližuj a otáčej plán, dokud nebude vypadat tak, jak chceš.</li>
+            <li>Klepni na tlačítko <span class="ui">Více</span> (<span class="ui">•••</span>) nahoře a vyber <span class="ui">Uložit aktuální pohled</span>.</li>
+            <li>Krátká zpráva potvrdí: „Uloženo. … se otevře v tomto pohledu.“ Od té doby se hřbitov otevře s tímto středem, přiblížením a otočením. Zarovnání tvých plánů hrobových míst se nezmění.</li>
+          </ol>
+          <p>Stejná nabídka <span class="ui">Více</span> obsahuje <span class="ui">Zobrazit celý hřbitov</span>, <span class="ui">Zobrazit špendlík a mě</span> (když je umístěný špendlík), <span class="ui">Sdílet balíček hřbitova</span> a <span class="ui">Uložená zaměření</span>.</p>
 
-      <dl class="faq">
-        <dt>Výběr orientačních bodů</dt>
-        <dd>Vyber tři až šest míst, která vidíš na plánu hrobových míst i na satelitu: rohy cest a příjezdových cest, místo, kde se dvě příjezdové cesty setkávají, rohy budov, kaplí nebo mauzoleí, bránu, stožár nebo konec živého plotu. Rozmísti je po celém plánu, nejlépe poblíž jeho rohů. Vyhni se náhrobkům a stromům, které jsou shora špatně vidět, a stromy se navíc mění s ročními obdobími.</dd>
+          <h3>Sdílet nebo zveřejnit z Upravit hřbitov</h3>
+          <p>Část <span class="ui">Sdílet</span> obsahuje <span class="ui">Sdílet balíček hřbitova</span> a <span class="ui">Sdílet soubor bez obrázků</span> (viz <a href="#bundles-and-sync">Balíčky a synchronizace přes iCloud</a>). Část <span class="ui">Komunitní archiv</span> ukazuje stav hřbitova a tlačítko ke zveřejnění nebo návrhu aktualizace (viz <a href="#community-vault">Komunitní archiv</a>).</p>
 
-        <dt>Jak ho otevřít</dt>
-        <dd>Otevři plán hrobových míst ze seznamu a potom klepni na Přesné zarovnání. Můžeš také podržet plán hrobových míst v seznamu a vybrat Přesné zarovnání.</dd>
+          <h3>Smazat hřbitov</h3>
+          <ol class="steps">
+            <li>Na obrazovce <span class="ui">Upravit hřbitov</span> klepni na červené tlačítko <span class="ui">Smazat hřbitov</span>. Nebo přejeď hřbitovem v seznamu doleva a klepni na <span class="ui">Smazat</span>, nebo ho podrž a vyber <span class="ui">Smazat hřbitov…</span>.</li>
+            <li>Potvrď pomocí <span class="ui">Smazat hřbitov</span>. Jeho plány hrobových míst, jejich obrázky a tvá uložená zaměření se odstraní. Pokud používáš iCloud, odstraní se i z tvých ostatních zařízení.</li>
+          </ol>
+        </section>
 
-        <dt>Obrazovka</dt>
-        <dd>Plán hrobových míst je na jedné straně (nahoře na iPhonu drženém na výšku) a satelit na druhé. Přiblížíš sevřením prstů, posuneš tažením a plán hrobových míst otočíš dvěma prsty. Tlačítka vedle něj přibližují, otáčejí ho o 90° nebo zobrazí celý plán. Pruh nahoře říká, na co klepnout dál, a spodní lišta ukazuje Zpět bod a shrnutí, například „4 body · průměrná chyba 1,2 m“.</dd>
+        <section class="card" id="add-plot-map">
+          <h2>Přidat plán hrobových míst</h2>
+          <p>Plán hrobových míst je obrázek plánu hřbitova, obvykle od správce hřbitova: fotka papírového plánu, obrázkový soubor nebo stránka z PDF. Hřbitov může obsahovat tolik plánů hrobových míst, kolik potřebuješ.</p>
+          <ol class="steps">
+            <li>Otevři hřbitov a klepni na <span class="ui">Přidat plán hrobových míst</span>, čárkovanou dlaždici na konci pruhu dole.</li>
+            <li>Na obrazovce <span class="ui">Obrázek plánu</span> klepni na <span class="ui">Vybrat z Fotek</span> a použij obrázek nebo fotku, kterou už máš, nebo na <span class="ui">Vybrat PDF nebo obrázkový soubor</span> a vyber soubor.</li>
+            <li>U PDF s více než jednou stránkou použij <span class="ui">Stránka … z …</span> a vyber stránku.</li>
+            <li>Pokud je plán na boku, klepni na <span class="ui">Otočit o 90° doprava</span>, dokud nebude svisle.</li>
+            <li>Klepni na <span class="ui">Použít obrázek</span>. Plán hrobových míst se přidá a otevře se jeho obrazovka, kde ho můžeš přejmenovat.</li>
+            <li>Zarovnej ho se satelitem. Viz <a href="#align-plot-map">Zarovnat plán hrobových míst</a>.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Tip: plány z PDF zůstávají ostré</span>
+            Plány přidané z PDF zůstávají ostré při jakémkoli přiblížení. Funguje i fotka papírového plánu; pořiď ji zpříma a v rovnoměrném světle, aby okraje nebyly zkosené.
+          </div>
 
-        <dt>Přiřazení bodu</dt>
-        <dd>Nejprve klepni přesně na orientační bod na plánu hrobových míst. Potom klepni na stejné místo na satelitu. Oranžový ? na satelitu ukazuje, kde podle aktuálního zarovnání je tvé první klepnutí. Je to jen nápověda, takže klepni tam, kde orientační bod skutečně je. Dvojice se na obou změní v zelený očíslovaný bod. Opakuj pro další orientační bod a postupuj kolem plánu. Pokud klepneš na špatné místo, Zrušit klepnutí zapomene první klepnutí a Zpět bod odstraní poslední dvojici.</dd>
+          <h3>Obrazovka plánu hrobových míst</h3>
+          <p>Klepni na miniaturu plánu hrobových míst v pruhu a otevři ho. Tady ho můžeš přejmenovat, přidat nebo nahradit jeho obrázek (<span class="ui">Přidat obrázek</span> nebo <span class="ui">Nahradit obrázek</span>), zobrazit stav zarovnání, otevřít <span class="ui">Rychlé zarovnání</span> nebo <span class="ui">Přesné zarovnání</span>, oříznout ho a zadat <strong>Autor plánu nebo zdroj</strong>. Klepni na <span class="ui">Uložit</span> a zachováš změny názvu a autora.</p>
 
-        <dt>Uložení</dt>
-        <dd>Uložit je k dispozici, jakmile máš tři body a přizpůsobení funguje. Aplikace uloží tvé body a nové zarovnání a vrátí se na předchozí obrazovku. Nic se nezmění, dokud neklepneš na Uložit, a Zpět ponechá staré zarovnání tak, jak bylo.</dd>
+          <h3>Nahradit obrázek plánu</h3>
+          <p>Klepni na <span class="ui">Nahradit obrázek</span> a vyber nový obrázek. Náhrada se stejným tvarem zachová zarovnání. Použij to k výměně rozmazaného obrázku za PDF od správce hřbitova, aby písmo zůstalo ostré.</p>
 
-        <dt>Tipy pro přesné body</dt>
-        <dd>Před klepnutím si přibliž plán hrobových míst i satelit, protože klepnutí je přesné jen natolik, nakolik dobře vidíš. Klepni na stejný prvek na obou, například na stejný roh stejné budovy. Satelitní snímky se často pořizují pod mírným úhlem, takže vysoké objekty, jako jsou kaple a stromy, se naklánějí. Použij místo, kde se budova stýká se zemí, nebo ploché prvky, jako jsou rohy cest. Tři body jsou minimum, ale s přesně dostatečným počtem bodů vypadá přizpůsobení vždy dokonale. Čtyři až šest bodů rozmístěných po plánu ti dá skutečnou kontrolu.</dd>
-      </dl>
-    </section>
+          <h3>Smazat plán hrobových míst</h3>
+          <p>Na obrazovce plánu hrobových míst klepni na červené tlačítko <span class="ui">Smazat plán hrobových míst</span> a potvrď. Plán, jeho obrázek a zarovnání se odstraní. Zaměření, která jsi zaznamenal, zůstanou.</p>
+        </section>
 
-    <section class="card" id="reshape">
-      <h2>Parametry přetvoření</h2>
-      <p>Parametry přetvoření určují, jak může plán hrobových míst změnit tvar, aby odpovídal tvým bodům, a ukazují, jak dobře sedí. Na iPadu je to panel vedle plánů. Na iPhonu se otevře jako list a Hotovo ho zavře.</p>
-      <dl class="faq">
-        <dt>Zachovat tvar</dt>
-        <dd>Obvyklá volba. Plán se přesouvá, otáčí a mění měřítko jako celek, ale nikdy se nedeformuje. Nejlépe se hodí pro plány nakreslené v měřítku, například zaměřené plány a většinu plánů ze správy hřbitova.</dd>
+        <section class="card" id="trim-photo">
+          <h2>Oříznout fotku nebo plán</h2>
+          <p>Oříznutí vymezí část plánu hrobových míst, která se vykreslí přes satelit, aby zbytek (název, legenda, pozadí fotky nebo sousední oblast) nepřekážel. Samotný obrázek se nikdy nemění.</p>
+          <ol class="steps">
+            <li>Klepni na miniaturu plánu hrobových míst v pruhu a otevři ho.</li>
+            <li>V části <strong>Oříznutí</strong> klepni na <span class="ui">Oříznout plán</span>. Tvar začíná jako obdélník kolem celého plánu.</li>
+            <li>Přetáhni rohy kolem části, kterou chceš vykreslit na satelitu.</li>
+            <li>Klepnutím na plán přidáš bod pro tvar, který není obdélník. Chceš-li některý odebrat, vyber bod a klepni na <span class="ui">Odstranit bod</span>.</li>
+            <li>Použij <span class="ui">Přiblížit</span> a <span class="ui">Oddálit</span> a umísti rohy přesně. <span class="ui">Obnovit</span> vrátí obdélník zpět.</li>
+            <li>Klepni na <span class="ui">Uložit</span>.</li>
+          </ol>
 
-        <dt>Povolit roztažení</dt>
-        <dd>Plán se může také roztáhnout více jedním směrem než druhým. Použij to pro náčrtky, které nejsou v měřítku, nebo pro fotografii papírového plánu pořízenou pod úhlem, se čtyřmi nebo více rozmístěnými body. Pokud plán, který by měl být v měřítku, potřebuje velké roztažení, je pravděpodobně některý bod špatně a panel tě upozorní, když je roztažení velké.</dd>
+          <h3>Vypnout oříznutí nebo ho odstranit</h3>
+          <ul>
+            <li><strong>Zobrazit celý plán bez ztráty tvaru:</strong> vypni <span class="ui">Oříznout na satelitu</span> na obrazovce plánu hrobových míst, nebo podrž plán v pruhu a vyber <span class="ui">Zobrazit celý plán</span>. Vyber <span class="ui">Oříznout na satelitu</span> a znovu ho zapneš.</li>
+            <li><strong>Smazat tvar:</strong> klepni na červené tlačítko <span class="ui">Odstranit oříznutí</span> na obrazovce plánu hrobových míst a potvrď.</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">Dobré vědět</span>
+            Obrazovka plánu hrobových míst i obrazovky zarovnání vždy ukazují celý plán. Špendlík umístěný mimo oříznutí plánu dopadne na plán pod ním, pokud tam nějaký je.
+          </div>
+        </section>
 
-        <dt>Pevné měřítko</dt>
-        <dd>Měřítko je pevně nastaveno na hodnotu v metrech na pixel, kterou zadáš, a tvé body plán jen přesouvají a otáčejí. Použij to, když měřítku důvěřuješ, například z měřítkové úsečky, ale najdeš jen jeden nebo dva orientační body.</dd>
+        <section class="card" id="align-plot-map">
+          <h2>Zarovnat plán hrobových míst</h2>
+          <p>Zarovnání řekne aplikaci, kde plán hrobových míst leží na Zemi. Otevři plán hrobových míst z pruhu; část <strong>Zarovnání</strong> ukazuje jeho stav, například <em>Nezarovnáno</em>, <em>Zarovnáno ručně</em> nebo <em>Zarovnáno se 4 body</em>, a jak moc se může odchylovat.</p>
 
-        <dt>Měřítko, Průměrná chyba a Nejhorší bod</dt>
-        <dd>Měřítko je počet metrů v terénu na každý pixel plánu hrobových míst. Průměrná chyba je typická vzdálenost mezi místem, na které jsi klepl na satelitu, a místem, kam stejné místo umístí přizpůsobený plán. Pod zhruba 2 m je pro hřbitov velmi dobré a nad 5 m znamená, že něco není v pořádku. Nejhorší bod je největší jednotlivá chyba.</dd>
+          <h3 id="quick-align">Rychlé zarovnání</h3>
+          <ol class="steps">
+            <li>Na obrazovce plánu hrobových míst klepni na <span class="ui">Rychlé zarovnání</span>.</li>
+            <li>Táhni plán, abys ho posunul, sevřením prstů změň jeho velikost a dvěma prsty ho otoč, dokud cesty, příjezdové cesty a budovy nebudou odpovídat satelitu. Tlačítka umožňují jemné ovládání: <span class="ui">Otočit</span>, <span class="ui">Větší</span> a <span class="ui">Menší</span>.</li>
+            <li>Chceš-li místo toho posouvat satelit pod ním, přepni <strong>Gesta přesouvají</strong> na <span class="ui">Přesunout satelit</span>, potom přepni zpět na <span class="ui">Přesunout obrázek plánu</span>.</li>
+            <li>Zapni <span class="ui">Zobrazit ostatní plány hrobových míst</span>, pokud chceš mít ostatní plány a text pod ním jako referenci.</li>
+            <li>Klepni na <span class="ui">Uložit</span>.</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">Poznámka</span>
+            Rychlé zarovnání a Přesné zarovnání se navzájem nahrazují. Uložení Rychlého zarovnání po Přesném zarovnání zahodí přiřazené body a obrazovka Rychlého zarovnání tě na to nejprve upozorní.
+          </div>
 
-        <dt>Smazání bodu</dt>
-        <dd>Klepni na Parametry přetvoření ve spodní liště. V části Body přejeď bodem, který chceš smazat, doleva, klepni na Smazat a potvrď. Poslední přidaný bod můžeš odstranit také klepnutím na Zpět bod ve spodní liště. Přizpůsobení a seznam chyb se hned aktualizují a uložené zarovnání se nezmění, dokud neklepneš na Uložit. Body, které mají stále výchozí název, například „Bod 7“, se po smazání přečíslují podle plánu. Body, které jsi pojmenoval sám, si své názvy zachovají.</dd>
+          <h3 id="precise-alignment">Přesné zarovnání</h3>
+          <p>Přesné zarovnání přiřazuje orientační body. Klepneš na místo na plánu hrobových míst, potom na stejné místo na satelitu a opakuješ. Se třemi nebo více přiřazenými body aplikace vypočítá nejlepší přizpůsobení a řekne ti, jak moc se každý bod odchyluje. Vyplatí se, když chceš, aby hroby vycházely s přesností na pár metrů, nebo když plán nejde ručně zarovnat všude najednou. Nejjednodušší je začít Rychlým zarovnáním, aby se Přesné zarovnání otevřelo s plánem už otočeným správným směrem.</p>
+          <ol class="steps">
+            <li>Na obrazovce plánu hrobových míst klepni na <span class="ui">Přesné zarovnání</span>. Plán hrobových míst je na jedné straně (nahoře na iPhone drženém na výšku) a satelit na druhé.</li>
+            <li><strong>Krok 1:</strong> klepni přesně na orientační bod na plánu hrobových míst, například na roh cesty, roh budovy nebo bránu.</li>
+            <li><strong>Krok 2:</strong> klepni na stejné místo na satelitu. Oranžový <strong>?</strong> ukazuje, kde podle aktuálního zarovnání je tvé první klepnutí; je to jen nápověda. Dvojice se na obou změní v zelený očíslovaný bod.</li>
+            <li>Opakuj pro další orientační body rozmístěné po celém plánu, nejlépe poblíž jeho rohů. Čtyři až šest bodů ti dá skutečnou kontrolu přizpůsobení.</li>
+            <li>Pokud klepneš na špatné místo, <span class="ui">Zrušit klepnutí</span> zapomene první klepnutí a <span class="ui">Zpět bod</span> odstraní poslední dvojici.</li>
+            <li>Klepni na <span class="ui">Uložit</span>, jakmile máš tři body a přizpůsobení funguje. Nic se nezmění, dokud neuložíš; návrat zpět ponechá staré zarovnání tak, jak bylo.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: obrazovka Přesného zarovnání s plánem hrobových míst nahoře a satelitem dole, na každém 12 odpovídajících zelených očíslovaných bodů rozmístěných po hřbitově.">
+              </picture>
+              <figcaption>Přesné zarovnání: odpovídající očíslované body na plánu hrobových míst (nahoře) a na satelitu (dole).</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: list Parametry přetvoření nad Přesným zarovnáním se Zachovat tvar, Povolit roztažení (zaškrtnuto) a Pevné měřítko a s výsledkem ukazujícím měřítko, průměrnou chybu a nejhorší bod.">
+              </picture>
+              <figcaption>Parametry přetvoření: vyber, jak může plán měnit tvar, a zkontroluj přizpůsobení.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Tipy pro přesné body</span>
+            Před klepnutím si přibliž oba pohledy. Použij ploché prvky, jako jsou rohy cest nebo místo, kde se budova stýká se zemí, protože vysoké objekty se na satelitních snímcích naklánějí. Vyhni se náhrobkům a stromům.
+          </div>
 
-        <dt>Chyba u každého bodu</dt>
-        <dd>Každý bod je uveden se svou chybou, nejhorší první. Bod, který je mnohem horší než ostatní, je označen „zkontrolovat“. Obvykle to znamená, že obě klepnutí nebyla na stejném místě. Smaž tento bod a přiřaď ho znovu, pečlivěji nebo s jiným orientačním bodem. Pokud jsou všechny chyby podobné, ale velké, plán možná není v měřítku, takže zkus Povolit roztažení.</dd>
-      </dl>
-    </section>
+          <h3 id="reshape">Parametry přetvoření</h3>
+          <p><span class="ui">Parametry přetvoření</span>, ve spodní liště Přesného zarovnání, určují, jak může plán hrobových míst změnit tvar, aby odpovídal tvým bodům, a ukazují, jak dobře sedí. Na iPadu a Macu je to panel vedle plánů. Na iPhone se otevřou jako list a <span class="ui">Hotovo</span> je zavře.</p>
+          <ul>
+            <li><strong>Zachovat tvar:</strong> obvyklá volba. Plán se přesouvá, otáčí a mění měřítko jako celek, ale nikdy se nedeformuje. Nejlépe se hodí pro plány nakreslené v měřítku.</li>
+            <li><strong>Povolit roztažení:</strong> plán se může také roztáhnout více jedním směrem než druhým. Použij to pro náčrtky, které nejsou v měřítku, nebo pro fotografii pořízenou pod úhlem, se čtyřmi nebo více rozmístěnými body.</li>
+            <li><strong>Pevné měřítko:</strong> měřítko zůstane na hodnotě v metrech na pixel, kterou zadáš, a tvé body plán jen přesouvají a otáčejí. Použij to, když měřítku důvěřuješ, ale najdeš jen jeden nebo dva orientační body.</li>
+          </ul>
+          <p><strong>Měřítko</strong>, <strong>Průměrná chyba</strong> a <strong>Nejhorší bod</strong> shrnují přizpůsobení. Průměrná chyba pod zhruba 2 m je pro hřbitov velmi dobrá a nad 5 m znamená, že něco není v pořádku. V části <strong>Chyba u každého bodu</strong> je každý bod uveden se svou chybou, nejhorší první, a ten, který je mnohem horší než ostatní, je označen „zkontrolovat“.</p>
+          <p>Chceš-li smazat bod, otevři <span class="ui">Parametry přetvoření</span>, přejeď bodem doleva v části <strong>Body</strong>, klepni na <span class="ui">Smazat</span> a potvrď. Uložené zarovnání se nezmění, dokud neklepneš na <span class="ui">Uložit</span>.</p>
 
-    <section class="card" id="layers">
-      <h2>Vrstvy, oříznutí a text</h2>
-      <p>Když má hřbitov více než jeden plán hrobových míst nebo přidáš text, jsou plány a text vrstvami nad satelitem. Můžeš vybrat, který je nahoře, některé skrýt, oříznout plán na část, na které záleží, a psát si na plán poznámky. Samotné obrázky plánů hrobových míst se nikdy nemění.</p>
-      <dl class="faq">
-        <dt>Výběr plánu, který je nahoře</dt>
-        <dd>Podrž miniaturu plánu v pruhu v dolní části obrazovky hřbitova, nebo podrž plán hrobových míst v seznamu. Vyber Přenést dopředu, aby se vykreslil nad ostatními, nebo Odeslat dozadu, aby se vykreslil pod nimi. Pořadí se ukládá se hřbitovem. Když umístíš špendlík tam, kde se plány překrývají, dopadne na nejvyšší plán, který vidíš, takže karta ukazuje název a přesnost tohoto plánu.</dd>
+          <h3 id="layers">Vrstvy: pořadí a skrývání</h3>
+          <p>Když má hřbitov více než jeden plán hrobových míst nebo přidáš text, jsou vrstvami nad satelitem.</p>
+          <ul>
+            <li><strong>Který plán je nahoře:</strong> podrž miniaturu plánu v pruhu a vyber <span class="ui">Přenést dopředu</span> nebo <span class="ui">Odeslat dozadu</span>. Špendlík umístěný tam, kde se plány překrývají, dopadne na nejvyšší plán, který vidíš.</li>
+            <li><strong>Skrýt plán:</strong> podrž ho a vyber <span class="ui">Skrýt na mapě</span>. Zůstane v pruhu, ztlumený, s odznakem přeškrtnutého oka. Znovu ho podrž a vyber <span class="ui">Zobrazit na mapě</span>, abys ho vrátil.</li>
+            <li><strong>Prolínání:</strong> táhni posuvník <span class="ui">Satelit</span>–<span class="ui">Plány hrobových míst</span> a prolínej mezi satelitem a plány hrobových míst.</li>
+          </ul>
+        </section>
 
-        <dt>Skrytí plánu</dt>
-        <dd>Ve stejné nabídce, která se otevře podržením, vyber Skrýt na mapě. Plán se už nevykresluje přes satelit. Jeho miniatura zůstává v pruhu a v seznamu, ztlumená, s odznakem přeškrtnutého oka. Chceš-li ho vrátit, podrž ho a vyber Zobrazit na mapě. Skrytý plán se nepoužívá pro název špendlíku „Na …“, ale stále se používá při vyhledávání hrobového místa.</dd>
+        <section class="card" id="text-notes">
+          <h2>Textové poznámky</h2>
+          <p>Textové poznámky jsou popisky vykreslené přes satelit, například název části nebo připomínka. Jsou to vrstvy stejně jako plány hrobových míst, ale nepoužívají se k hledání hrobů.</p>
+          <h3>Přidat text</h3>
+          <ol class="steps">
+            <li>Otevři hřbitov a klepni na <span class="ui">Přidat text</span>, vedle <span class="ui">Přidat plán hrobových míst</span> v pruhu dole.</li>
+            <li>Napiš text do <span class="ui">Napiš text</span>. Může mít více než jeden řádek.</li>
+            <li>Vyber barvu z palety, nebo klepni na <span class="ui">Jiná barva</span> pro libovolnou barvu. Vyber <strong>Normální</strong>, <strong>Tučné</strong> nebo <strong>Velmi tučné</strong> jako tloušťku.</li>
+            <li>Klepni na <span class="ui">Umístit na mapu</span>. Tažením text přesuneš, sevřením prstů změníš jeho velikost a dvěma prsty ho otočíš. Tlačítka umožňují jemně ovládat otočení a velikost.</li>
+            <li>Klepni na <span class="ui">Uložit</span>.</li>
+          </ol>
+          <h3>Změnit, přesunout nebo smazat text</h3>
+          <ul>
+            <li>Klepni na miniaturu textu v pruhu a změň jeho slova, barvu nebo tloušťku.</li>
+            <li>Podrž ho a vyber <span class="ui">Upravit text a barvu</span>, <span class="ui">Přesunout a změnit velikost</span>, <span class="ui">Přenést dopředu</span>, <span class="ui">Odeslat dozadu</span>, <span class="ui">Skrýt na mapě</span> nebo <span class="ui">Smazat text…</span>.</li>
+            <li>V editoru textu ho odstraní červené tlačítko <span class="ui">Smazat text</span>. Smazání vždy nejprve požádá o potvrzení.</li>
+          </ul>
+          <p>Text má tenký obrys, aby byl čitelný nad trávou a stromy, a prolíná se spolu s plány hrobových míst, když pohybuješ posuvníkem.</p>
+        </section>
 
-        <dt>Oříznutí plánu</dt>
-        <dd>Pokud jeden plán zakrývá druhý nebo ukazuje název, legendu či sousední oblast, kterou na satelitu nepotřebuješ, otevři plán hrobových míst a klepni na Oříznout plán. Tvar začíná jako obdélník kolem celého plánu. Přetáhni jeho rohy kolem části, kterou chceš vidět, klepnutím na plán přidej bod a vyber bod a klepni na Odstranit bod, abys ho odebral. Přiblížit a Oddálit ti pomohou umístit rohy přesně a Obnovit vrátí obdélník zpět. Klepnutím na Uložit tvar zachováš. Části mimo tvar se vynechají pouze v satelitním pohledu. Obrázek se nemění a obrazovka plánu hrobových míst i obrazovky zarovnání vždy ukazují celý plán.</dd>
+        <section class="card" id="find-a-grave">
+          <h2>Najít hrob</h2>
+          <ol class="steps">
+            <li>Otevři hřbitov. Všechny jeho zarovnané plány se vykreslí přes satelit. Pomocí posuvníku prolínej mezi satelitem a plány hrobových míst.</li>
+            <li>Klepni na místo, kde je hrob na plánu, a umístíš špendlík. Nebo klepni na <span class="ui">Zadat souřadnice</span> na kartě dole, zadej zeměpisnou šířku a délku (jih a západ jsou záporné) a klepni na <span class="ui">Umístit špendlík</span>.</li>
+            <li>Karta ukazuje polohu GPS špendlíku, na kterém plánu hrobových míst leží a jak moc se tento plán může odchylovat, například „Na plánu Hartwell · ± 4 m“.</li>
+            <li>Klepni na <span class="ui">Kopírovat</span>, abys zkopíroval souřadnice, nebo na <span class="ui">Trasa</span>, abys otevřel pěší trasu v Apple Maps.</li>
+            <li>Poblíž hrobu sleduj šipku a vzdálenost na kartě.</li>
+            <li>U hrobu klepni na <span class="ui">Nalezeno</span>, abys zaznamenal přesné zaměření, nebo klepni na <span class="ui">Odstranit špendlík</span>, abys špendlík odstranil.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: červený špendlík umístěný na plánu hrobových míst přes satelit, s kartou dole ukazující souřadnice, Kopírovat a Trasa, modrou šipku se vzdáleností a směrem, Odstranit špendlík a Nalezeno.">
+              </picture>
+              <figcaption>Umístěný špendlík se souřadnicemi, <span class="ui">Kopírovat</span>, <span class="ui">Trasa</span>, šipkou a vzdáleností k cíli a <span class="ui">Nalezeno</span>.</figcaption>
+            </figure>
+          </div>
 
-        <dt>Vypnutí oříznutí nebo jeho odstranění</dt>
-        <dd>Uložené oříznutí se na satelitu používá ve výchozím nastavení. Chceš-li znovu vidět celý plán bez ztráty tvaru, vypni Oříznout na satelitu na obrazovce plánu hrobových míst, nebo podrž plán v pruhu či v seznamu a vyber Zobrazit celý plán. Oříznout na satelitu v této nabídce ho znovu zapne. Chceš-li tvar smazat, klepni na Odstranit oříznutí na obrazovce plánu hrobových míst a potvrď. Špendlík umístěný mimo oříznutí plánu dopadne na plán pod ním, pokud tam nějaký je.</dd>
+          <h3 id="found-it">Nalezeno a uložená zaměření</h3>
+          <ol class="steps">
+            <li>Stůj u hrobu a klepni na <span class="ui">Nalezeno</span>. Aplikace zprůměruje měření GPS, zatímco stojíš na místě, asi 15 sekund.</li>
+            <li>Pokud nemůžeš čekat, klepni na <span class="ui">Použít to, co mám</span>.</li>
+            <li>Až je poloha zachycena, přidej volitelné <span class="ui">ID památníku</span> a <span class="ui">Název</span>, potom klepni na <span class="ui">Uložit zaměření</span> nebo <span class="ui">Zahodit</span>.</li>
+          </ol>
+          <p>Po třech zaměřeních na stejném plánu hrobových míst z nich aplikace zpřesní zarovnání tohoto plánu. Abys viděl svá zaměření, klepni na <span class="ui">Více</span> (<span class="ui">•••</span>) a vyber <span class="ui">Uložená zaměření</span>, kde je můžeš přejmenovat, smazat nebo exportovat. Zaměření patří tobě: synchronizují se do tvých ostatních zařízení přes iCloud, ale nikdy nejsou součástí sdíleného hřbitova ani balíčku.</p>
 
-        <dt>Přidání textu</dt>
-        <dd>Klepni na Přidat text vedle Přidat plán hrobových míst v pruhu nebo pod hřbitovem v seznamu. Napiš text; může mít více než jeden řádek. Vyber barvu z palety, nebo klepni na Jiná barva pro libovolnou barvu, a vyber tloušťku Normální, Tučné nebo Velmi tučné. Potom klepni na Umístit na mapu. Text se objeví nad satelitem, kde ho tažením přesuneš, sevřením prstů změníš jeho velikost a dvěma prsty ho otočíš, stejně jako v Rychlém zarovnání. Tlačítka umožňují jemně ovládat otočení a velikost. Klepnutím na Uložit ho zachováš. Text má tenký obrys, aby byl čitelný nad trávou a stromy, a prolíná se spolu s plány hrobových míst, když pohybuješ posuvníkem Satelit–Plány hrobových míst.</dd>
+          <h3 id="live-activity">Živá aktivita při chůzi</h3>
+          <p>Na iPhone umístění špendlíku spustí Živou aktivitu, která ukazuje vzdálenost ke špendlíku a šipku, která k němu ukazuje, na uzamčené obrazovce a v Dynamic Island, i když je telefon zamčený. Klepnutím na ni se vrátíš na hřbitov. Skončí, když klepneš na <span class="ui">Odstranit špendlík</span>, označíš hrob jako nalezený, nebo aplikaci ukončíš. Pokud se nezobrazuje, zkontroluj Nastavení, potom Cartographer a potom Živé aktivity.</p>
+        </section>
 
-        <dt>Změna nebo smazání textu</dt>
-        <dd>Klepni na miniaturu textu v pruhu nebo na text v seznamu a změň jeho slova, barvu nebo tloušťku. Podrž ho a vyber Upravit text a barvu, Přesunout a změnit velikost, Přenést dopředu, Odeslat dozadu, Skrýt na mapě nebo Smazat text. Smazání vždy nejprve požádá o potvrzení. Text je vrstva stejně jako plán hrobových míst, takže může být nad plány nebo pod nimi, ale nepoužívá se k hledání hrobů.</dd>
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch a Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>Umísti špendlík na iPhone. Špendlík se pošle do hodinek, které ukážou šipku a vzdálenost.</li>
+            <li>Hodinky ti klepnou na zápěstí, když špendlík dorazí, když se přiblížíš a když dorazíš.</li>
+            <li>U hrobu klepni na <span class="ui">Nalezeno</span> na hodinkách. Zaměření se pošle do tvého iPhone; až bude Cartographer příště v popředí, můžeš ho zkontrolovat a klepnout na <span class="ui">Uložit zaměření</span> nebo <span class="ui">Zahodit</span>.</li>
+            <li>Klepni na <span class="ui">Pozastavit navádění</span>, abys přestal používat polohu, a na <span class="ui">Obnovit navádění</span>, abys začal znovu.</li>
+          </ol>
+          <p>Na spárovaných Apple Watch s watchOS 11 nebo novějším se Živá aktivita zobrazuje také v Chytrém zásobníku. Aby se aplikace na hodinkách dostala do popředí, zatímco je špendlík aktivní, otevři na hodinkách Nastavení, potom Chytrý zásobník, potom Živé aktivity, zapni Automaticky spouštět Živé aktivity a nastav Cartographer tak, aby aplikaci otevřel.</p>
 
-        <dt>Ostatní plány v Rychlém zarovnání</dt>
-        <dd>Rychlé zarovnání skryje tvé ostatní plány hrobových míst a text, zatímco plán zarovnáváš, aby nezakrývaly plán, který umisťuješ. Zapni Zobrazit ostatní plány hrobových míst, abys je viděl pod ním jako referenci.</dd>
-      </dl>
-    </section>
+          <h3>Mac</h3>
+          <p>Aplikace pro Mac slouží k nastavení hřbitovů: přidávání hřbitovů a plánů hrobových míst, zarovnávání, ořezávání, textové poznámky, umisťování špendlíků, <span class="ui">Zadat souřadnice</span>, <span class="ui">Kopírovat</span>, <span class="ui">Trasa</span>, sdílení a Komunitní archiv fungují stejně. Cesta ke špendlíku se šipkou a vzdáleností a <span class="ui">Nalezeno</span> jsou na iPhone, iPadu a Apple Watch, kde je GPS. Zaměření zaznamenaná tam se přes iCloud synchronizují do Macu. Řádek nabídek má příkazy pro <span class="ui">Nový hřbitov</span>, <span class="ui">Importovat hřbitov</span>, <span class="ui">Upravit hřbitov</span>, <span class="ui">Zadat souřadnice</span>, <span class="ui">Uložit aktuální pohled</span>, <span class="ui">Archiv</span> a <span class="ui">Nápověda</span>.</p>
+        </section>
 
-    <section class="card" id="live-activity">
-      <h2>Živá aktivita při cestě ke špendlíku</h2>
-      <p>Na iPhonu umístění špendlíku spustí Živou aktivitu, která ukazuje vzdálenost ke špendlíku a zelenou šipku, která k němu ukazuje. Zůstává na obrazovce, zatímco jdeš, i se zamčeným telefonem nebo při používání jiné aplikace.</p>
-      <dl class="faq">
-        <dt>Kde se zobrazuje</dt>
-        <dd>Na uzamčené obrazovce a v Dynamic Island na iPhonech, které ho mají. Podržením Dynamic Island zobrazíš celý pohled se špendlíkem, plánem hrobových míst, na kterém leží, vzdáleností, šipkou a tím, jak moc se špendlík může odchylovat. Na spárovaných Apple Watch s watchOS 11 nebo novějším se zobrazuje také v Chytrém zásobníku.</dd>
+        <section class="card" id="bundles-and-sync">
+          <h2>Balíčky a synchronizace přes iCloud</h2>
+          <h3>Sdílet balíček hřbitova</h3>
+          <ol class="steps">
+            <li>Vyber <span class="ui">Sdílet balíček hřbitova</span> v <span class="ui">Upravit hřbitov</span>, v nabídce <span class="ui">Více</span> (<span class="ui">•••</span>), nebo podržením hřbitova v seznamu.</li>
+            <li>Soubor .zip pošli, jak chceš, například přes AirDrop, Mail nebo Messages. Obsahuje hřbitov a všechny obrázky jeho plánů hrobových míst, včetně pořadí vrstev, skrytých plánů, oříznutí a textu. Uložená zaměření nejsou nikdy zahrnuta.</li>
+          </ol>
+          <p><span class="ui">Sdílet soubor bez obrázků</span> v Upravit hřbitov (nebo <span class="ui">Sdílet soubor hřbitova (bez obrázků)</span> v nabídce seznamu) pošle jen zarovnání. Je mnohem menší a druhé zařízení si každý obrázek přidá samo.</p>
 
-        <dt>Klepnutí na ni</dt>
-        <dd>Klepnutím na Živou aktivitu na iPhonu se vrátíš do satelitního pohledu daného hřbitova. Na hodinkách klepnutím na kartu v Chytrém zásobníku otevřeš aplikaci Cartographer na hodinkách, která tě už navádí ke stejnému špendlíku.</dd>
+          <h3>Importovat hřbitov, který někdo sdílel</h3>
+          <ol class="steps">
+            <li>Klepni na <span class="ui">Importovat hřbitov</span> v dolní části seznamu hřbitovů, nebo otevři soubor .zip a vyber Cartographer.</li>
+            <li>Zkontroluj náhled. Pokud už ten hřbitov máš, vyber <span class="ui">Nahradit</span> (tvá zaměření a název hřbitova se zachovají) nebo <span class="ui">Ponechat oba</span>. Jinak klepni na <span class="ui">Importovat</span>.</li>
+            <li>Pokud se najednou importuje více souborů, hřbitovy, které už máš, se přeskočí.</li>
+          </ol>
 
-        <dt>Automatické otevírání aplikace na hodinkách</dt>
-        <dd>Na hodinkách otevři Nastavení, potom Chytrý zásobník a potom Živé aktivity. Zapni Automaticky spouštět Živé aktivity a nastav Cartographer tak, aby aplikaci otevřel. Poté se aplikace Cartographer na hodinkách dostane do popředí, když zvedneš zápěstí, zatímco je špendlík aktivní.</dd>
+          <h3>Synchronizace přes iCloud</h3>
+          <p>Když jsi přihlášený k iCloudu se zapnutým iCloud Drive, tvé hřbitovy, plány hrobových míst, text a uložená zaměření se synchronizují mezi tvým iPhone, iPadem a Macem a seznam hřbitovů ukazuje, kdy se synchronizace používá. Plány se stahují na pozadí, takže na hřbitově fungují i bez připojení. Pokud se stejný hřbitov změní na dvou zařízeních současně, zachovají se obě verze a starší dostane za název „(kopie)“. Bez iCloudu zůstává vše na zařízení; jako zálohu sdílej balíček hřbitova.</p>
+          <div class="callout">
+            <span class="callout-title">Vývojové sestavení a sestavení z App Store</span>
+            Synchronizace přes iCloud Drive používá stejné soubory pro sestavení nainstalovaná z Xcode, TestFlight a App Store, takže se tvé hřbitovy mezi nimi přenesou.
+          </div>
+        </section>
 
-        <dt>Kdy končí</dt>
-        <dd>Živá aktivita skončí, když klepneš na Odstranit špendlík, když je hrob označen jako nalezený pomocí Nalezeno na iPhonu nebo na hodinkách, nebo když aplikaci ukončíš. Umístění nového špendlíku ji aktualizuje. Kvůli úspoře baterie skončí také poté, co byl iPhone 30 minut zamčený nebo zobrazoval jinou aplikaci, nebo 5 minut poté, co dorazíš ke špendlíku, zatímco aplikace není na obrazovce. Pokud je špendlík stále umístěný, Živá aktivita se vrátí, když Cartographer znovu otevřeš.</dd>
+        <section class="card" id="community-vault">
+          <h2>Komunitní archiv</h2>
+          <p>Komunitní archiv je veřejná knihovna hřbitovů, které zmapovali jiní lidé. Klepni na <span class="ui">Archiv</span> v dolní části seznamu hřbitovů a otevřeš ho. Zveřejňování a návrhy vyžadují, abys byl přihlášený k iCloudu.</p>
 
-        <dt>Poloha při zamčeném telefonu</dt>
-        <dd>Dokud je na iPhonu aktivní umístěný špendlík, aplikace dál používá tvou polohu, i když je telefon zamčený nebo je v popředí jiná aplikace, takže Živá aktivita a šipka se vzdáleností v aplikaci zůstávají aktuální. Během toho se zobrazuje modrý indikátor. Aplikace používá pouze oprávnění k poloze, které jsi udělil pro dobu používání aplikace, a nikdy nežádá o používání polohy vždy. Když je telefon zamčený nebo je v popředí jiná aplikace, kompas dál běží, takže se šipka na uzamčené obrazovce s tebou dál otáčí. To skončí, když klepneš na Odstranit špendlík, označíš hrob jako nalezený pomocí Nalezeno na iPhonu nebo na hodinkách, přepneš na jiný hřbitov nebo aplikaci ukončíš. Skončí to také kvůli úspoře baterie po 30 minutách mimo obrazovku nebo 5 minut poté, co dorazíš ke špendlíku, a znovu se to spustí, když otevřeš Cartographer. Tvá poloha zůstává na tvých zařízeních.</dd>
+          <h3>Najít a stáhnout hřbitov</h3>
+          <ol class="steps">
+            <li>Podívej se do <span class="ui">Poblíž mě</span>, použij <span class="ui">Hledat</span> podle názvu hřbitova nebo města, nebo otevři <span class="ui">Mapa</span> a klepni na špendlík. <span class="ui">Moje</span> uvádí hřbitovy, které spravuješ, a návrhy, které jsi poslal.</li>
+            <li>Otevři hřbitov a uvidíš jeho plány hrobových míst, kdo ho spravuje a jeho historii.</li>
+            <li>Klepni na <span class="ui">Stáhnout</span>. Uloží se jako běžný hřbitov, který můžeš měnit; tvé změny se nikdy nedotknou veřejné kopie.</li>
+            <li>Pokud už ten hřbitov máš, vyber <span class="ui">Nahradit</span> nebo <span class="ui">Ponechat oba</span>.</li>
+          </ol>
+          <p>Když má stažený hřbitov v archivu novější verzi, jeho obrazovka nabídne <span class="ui">Aktualizovat</span>; <span class="ui">Teď ne</span> to skryje, dokud se neobjeví ještě novější verze. Pokud jsi svou kopii změnil, nabídne <span class="ui">Uložit jako kopii</span> nebo <span class="ui">Nahradit</span> místo toho. Výsledky se chvíli uchovávají; klepni na <span class="ui">Znovu načíst</span> a zkontroluj to znovu.</p>
 
-        <dt>Pokud se Živá aktivita nezobrazuje</dt>
-        <dd>Živé aktivity mohou být vypnuté. Zkontroluj Nastavení, potom Cartographer a potom Živé aktivity. Živá aktivita je pouze na iPhonu.</dd>
-      </dl>
-    </section>
+          <h3>Zveřejnit hřbitov</h3>
+          <ol class="steps">
+            <li>Otevři hřbitov, klepni na <span class="ui">Upravit hřbitov</span> a nejdřív ulož případné změny.</li>
+            <li>V části <strong>Komunitní archiv</strong> klepni na <span class="ui">Zveřejnit v Komunitním archivu</span>.</li>
+            <li>Pokud hřbitov nemá ID hřbitova, najdi stránku hřbitova a klepni na <span class="ui">Použít tento hřbitov</span>.</li>
+            <li>Zkontroluj, co se zveřejní. V části <strong>Text, který se zveřejní</strong> vypni vše, co nechceš sdílet. Zaměření z Nalezeno a tvé osobní poznámky nejsou nikdy zahrnuty.</li>
+            <li>Je potřeba důkaz z místa: buď na hřbitově, nebo tam měj uložené zaměření z Nalezeno. Přidej volitelnou poznámku k verzi, potvrď <span class="ui">Sdílím jen plány, které smím sdílet.</span>, při prvním použití přijmi Podmínky používání a klepni na <span class="ui">Zveřejnit</span>.</li>
+          </ol>
+          <p>První veřejná kopie z tebe udělá správce hřbitova. Další zveřejnění vytvoří jeho další verzi. Pokud jsi při vývoji zveřejnil do testovacího archivu, zveřejnění z verze z App Store nebo TestFlight ho čistě zveřejní do veřejného archivu.</p>
 
-    <section class="card" id="faq">
-      <h2>Časté otázky</h2>
-      <dl class="faq">
-        <dt>Co znamená „± 4 m“ na plánu?</dt>
-        <dd>Je to míra toho, jak moc se poloha hrobu převzatá z tohoto plánu hrobových míst může odchylovat. U plánu zarovnaného pomocí bodů je to přibližně 1,6násobek průměrné chyby plus 2 m. Plán zarovnaný ručně pomocí Rychlého zarovnání ukazuje typickou chybu 8 m.</dd>
+          <h3>Navrhnout aktualizaci</h3>
+          <p>Pokud hřbitov spravuje někdo jiný, Upravit hřbitov ukáže <span class="ui">Navrhnout aktualizaci</span> místo toho. Zkontroluj změny, přidej volitelnou poznámku pro správce a klepni na <span class="ui">Odeslat návrh</span>. Správce každou změnu přijme nebo odmítne.</p>
 
-        <dt>V jakých jednotkách se zobrazují vzdálenosti?</dt>
-        <dd>Na iPhonu a iPadu se vzdálenosti a údaje o přesnosti řídí nastavením Měrný systém tvého zařízení v Nastavení, Obecné, Jazyk a oblast. Při nastavení USA nebo Spojené království vidíš stopy a míle; při nastavení Metrický metry a kilometry. Například vzdálenost při cestě ke špendlíku, přesnost GPS v Nalezeno a chyby v Přesném zarovnání používají všechny stejný systém. Apple Watch se řídí stejným nastavením.</dd>
+          <h3>Zkontrolovat návrhy</h3>
+          <p>Pokud spravuješ hřbitov a čekají návrhy, hřbitov ukáže <span class="ui">Zkontrolovat návrhy</span>, a tlačítko <span class="ui">Archiv</span> dostane tečku. Otevři návrh, abys viděl každou změnu před a po, vypni každou změnu, kterou nechceš, a klepni na <span class="ui">Přijmout vše</span>, <span class="ui">Přijmout vybrané</span> nebo <span class="ui">Odmítnout</span>. <span class="ui">Náhled</span> nejdřív ukáže výsledek.</p>
 
-        <dt>Potřebuji připojení k internetu?</dt>
-        <dd>Satelitní snímky a vyhledávání hřbitovů ho potřebují. Tvé hřbitovy a plány hrobových míst se ukládají v aplikaci a se zapnutým iCloudem se stahují na pozadí, takže jsou k dispozici, když jsi na hřbitově.</dd>
+          <h3>Převzít správu</h3>
+          <p>Pokud hřbitov v archivu nemá správce, otevři ho a klepni na <span class="ui">Převzít správu</span>. K tomu je potřeba důkaz z místa. Potom zveřejníš svou kopii a budeš odpovídat na návrhy k ní.</p>
 
-        <dt>Co je Nalezeno?</dt>
-        <dd>Až budeš u hrobu, klepni na Nalezeno. Aplikace zprůměruje asi 15 měření GPS, zatímco stojíš na místě, a potom klepneš na Uložit zaměření, s volitelným ID památníku a volitelným Názvem. Po třech zaměřeních na stejném plánu hrobových míst z nich aplikace zpřesní zarovnání tohoto plánu. Tvá zaměření jsou uvedena pod ••• a potom Uložená zaměření. Nalezeno potřebuje tvou polohu, takže pokud chybí, zkontroluj v Nastavení, zda je pro Cartographer povolena Poloha.</dd>
+          <h3>Nahlásit problém</h3>
+          <p>Chceš-li nahlásit zveřejněný obrázek, použij <span class="ui">Nahlásit</span> nebo <span class="ui">Nahlásit tento obrázek</span> na stránce hřbitova nebo u návrhu, vyber důvod a klepni na <span class="ui">Odeslat hlášení</span>. Držitelé autorských práv a kdokoli, kdo potřebuje správce archivu, mohou napsat na <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+        </section>
 
-        <dt>Jak zajistím, aby se hřbitov otevřel v pohledu, který chci?</dt>
-        <dd>Přibliž a otoč plán podle svých představ a potom v nabídce ••• vyber Uložit aktuální pohled. Hřbitov se od té doby otevře s tímto středem, přiblížením a otočením. Zarovnání tvých plánů hrobových míst se nezmění. Hřbitovy uložené před přidáním této funkce se otevírají se severem nahoře.</dd>
+        <section class="card" id="troubleshooting">
+          <h2>Řešení potíží a časté otázky</h2>
+          <dl class="faq">
+            <dt>Uložit je v Přesném zarovnání šedé.</dt>
+            <dd>Potřebuješ alespoň tři body, nebo jeden s Pevným měřítkem, a přizpůsobení, které funguje. Zkontroluj zprávu v Parametrech přetvoření. Například „Body leží všechny v jedné přímce“ znamená, že bys měl přidat bod stranou.</dd>
 
-        <dt>Jak používám Apple Watch?</dt>
-        <dd>Umísti špendlík na iPhonu a špendlík se pošle do hodinek. Hodinky ukážou šipku a vzdálenost. Klepnou ti na zápěstí, když špendlík dorazí, když se přiblížíš a když dorazíš. Pokud aplikace na hodinkách není na obrazovce, ale stále běží, když se špendlík umístí, klepne ti na zápěstí místo toho krátké oznámení „Špendlík umístěn“. Pokud je aplikace na hodinkách úplně zavřená, špendlík se do hodinek přesto dostane, ale hodinky neklepnou. Špendlík můžeš stále vidět v Živé aktivitě na hodinkách a aplikace na hodinkách ho ukáže, až ji příště otevřeš. Samotný iPhone při umístění špendlíku nevibruje. Když aplikace na hodinkách není na obrazovce, používá úspornější GPS kvůli šetření baterie a přestane GPS používat po 30 minutách, 5 minut poté, co dorazíš a zůstaneš na místě, nebo když Nalezeno skončí na hodinkách nebo se uloží na iPhonu. Otevřením aplikace na hodinkách se navádění znovu spustí. Můžeš také klepnout na Pozastavit navádění a zastavit polohu, nebo klepnout na Nalezeno na hodinkách. Zaměření se pošle do tvého iPhonu a až bude aplikace příště v popředí, můžeš ho zkontrolovat a klepnout na Uložit zaměření nebo Zahodit.</dd>
+            <dt>Můj plán skončil otočený, zmáčknutý nebo daleko mimo.</dt>
+            <dd>Dva body byly pravděpodobně prohozené, například bod 2 na plánu hrobových míst přiřazený k místu bodu 3 na satelitu. Podívej se na seznam chyb, smaž nejhorší bod a přiřaď ho znovu.</dd>
 
-        <dt>Jak funguje synchronizace přes iCloud?</dt>
-        <dd>Pokud jsi přihlášený k iCloudu se zapnutým iCloud Drivem, tvé hřbitovy, plány hrobových míst a uložená zaměření se synchronizují mezi tvým iPhonem a iPadem a postranní panel ukazuje, kdy se používá. Pořadí vrstev, skryté plány, oříznutí a text jsou součástí hřbitova, takže se synchronizují také. Pokud se stejný hřbitov změní na dvou zařízeních současně, zachovají se obě verze a starší dostane za název „(kopie)“. Bez iCloudu zůstává vše na zařízení. Pro zálohu můžeš sdílet balíček hřbitova.</dd>
+            <dt>Nahrazuje Rychlé zarovnání Přesné zarovnání?</dt>
+            <dd>Ano, navzájem se nahrazují. Uložení Rychlého zarovnání po Přesném zarovnání zahodí přiřazené body a obrazovka Rychlého zarovnání tě na to nejprve upozorní.</dd>
 
-        <dt>Jak sdílím hřbitov?</dt>
-        <dd>Vyber Sdílet balíček hřbitova v Upravit hřbitov, v nabídce •••, nebo podržením hřbitova v seznamu. Vytvoří se jeden soubor .zip se hřbitovem a všemi jeho plány hrobových míst, včetně pořadí vrstev, skrytých plánů, oříznutí a textu. Chceš-li otevřít balíček, který ti někdo poslal, klepni na Importovat hřbitov. Sdílet soubor bez obrázků pošle jen zarovnání a druhé zařízení si každý obrázek přidá samo. Uložená zaměření nejsou nikdy zahrnuta.</dd>
+            <dt>Co znamená „± 4 m“ na plánu?</dt>
+            <dd>Je to míra toho, jak moc se poloha hrobu převzatá z tohoto plánu hrobových míst může odchylovat. U plánu zarovnaného pomocí bodů je to přibližně 1,6násobek průměrné chyby plus 2 m. Plán zarovnaný ručně pomocí Rychlého zarovnání ukazuje typickou chybu 8 m.</dd>
 
-        <dt>Malé písmo na plánu vypadá při přiblížení rozmazaně.</dt>
-        <dd>Plány přidané z PDF zůstávají ostré při jakémkoli přiblížení. Pokud byl plán přidán z obrázku nebo z PDF dříve, než aplikace stránku uchovávala, ostrý nezůstane. Chceš-li plán z PDF opravit, otevři plán hrobových míst a použij Nahradit obrázek se stejnou stránkou PDF. Zarovnání se zachová, pokud je tvar stejný.</dd>
+            <dt>Malé písmo na plánu vypadá při přiblížení rozmazaně.</dt>
+            <dd>Plány přidané z PDF zůstávají ostré při jakémkoli přiblížení. Pokud byl plán přidán z obrázku, otevři plán hrobových míst a použij <span class="ui">Nahradit obrázek</span> se stejnou stránkou PDF. Zarovnání se zachová, pokud je tvar stejný.</dd>
 
-        <dt>Uložit je v Přesném zarovnání šedé.</dt>
-        <dd>Potřebuješ alespoň tři body, nebo jeden s Pevným měřítkem, a přizpůsobení, které funguje. Zkontroluj zprávu v Parametrech přetvoření. Například „Body leží všechny v jedné přímce“ znamená, že bys měl přidat bod stranou.</dd>
+            <dt>Chybí šipka, vzdálenost nebo Nalezeno.</dt>
+            <dd>Poloha může být pro aplikaci vypnutá. Zkontroluj Nastavení, potom Soukromí a zabezpečení, potom Polohové služby, potom Cartographer a povol polohu při používání aplikace. Na Macu se tyto funkce nezobrazují, protože navádění při chůzi potřebuje GPS.</dd>
 
-        <dt>Můj plán skončil otočený, zmáčknutý nebo daleko mimo.</dt>
-        <dd>Dva body byly pravděpodobně prohozené, například bod 2 na plánu hrobových míst přiřazený k místu bodu 3 na satelitu. Podívej se na seznam chyb, smaž nejhorší bod a přiřaď ho znovu.</dd>
+            <dt>V jakých jednotkách se zobrazují vzdálenosti?</dt>
+            <dd>Vzdálenosti se řídí nastavením Měrný systém tvého zařízení v Nastavení, Obecné, Jazyk a oblast. Při nastavení USA nebo Spojené království vidíš stopy a míle; při nastavení Metrický metry a kilometry. Apple Watch se řídí stejným nastavením.</dd>
 
-        <dt>Nahrazuje Rychlé zarovnání Přesné zarovnání?</dt>
-        <dd>Ano, navzájem se nahrazují. Uložení Rychlého zarovnání po Přesném zarovnání zahodí přiřazené body a obrazovka Rychlého zarovnání tě na to nejprve upozorní.</dd>
+            <dt>Potřebuji připojení k internetu?</dt>
+            <dd>Satelitní snímky a vyhledávání hřbitovů ho potřebují. Tvé hřbitovy a plány hrobových míst se ukládají v aplikaci a se zapnutým iCloudem se stahují na pozadí, takže jsou k dispozici, když jsi na hřbitově.</dd>
 
-        <dt>Kde jsou uložena má data?</dt>
-        <dd>Tvé hřbitovy, plány hrobových míst a uložená zaměření zůstávají na tvém zařízení a ve tvém vlastním iCloudu, pokud ho používáš. Neposílají se nám. Smazáním aplikace se smaže to, co je uloženo pouze na zařízení.</dd>
+            <dt>Mé hřbitovy se mezi zařízeními nesynchronizují.</dt>
+            <dd>Ujisti se, že je každé zařízení přihlášené ke stejnému účtu iCloud a že je zapnutý iCloud Drive. Dolní část seznamu hřbitovů říká, zda se synchronizace používá, nebo jsou hřbitovy uložené jen na tomto zařízení.</dd>
 
-        <dt>Má aplikace reklamy nebo nákupy v aplikaci?</dt>
-        <dd>Ne. Graveyard Cartographer nemá žádné reklamy ani nákupy v aplikaci.</dd>
-      </dl>
-    </section>
+            <dt>Kde jsou uložena má data?</dt>
+            <dd>Tvé hřbitovy, plány hrobových míst a uložená zaměření zůstávají na tvém zařízení a ve tvém vlastním iCloudu, pokud ho používáš. Neposílají se nám. Smazáním aplikace se smaže to, co je uloženo pouze na zařízení.</dd>
 
-    <section class="card" id="contact">
-      <h2>Kontakt</h2>
-      <p>Pokud máš dotaz, problém nebo návrh, napiš nám e-mail na adresu <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>. Je to nejlepší způsob, jak se s námi spojit.</p>
-      <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Poslat e-mail podpoře</a></p>
-    </section>
-  </main>
+            <dt>Má aplikace reklamy nebo nákupy v aplikaci?</dt>
+            <dd>Ne. Graveyard Cartographer nemá žádné reklamy ani nákupy v aplikaci.</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>Kontakt</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>Podpora aplikace</h3>
+              <p>Dotazy, problémy nebo návrhy k Graveyard Cartographer? Napiš e-mail na <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>.</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Poslat e-mail podpoře</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>Komunitní archiv</h3>
+              <p>Autorská práva nebo cokoli, co potřebuje správce archivu: napiš e-mail na <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/cs/">Přehled Graveyard Cartographer</a> · <a href="/graveyard-cartographer/cs/privacy/">Zásady ochrany osobních údajů</a></p>
+          <a class="back-to-top" href="#top">Zpět nahoru</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
 
   <footer class="site">
     <div class="wrap">
