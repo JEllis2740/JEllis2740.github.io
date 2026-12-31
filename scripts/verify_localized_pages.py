@@ -97,7 +97,7 @@ for app_name, app in cfg["apps"].items():
             # localized page links to this app must stay in this language
             if lang != "en":
                 for ref in q.refs:
-                    if ref.startswith(f"/{app['dir']}/") and not ref.startswith(f"/{app['dir']}/{lang}/") and "/data/" not in ref and not ref.startswith(f"/{app['dir']}/mac/"):
+                    if ref.startswith(f"/{app['dir']}/") and not ref.startswith(f"/{app['dir']}/{lang}/") and "/data/" not in ref and not ref.startswith(f"/{app['dir']}/mac/") and not ref.endswith(".css"):
                         errors.append(f"{tag}: link to English app page {ref}")
                 body = re.sub(r"<nav class=\"lang-switch\".*?</nav>", "", html, flags=re.S)
                 body = re.sub(r"<blockquote>.*?</blockquote>", "", body, flags=re.S)

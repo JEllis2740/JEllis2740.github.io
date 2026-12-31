@@ -107,6 +107,15 @@ def build_page(cfg, app_name, app, lang, page, page_sub, errors):
         html = re.sub(r'(<meta property="og:locale" content=")[^"]*(">)', lambda m: m.group(1) + L["htmlLang"].replace("-", "_") + m.group(2), html)
 
     html = html.replace("</head>", hreflang_block(cfg, app, page_sub) + '  <link rel="stylesheet" href="/i18n/lang-switch.css">\n</head>', 1)
+    # Keep the live Cartographer support stylesheet after the generated switcher CSS.
+    support_css = '  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">\n'
+    if support_css in html:
+        html = html.replace(support_css, "", 1)
+        html = html.replace(
+            '  <link rel="stylesheet" href="/i18n/lang-switch.css">\n',
+            '  <link rel="stylesheet" href="/i18n/lang-switch.css">\n' + support_css,
+            1,
+        )
     html, n = re.subn(r"</header>\n", lambda m: "</header>\n" + switcher_block(cfg, app, lang, page_sub), html, count=1)
     assert n == 1
     return html

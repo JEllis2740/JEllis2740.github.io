@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Support för Graveyard Cartographer — Pine River Codeworks</title>
-  <meta name="description" content="Hjälp och kontaktuppgifter för appen Graveyard Cartographer.">
+  <meta name="description" content="Steg-för-steg-hjälp för Graveyard Cartographer: lägga till och redigera kyrkogårdar, gravkartor, beskärning, inpassning, textanteckningar, hitta en grav, delning, iCloud och Gemenskapsarkivet.">
   <link rel="stylesheet" href="/styles.css">
   <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
   <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
 </head>
-<body>
+<body class="support-docs">
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
@@ -68,190 +69,471 @@
     </div>
   </nav>
 
-  <main class="wrap">
-    <h1>Support för Graveyard Cartographer</h1>
-    <p class="lede">Hjälp för Graveyard Cartographer, bland annat hur du passar in en gravkarta mot satelliten, och ett sätt att kontakta oss.</p>
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">Supportguide</p>
+      <h1>Support för Graveyard Cartographer</h1>
+      <p class="lede">Steg-för-steg-hjälp för varje del av Graveyard Cartographer: lägga till och redigera kyrkogårdar, gravkartor, beskärning, inpassning, textanteckningar, hitta en grav, delning, iCloud och Gemenskapsarkivet.</p>
+    </header>
 
-    <section class="card">
-      <h2>Vad Graveyard Cartographer gör</h2>
-      <p>Graveyard Cartographer lägger gravkartorna från en kyrkogårds expedition över satellitvyn, så att du kan trycka på en grav på kartan och få dess GPS-position. Du kan kopiera koordinaterna, få gångvägbeskrivning i Apple Kartor eller följa en pil till platsen. Varje kyrkogård är en kyrkogård i appen, och varje kyrkogård håller sina egna gravkartor samlade.</p>
-      <p>Appen fungerar på iPhone och iPad, med en följeslagarapp för Apple Watch. På hemskärmen är namnet Cartographer. Den kräver iOS 17 eller senare.</p>
-    </section>
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="På den här sidan">
+        <p class="support-sidebar-title">På den här sidan</p>
+        <nav aria-label="Supportämnen">
+          <ol>
+            <li><a href="#getting-started">Kom igång</a></li>
+            <li class="nav-group" aria-hidden="true">Kyrkogårdar</li>
+            <li><a href="#add-graveyard">Lägg till en kyrkogård</a></li>
+            <li><a href="#edit-graveyard">Redigera en kyrkogård</a></li>
+            <li class="nav-group" aria-hidden="true">Gravkartor</li>
+            <li><a href="#add-plot-map">Lägg till en gravkarta</a></li>
+            <li><a href="#trim-photo">Beskär ett foto eller en karta</a></li>
+            <li><a href="#align-plot-map">Passa in en gravkarta</a></li>
+            <li><a href="#text-notes">Textanteckningar</a></li>
+            <li class="nav-group" aria-hidden="true">På kyrkogården</li>
+            <li><a href="#find-a-grave">Hitta en grav</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch och Mac</a></li>
+            <li class="nav-group" aria-hidden="true">Delning och synkronisering</li>
+            <li><a href="#bundles-and-sync">Paket och iCloud-synkronisering</a></li>
+            <li><a href="#community-vault">Gemenskapsarkivet</a></li>
+            <li class="nav-group" aria-hidden="true">Mer hjälp</li>
+            <li><a href="#troubleshooting">Felsökning och vanliga frågor</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+          </ol>
+        </nav>
+      </aside>
 
-    <section class="card" id="getting-started">
-      <h2>Kom igång</h2>
-      <dl class="faq">
-        <dt>1. Skapa en kyrkogård</dt>
-        <dd>Tryck på knappen + högst upp i listan. Sök efter kyrkogården efter namn eller adress, skriv in dess koordinater eller tryck på Använd min plats. Tryck sedan på Skapa kyrkogård. Satellitvyn öppnas centrerad över kyrkogårdens område.</dd>
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>Hoppa till ett ämne</summary>
+          <nav aria-label="Supportämnen">
+            <ol>
+              <li><a href="#getting-started">Kom igång</a></li>
+              <li class="nav-group" aria-hidden="true">Kyrkogårdar</li>
+              <li><a href="#add-graveyard">Lägg till en kyrkogård</a></li>
+              <li><a href="#edit-graveyard">Redigera en kyrkogård</a></li>
+              <li class="nav-group" aria-hidden="true">Gravkartor</li>
+              <li><a href="#add-plot-map">Lägg till en gravkarta</a></li>
+              <li><a href="#trim-photo">Beskär ett foto eller en karta</a></li>
+              <li><a href="#align-plot-map">Passa in en gravkarta</a></li>
+              <li><a href="#text-notes">Textanteckningar</a></li>
+              <li class="nav-group" aria-hidden="true">På kyrkogården</li>
+              <li><a href="#find-a-grave">Hitta en grav</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch och Mac</a></li>
+              <li class="nav-group" aria-hidden="true">Delning och synkronisering</li>
+              <li><a href="#bundles-and-sync">Paket och iCloud-synkronisering</a></li>
+              <li><a href="#community-vault">Gemenskapsarkivet</a></li>
+              <li class="nav-group" aria-hidden="true">Mer hjälp</li>
+              <li><a href="#troubleshooting">Felsökning och vanliga frågor</a></li>
+              <li><a href="#contact">Kontakt</a></li>
+            </ol>
+          </nav>
+        </details>
 
-        <dt>2. Lägg till en gravkarta</dt>
-        <dd>Tryck på Lägg till gravkarta, under kyrkogården i listan eller i remsan längst ned på kyrkogårdens skärm. Välj en bild, en bildfil eller en sida från en PDF. För en PDF väljer du sidan och vrider den i kvartsvarv om det behövs. En kyrkogård kan innehålla så många gravkartor du behöver.</dd>
+        <section class="card" id="getting-started">
+          <h2>Kom igång</h2>
+          <p>Graveyard Cartographer lägger gravkartorna från en kyrkogårds expedition över satellitvyn, så att du kan trycka på en grav på kartan och få dess GPS-position. Du kan kopiera koordinaterna, få gångvägbeskrivning i Apple Kartor eller följa en pil till platsen. Varje kyrkogård är en kyrkogård i appen, och varje kyrkogård håller sina egna gravkartor samlade.</p>
+          <p>Appen fungerar på iPhone, iPad och Mac, med en följeslagarapp för Apple Watch. På hemskärmen är namnet Cartographer. Den kräver iOS 17 eller senare.</p>
+          <ol class="steps">
+            <li><strong>Skapa en kyrkogård.</strong> Tryck på knappen <span class="ui">+</span> (den heter <span class="ui">Ny kyrkogård</span>) och hitta kyrkogården. Se <a href="#add-graveyard">Lägg till en kyrkogård</a>.</li>
+            <li><strong>Lägg till en gravkarta.</strong> Tryck på <span class="ui">Lägg till gravkarta</span> i remsan längst ned på kyrkogården och välj ett foto, en bildfil eller en PDF-sida. Se <a href="#add-plot-map">Lägg till en gravkarta</a>.</li>
+            <li><strong>Passa in kartan.</strong> Använd <span class="ui">Snabb inpassning</span> för att dra, nypa och vrida kartan över satelliten, eller <span class="ui">Exakt inpassning</span> för att matcha landmärken. Se <a href="#align-plot-map">Passa in en gravkarta</a>.</li>
+            <li><strong>Hitta graven.</strong> Tryck där graven ligger på kartan för att sätta en nål. Kortet längst ned visar dess GPS-position. Se <a href="#find-a-grave">Hitta en grav</a>.</li>
+            <li><strong>Gå dit.</strong> Tryck på <span class="ui">Kopiera</span> eller <span class="ui">Vägbeskrivning</span>, följ pilen och avståndet och tryck på <span class="ui">Hittad</span> vid graven.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: kyrkogårdslistan till vänster och Sunset Memorial Gardens Cemetery på satelliten, med två gravkartor ritade över en del av området samt kartremsan och reglaget Satellit till Gravkartor längst ned.">
+              </picture>
+              <figcaption>En kyrkogård på iPad, med två gravkartor ritade över satelliten. Remsan längst ned innehåller gravkartorna och <span class="ui">Lägg till gravkarta</span>.</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: en gravkarta lagd över satellitvyn av en kyrkogård, tonad så att vägarna och sektionerna under fortfarande syns.">
+              </picture>
+              <figcaption>En inpassad gravkarta över satelliten. Reglaget <span class="ui">Satellit</span>–<span class="ui">Gravkartor</span> tonar mellan de två.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Tips: förbered dig innan du ger dig av</span>
+            Lägg till och passa in dina gravkartor hemma, där du har en bra internetanslutning. Dina kartor sparas med appen, så de finns på kyrkogården även med svag mobiltäckning. Själva satellitbilderna behöver en anslutning för att läsas in.
+          </div>
+        </section>
 
-        <dt>3. Passa in kartan</dt>
-        <dd>Använd Snabb inpassning för att dra, nypa och vrida kartan över satelliten tills vägar, gångar och byggnader stämmer överens, och tryck sedan på Spara. För en närmare passning använder du Exakt inpassning, som förklaras nedan. Listan visar varje kartas status, till exempel Ej inpassad, Inpassad för hand eller Inpassad med ett antal punkter.</dd>
+        <section class="card" id="add-graveyard">
+          <h2>Lägg till en kyrkogård</h2>
+          <ol class="steps">
+            <li>I kyrkogårdslistan trycker du på knappen <span class="ui">+</span> högst upp. På iPad och Mac heter den <span class="ui">Ny kyrkogård</span>. Skärmen <span class="ui">Ny kyrkogård</span> öppnas.</li>
+            <li>Under <strong>Hitta kyrkogården</strong> skriver du kyrkogårdens namn eller adress i <span class="ui">Kyrkogårdens namn eller adress</span> och trycker på <span class="ui">Sök</span>.</li>
+            <li>Tryck på rätt resultat. Det markeras som <span class="ui">Vald</span>.</li>
+            <li>Om sökningen inte hittar den använder du <strong>Eller ange koordinater</strong> i stället: skriv latitud och longitud i decimalgrader, till exempel <span class="ui">43.0350, -82.4888</span>, eller tryck på <span class="ui">Använd min plats</span> medan du är på kyrkogården.</li>
+            <li>Under <strong>Kyrkogård</strong> kontrollerar eller ändrar du <span class="ui">Kyrkogårdens namn</span>. En liten satellitförhandsvisning visar platsen du valde.</li>
+            <li>Tryck på <span class="ui">Skapa kyrkogård</span>. Kyrkogården öppnas på satelliten, centrerad över området.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Tips</span>
+            Sökningen behöver en internetanslutning. Utan en sådan kan du ändå skapa kyrkogården från koordinater.
+          </div>
+        </section>
 
-        <dt>4. Hitta graven</dt>
-        <dd>Öppna kyrkogården. Alla dess inpassade kartor ritas över satelliten. Använd reglaget för att tona mellan satelliten och gravkartorna. Tryck där graven finns på kartan för att sätta en nål (om kartor överlappar hamnar nålen på den översta som du kan se), eller välj Ange koordinater i menyn ••• och skriv in en latitud och en longitud. Kortet längst ned visar nålens GPS-position, vilken gravkarta den ligger på och hur mycket den kartan kan avvika.</dd>
+        <section class="card" id="edit-graveyard">
+          <h2>Redigera en kyrkogård</h2>
+          <p>Öppna kyrkogården och tryck på <span class="ui">Redigera kyrkogård</span> i kortet längst ned (visas när ingen nål är satt). Du kan också hålla fingret på kyrkogården i listan och välja <span class="ui">Redigera kyrkogård</span>.</p>
 
-        <dt>5. Gå dit</dt>
-        <dd>Tryck på Kopiera för att kopiera koordinaterna, eller på Vägbeskrivning för att öppna gångvägbeskrivning i Apple Kartor. Nära graven följer du pilen och avståndet. När du är vid graven trycker du på Hittad.</dd>
-      </dl>
-    </section>
+          <h3>Ändra uppgifterna</h3>
+          <ol class="steps">
+            <li><strong>Namn:</strong> ändra <span class="ui">Kyrkogårdens namn</span>.</li>
+            <li><strong>Kyrkogårds-ID:</strong> ange kyrkogårdens nummer från dess minnessida, eller klistra in länken till sidan. Gemenskapsarkivet använder det för att koppla kyrkogårdar till rätt kyrkogård. Lämna det tomt om du inte känner till det.</li>
+            <li><strong>Kyrkogårdens webbplats</strong> och <strong>Gravplatsregister online:</strong> valfria webbadresser till kyrkogårdens egen sida och dess gravplatsregister online.</li>
+            <li><strong>Centrum:</strong> tryck på <span class="ui">Centrum</span> för att öppna en karta och tryck sedan där satellitvyn ska öppnas. Välj en plats mitt på området.</li>
+            <li><strong>Anteckningar:</strong> spara dina egna anteckningar om kyrkogården.</li>
+            <li>Tryck på <span class="ui">Spara</span>. Appen återgår till föregående skärm.</li>
+          </ol>
 
-    <section class="card" id="precise-alignment">
-      <h2>Exakt inpassning, förklarad</h2>
-      <p>Exakt inpassning passar in en gravkarta mot satelliten genom att matcha landmärken. Du trycker på en plats på gravkartan, sedan på samma plats på satelliten, och upprepar. Med tre eller fler matchade punkter räknar appen ut den bästa passningen och talar om hur mycket varje punkt avviker, så att du kan se hur bra inpassningen är och rätta den som är fel.</p>
-      <p>Du behöver inte använda den. Snabb inpassning räcker ofta. Exakt inpassning är värt det när du vill att gravar ska hamna inom ett par meter, eller när kartan inte går att passa in överallt samtidigt för hand. För att börja enklast gör du först en Snabb inpassning. Exakt inpassning öppnas då med kartan redan vriden åt rätt håll och placerad ungefär på plats.</p>
+          <h3>Välj vyn som kyrkogården öppnas med</h3>
+          <ol class="steps">
+            <li>Öppna kyrkogården och flytta, zooma och vrid kartan tills den ser ut som du vill.</li>
+            <li>Tryck på knappen <span class="ui">Mer</span> (<span class="ui">•••</span>) högst upp och välj <span class="ui">Spara nuvarande vy</span>.</li>
+            <li>Ett kort meddelande bekräftar: ”Sparad. … öppnas med den här vyn.” Därefter öppnas kyrkogården med det centrumet, den zoomen och den rotationen. Inpassningen av dina gravkartor ändras inte.</li>
+          </ol>
+          <p>Samma meny <span class="ui">Mer</span> har <span class="ui">Visa hela kyrkogården</span>, <span class="ui">Visa nål och mig</span> (när en nål är satt), <span class="ui">Dela kyrkogårdspaket</span> och <span class="ui">Sparade mätningar</span>.</p>
 
-      <dl class="faq">
-        <dt>Välja landmärken</dt>
-        <dd>Välj tre till sex platser som du kan se både på gravkartan och på satelliten: hörn på vägar och gångar, där två gångar möts, hörnen på byggnader, kapell eller mausoleer, en grind, en flaggstång eller änden av en häck. Sprid ut dem över hela kartan, helst nära hörnen. Undvik gravstenar och träd, som är svåra att se uppifrån, och träd förändras med årstiderna.</dd>
+          <h3>Dela eller publicera från Redigera kyrkogård</h3>
+          <p>Avsnittet <span class="ui">Dela</span> har <span class="ui">Dela kyrkogårdspaket</span> och <span class="ui">Dela fil utan bilder</span> (se <a href="#bundles-and-sync">Paket och iCloud-synkronisering</a>). Avsnittet <span class="ui">Gemenskapsarkivet</span> visar kyrkogårdens status och knappen för att publicera eller föreslå en uppdatering (se <a href="#community-vault">Gemenskapsarkivet</a>).</p>
 
-        <dt>Så öppnar du den</dt>
-        <dd>Öppna gravkartan från listan och tryck sedan på Exakt inpassning. Du kan också trycka och hålla på gravkartan i listan och välja Exakt inpassning.</dd>
+          <h3>Radera en kyrkogård</h3>
+          <ol class="steps">
+            <li>I <span class="ui">Redigera kyrkogård</span> trycker du på den röda knappen <span class="ui">Radera kyrkogård</span>. Eller svep kyrkogården åt vänster i listan och tryck på <span class="ui">Radera</span>, eller håll fingret på den och välj <span class="ui">Radera kyrkogård…</span>.</li>
+            <li>Bekräfta med <span class="ui">Radera kyrkogård</span>. Dess gravkartor, deras bilder och dina sparade mätningar tas bort. Om du använder iCloud tas de också bort från dina andra enheter.</li>
+          </ol>
+        </section>
 
-        <dt>Skärmen</dt>
-        <dd>Gravkartan är på ena sidan (överst på en iPhone som hålls upprätt) och satelliten på den andra. Nyp för att zooma, dra för att flytta och vrid gravkartan med två fingrar. Knapparna bredvid zoomar, vrider den 90° eller anpassar hela kartan. Remsan högst upp säger vad du ska trycka på härnäst, och det nedre fältet visar Ångra punkt och en sammanfattning som ”4 punkter · medelfel 1,2 m”.</dd>
+        <section class="card" id="add-plot-map">
+          <h2>Lägg till en gravkarta</h2>
+          <p>En gravkarta är en kartbild av kyrkogården, oftast från kyrkogårdsvaktmästaren: ett foto av en papperskarta, en bildfil eller en sida från en PDF. En kyrkogård kan innehålla så många gravkartor du behöver.</p>
+          <ol class="steps">
+            <li>Öppna kyrkogården och tryck på <span class="ui">Lägg till gravkarta</span>, den streckade rutan i slutet av remsan längst ned.</li>
+            <li>På skärmen <span class="ui">Kartbild</span> trycker du på <span class="ui">Välj från Bilder</span> för att använda en bild eller ett foto som du redan har, eller på <span class="ui">Välj en PDF- eller bildfil</span> för att välja en fil.</li>
+            <li>För en PDF med mer än en sida använder du <span class="ui">Sida … av …</span> för att välja sidan.</li>
+            <li>Om kartan ligger på sidan trycker du på <span class="ui">Rotera 90° medurs</span> tills den står rätt.</li>
+            <li>Tryck på <span class="ui">Använd bild</span>. Gravkartan läggs till och dess skärm öppnas, där du kan byta namn på den.</li>
+            <li>Passa in den mot satelliten. Se <a href="#align-plot-map">Passa in en gravkarta</a>.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Tips: PDF-kartor förblir skarpa</span>
+            Kartor som lagts till från en PDF förblir skarpa hur mycket du än zoomar in. Ett foto av en papperskarta fungerar också; ta det rakt framifrån, i jämnt ljus, så att kanterna inte blir sneda.
+          </div>
 
-        <dt>Matcha en punkt</dt>
-        <dd>Tryck först exakt på landmärket på gravkartan. Tryck sedan på samma plats på satelliten. Ett orange ? på satelliten visar var den aktuella inpassningen tror att ditt första tryck är. Det är bara en ledtråd, så tryck där landmärket faktiskt är. Paret blir en grön numrerad punkt på båda. Upprepa för nästa landmärke och arbeta dig runt kartan. Om du trycker på fel plats glömmer Avbryt tryck det första trycket, och Ångra punkt tar bort det senaste paret.</dd>
+          <h3>Gravkartans skärm</h3>
+          <p>Tryck på en gravkartas miniatyr i remsan för att öppna den. Här kan du byta namn på den, lägga till eller ersätta dess bild (<span class="ui">Lägg till bild</span> eller <span class="ui">Ersätt bild</span>), se dess inpassningsstatus, öppna <span class="ui">Snabb inpassning</span> eller <span class="ui">Exakt inpassning</span>, beskära den och lägga till <strong>Kartkälla eller upphov</strong>. Tryck på <span class="ui">Spara</span> för att behålla ändringar av namn och upphov.</p>
 
-        <dt>Spara</dt>
-        <dd>Spara är tillgängligt när du har tre punkter och passningen fungerar. Appen sparar dina punkter och den nya inpassningen och går tillbaka till föregående skärm. Inget ändras förrän du trycker på Spara, och Tillbaka lämnar den gamla inpassningen som den var.</dd>
+          <h3>Ersätt en kartas bild</h3>
+          <p>Tryck på <span class="ui">Ersätt bild</span> och välj den nya bilden. En ersättning med samma form behåller inpassningen. Använd detta för att byta en suddig bild mot kyrkogårdsvaktmästarens PDF så att texten förblir skarp.</p>
 
-        <dt>Tips för exakta punkter</dt>
-        <dd>Zooma in på både gravkartan och satelliten innan du trycker, eftersom ett tryck bara är så exakt som det du kan se. Tryck på samma detalj på båda, till exempel samma hörn på samma byggnad. Satellitfoton tas ofta i en liten vinkel, så höga saker som kapell och träd lutar. Använd platsen där en byggnad möter marken, eller platta detaljer som väghörn. Tre punkter är minimum, men med precis tillräckligt många punkter ser passningen alltid perfekt ut. Fyra till sex punkter utspridda över kartan ger dig en riktig kontroll.</dd>
-      </dl>
-    </section>
+          <h3>Radera en gravkarta</h3>
+          <p>På gravkartans skärm trycker du på den röda knappen <span class="ui">Radera gravkarta</span> och bekräftar. Kartan, dess bild och dess inpassning tas bort. Mätningar som du har registrerat finns kvar.</p>
+        </section>
 
-    <section class="card" id="reshape">
-      <h2>Omformningsparametrar</h2>
-      <p>Omformningsparametrar väljer hur gravkartan får ändra form för att möta dina punkter, och visar hur väl den passar. På iPad är det en panel bredvid kartorna. På iPhone öppnas den som ett blad, och Klar stänger det.</p>
-      <dl class="faq">
-        <dt>Behåll form</dt>
-        <dd>Det vanliga valet. Kartan flyttas, vrids och skalas som en helhet men förvrängs aldrig. Det är bäst för kartor som är ritade i skala, till exempel uppmätta planer och de flesta kartor från en kyrkogårdsexpedition.</dd>
+        <section class="card" id="trim-photo">
+          <h2>Beskär ett foto eller en karta</h2>
+          <p>Beskärning avgränsar den del av en gravkarta som ska ritas över satelliten, så att resten (en titel, en teckenförklaring, fotots bakgrund eller ett angränsande område) inte är i vägen. Själva bilden ändras aldrig.</p>
+          <ol class="steps">
+            <li>Tryck på gravkartans miniatyr i remsan för att öppna den.</li>
+            <li>Under <strong>Beskärning</strong> trycker du på <span class="ui">Beskär karta</span>. Formen börjar som en rektangel runt hela kartan.</li>
+            <li>Dra hörnen runt den del som du vill ska ritas på satelliten.</li>
+            <li>Tryck på kartan för att lägga till en punkt för en form som inte är en rektangel. För att ta bort en punkt markerar du den och trycker på <span class="ui">Ta bort punkt</span>.</li>
+            <li>Använd <span class="ui">Zooma in</span> och <span class="ui">Zooma ut</span> för att placera hörnen exakt. <span class="ui">Återställ</span> lägger tillbaka rektangeln.</li>
+            <li>Tryck på <span class="ui">Spara</span>.</li>
+          </ol>
 
-        <dt>Tillåt töjning</dt>
-        <dd>Kartan får också töjas mer åt ena hållet än åt det andra. Använd det för skisskartor som inte är skalenliga, eller ett foto av en papperskarta taget i vinkel, med fyra eller fler utspridda punkter. Om en karta som borde vara skalenlig behöver mycket töjning är en punkt troligen fel, och panelen varnar dig när töjningen är stor.</dd>
+          <h3>Stäng av en beskärning, eller ta bort den</h3>
+          <ul>
+            <li><strong>Se hela kartan utan att förlora formen:</strong> stäng av <span class="ui">Beskär på satellit</span> på gravkartans skärm, eller håll fingret på kartan i remsan och välj <span class="ui">Visa hela kartan</span>. Välj <span class="ui">Beskär på satellit</span> för att slå på den igen.</li>
+            <li><strong>Radera formen:</strong> tryck på den röda knappen <span class="ui">Ta bort beskärning</span> på gravkartans skärm och bekräfta.</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">Bra att veta</span>
+            Gravkartans skärm och inpassningsskärmarna visar alltid hela kartan. En nål som sätts utanför en kartas beskärning hamnar på kartan under, om det finns någon.
+          </div>
+        </section>
 
-        <dt>Fast skala</dt>
-        <dd>Skalan låses till det värde i meter per pixel som du anger, och dina punkter flyttar och vrider bara kartan. Använd det när du litar på skalan, till exempel från en skalstock, men bara kan hitta ett eller två landmärken.</dd>
+        <section class="card" id="align-plot-map">
+          <h2>Passa in en gravkarta</h2>
+          <p>Inpassning talar om för appen var gravkartan ligger på jorden. Öppna gravkartan från remsan; avsnittet <strong>Inpassning</strong> visar dess status, till exempel <em>Ej inpassad</em>, <em>Inpassad för hand</em> eller <em>Inpassad med 4 punkter</em>, och hur mycket den kan avvika.</p>
 
-        <dt>Skala, Medelfel och Sämsta punkt</dt>
-        <dd>Skala är meter på marken för varje pixel i gravkartan. Medelfel är det typiska avståndet mellan där du tryckte på satelliten och där den anpassade kartan placerar samma plats. Under ungefär 2 m är mycket bra för en kyrkogård, och över 5 m betyder att något är fel. Sämsta punkt är det största enskilda felet.</dd>
+          <h3 id="quick-align">Snabb inpassning</h3>
+          <ol class="steps">
+            <li>På gravkartans skärm trycker du på <span class="ui">Snabb inpassning</span>.</li>
+            <li>Dra kartan för att flytta den, nyp för att ändra storlek och vrid med två fingrar tills vägar, körvägar och byggnader stämmer med satelliten. Knapparna ger finjustering: <span class="ui">Vrid</span>, <span class="ui">Större</span> och <span class="ui">Mindre</span>.</li>
+            <li>För att i stället flytta satelliten under byter du <strong>Gester flyttar</strong> till <span class="ui">Flytta satellit</span> och byter sedan tillbaka till <span class="ui">Flytta kartbild</span>.</li>
+            <li>Slå på <span class="ui">Visa andra gravkartor</span> om du vill ha dina andra kartor och text under som referens.</li>
+            <li>Tryck på <span class="ui">Spara</span>.</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">Obs</span>
+            Snabb inpassning och Exakt inpassning ersätter varandra. Om du sparar en Snabb inpassning efter en Exakt inpassning kastas de matchade punkterna, och skärmen Snabb inpassning varnar dig först.
+          </div>
 
-        <dt>Radera en punkt</dt>
-        <dd>Tryck på Omformningsparametrar i det nedre fältet. Under Punkter sveper du den punkt du vill radera åt vänster och trycker på Radera, och bekräftar sedan. För att ta bort den punkt du lade till senast kan du också trycka på Ångra punkt i det nedre fältet. Passningen och fellistan uppdateras direkt, och den sparade inpassningen ändras inte förrän du trycker på Spara. Punkter som fortfarande har sitt standardnamn, till exempel ”Punkt 7”, numreras om så att de stämmer med kartan efter en radering. Punkter som du själv har namngett behåller sina namn.</dd>
+          <h3 id="precise-alignment">Exakt inpassning</h3>
+          <p>Exakt inpassning matchar landmärken. Du trycker på en plats på gravkartan, sedan på samma plats på satelliten, och upprepar. Med tre eller fler matchade punkter räknar appen ut den bästa passningen och talar om hur mycket varje punkt avviker. Det är värt det när du vill att gravar ska hamna inom ett par meter, eller när kartan inte går att passa in överallt samtidigt för hand. För att börja enklast gör du först en Snabb inpassning, så att Exakt inpassning öppnas med kartan redan vriden åt rätt håll.</p>
+          <ol class="steps">
+            <li>På gravkartans skärm trycker du på <span class="ui">Exakt inpassning</span>. Gravkartan är på ena sidan (överst på en iPhone som hålls upprätt) och satelliten på den andra.</li>
+            <li><strong>Steg 1:</strong> tryck exakt på ett landmärke på gravkartan, till exempel ett väghörn, ett byggnadshörn eller en grind.</li>
+            <li><strong>Steg 2:</strong> tryck på samma plats på satelliten. Ett orange <strong>?</strong> visar var den nuvarande inpassningen tror att ditt första tryck är; det är bara en ledtråd. Paret blir en grön numrerad punkt på båda.</li>
+            <li>Upprepa för fler landmärken, utspridda över hela kartan, helst nära hörnen. Fyra till sex punkter ger en riktig kontroll av passningen.</li>
+            <li>Om du trycker på fel plats glömmer <span class="ui">Avbryt tryck</span> det första trycket, och <span class="ui">Ångra punkt</span> tar bort det senaste paret.</li>
+            <li>Tryck på <span class="ui">Spara</span> när du har tre punkter och passningen fungerar. Inget ändras förrän du sparar; om du går tillbaka lämnas den gamla inpassningen som den var.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: skärmen Exakt inpassning med gravkartan överst och satelliten underst, båda med 12 matchande gröna numrerade punkter utspridda över kyrkogården.">
+              </picture>
+              <figcaption>Exakt inpassning: matchande numrerade punkter på gravkartan (överst) och satelliten (underst).</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: bladet Omformningsparametrar över Exakt inpassning, med Behåll form, Tillåt töjning (markerad) och Fast skala, och resultatet som visar skala, medelfel och sämsta punkt.">
+              </picture>
+              <figcaption>Omformningsparametrar: välj hur kartan får ändra form och kontrollera passningen.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Tips för exakta punkter</span>
+            Zooma in på båda vyerna innan du trycker. Använd platta detaljer som väghörn eller platsen där en byggnad möter marken, eftersom höga saker lutar på satellitfoton. Undvik gravstenar och träd.
+          </div>
 
-        <dt>Fel vid varje punkt</dt>
-        <dd>Varje punkt listas med sitt fel, den sämsta först. En punkt som är mycket sämre än de andra markeras med ”kontrollera”. Det betyder oftast att de två trycken inte var på samma plats. Radera den punkten och matcha den igen, mer noggrant eller med ett annat landmärke. Om alla fel är liknande men stora kanske kartan inte är skalenlig, så prova Tillåt töjning.</dd>
-      </dl>
-    </section>
+          <h3 id="reshape">Omformningsparametrar</h3>
+          <p><span class="ui">Omformningsparametrar</span>, i den nedre listen i Exakt inpassning, väljer hur gravkartan får ändra form för att möta dina punkter och visar hur väl den passar. På iPad och Mac är det en panel bredvid kartorna. På iPhone öppnas den som ett blad, och <span class="ui">Klar</span> stänger den.</p>
+          <ul>
+            <li><strong>Behåll form:</strong> det vanliga valet. Kartan flyttas, vrids och skalas som en helhet men förvrängs aldrig. Bäst för kartor som är ritade i skala.</li>
+            <li><strong>Tillåt töjning:</strong> kartan får också töjas mer åt ena hållet än åt det andra. Använd det för skisskartor som inte är skalenliga, eller ett foto taget i vinkel, med fyra eller fler utspridda punkter.</li>
+            <li><strong>Fast skala:</strong> skalan stannar på det värde i meter per pixel som du anger, och dina punkter bara flyttar och vrider kartan. Använd det när du litar på skalan men bara hittar ett eller två landmärken.</li>
+          </ul>
+          <p><strong>Skala</strong>, <strong>Medelfel</strong> och <strong>Sämsta punkt</strong> sammanfattar passningen. Under ungefär 2 m i medelfel är mycket bra för en kyrkogård, och över 5 m betyder att något är fel. Under <strong>Fel vid varje punkt</strong> listas varje punkt med den sämsta först, och en som är mycket sämre än de andra markeras med ”kontrollera”.</p>
+          <p>För att radera en punkt öppnar du <span class="ui">Omformningsparametrar</span>, sveper punkten åt vänster under <strong>Punkter</strong>, trycker på <span class="ui">Radera</span> och bekräftar. Den sparade inpassningen ändras inte förrän du trycker på <span class="ui">Spara</span>.</p>
 
-    <section class="card" id="layers">
-      <h2>Lager, beskärning och text</h2>
-      <p>När en kyrkogård har mer än en gravkarta, eller du lägger till text, är kartorna och texten lager över satelliten. Du kan välja vilken som ligger överst, dölja några, beskära en karta till den del som är viktig och skriva anteckningar på kartan. Själva gravkartornas bilder ändras aldrig.</p>
-      <dl class="faq">
-        <dt>Välja vilken karta som ligger överst</dt>
-        <dd>Tryck och håll på en kartas miniatyr i remsan längst ned på kyrkogårdens skärm, eller tryck och håll på gravkartan i listan. Välj Lägg längst fram för att rita den ovanför de andra, eller Lägg längst bak för att rita den under dem. Ordningen sparas med kyrkogården. När du sätter en nål där kartor överlappar hamnar den på den översta kartan som du kan se, så kortet visar den kartans namn och noggrannhet.</dd>
+          <h3 id="layers">Lager: ordning och döljande</h3>
+          <p>När en kyrkogård har mer än en gravkarta, eller du lägger till text, är de lager över satelliten.</p>
+          <ul>
+            <li><strong>Vilken karta som ligger överst:</strong> håll fingret på en kartas miniatyr i remsan och välj <span class="ui">Lägg längst fram</span> eller <span class="ui">Lägg längst bak</span>. En nål som sätts där kartor överlappar hamnar på den översta karta du kan se.</li>
+            <li><strong>Dölj en karta:</strong> håll fingret på den och välj <span class="ui">Dölj på kartan</span>. Den stannar i remsan, nedtonad, med ett märke av ett överstruket öga. Håll fingret på den igen och välj <span class="ui">Visa på kartan</span> för att få tillbaka den.</li>
+            <li><strong>Tona:</strong> dra i reglaget <span class="ui">Satellit</span>–<span class="ui">Gravkartor</span> för att tona mellan satelliten och gravkartorna.</li>
+          </ul>
+        </section>
 
-        <dt>Dölja en karta</dt>
-        <dd>I samma meny som du får genom att trycka och hålla väljer du Dölj på kartan. Kartan ritas inte längre över satelliten. Dess miniatyr finns kvar i remsan och listan, nedtonad, med en symbol av ett överstruket öga. För att få tillbaka den trycker du och håller på den och väljer Visa på kartan. En dold karta används inte för nålens namn ”På …”, men används fortfarande när du söker efter en gravplats.</dd>
+        <section class="card" id="text-notes">
+          <h2>Textanteckningar</h2>
+          <p>Textanteckningar är etiketter som ritas över satelliten, till exempel ett sektionsnamn eller en påminnelse. De är lager precis som gravkartor, men de används inte för att hitta gravar.</p>
+          <h3>Lägg till text</h3>
+          <ol class="steps">
+            <li>Öppna kyrkogården och tryck på <span class="ui">Lägg till text</span>, bredvid <span class="ui">Lägg till gravkarta</span> i remsan längst ned.</li>
+            <li>Skriv texten i <span class="ui">Skriv texten</span>. Den kan ha mer än en rad.</li>
+            <li>Välj en färg från paletten, eller tryck på <span class="ui">Annan färg</span> för valfri färg. Välj vikten <strong>Normal</strong>, <strong>Fet</strong> eller <strong>Extra fet</strong>.</li>
+            <li>Tryck på <span class="ui">Placera på kartan</span>. Dra för att flytta texten, nyp för att ändra storlek och vrid med två fingrar. Knapparna ger finjustering av vridning och storlek.</li>
+            <li>Tryck på <span class="ui">Spara</span>.</li>
+          </ol>
+          <h3>Ändra, flytta eller radera text</h3>
+          <ul>
+            <li>Tryck på textens miniatyr i remsan för att ändra dess ord, färg eller vikt.</li>
+            <li>Håll fingret på den för att välja <span class="ui">Redigera text och färg</span>, <span class="ui">Flytta och skala</span>, <span class="ui">Lägg längst fram</span>, <span class="ui">Lägg längst bak</span>, <span class="ui">Dölj på kartan</span> eller <span class="ui">Radera text…</span>.</li>
+            <li>I textredigeraren tar den röda knappen <span class="ui">Radera text</span> bort den. Radering ber dig alltid bekräfta först.</li>
+          </ul>
+          <p>Texten har en tunn kontur så att den går att läsa över gräs och träd, och den tonas bort tillsammans med gravkartorna när du flyttar reglaget.</p>
+        </section>
 
-        <dt>Beskära en karta</dt>
-        <dd>Om en karta täcker en annan, eller visar en titel, teckenförklaring eller ett angränsande område som du inte behöver på satelliten, öppnar du gravkartan och trycker på Beskär karta. Formen börjar som en rektangel runt hela kartan. Dra dess hörn runt den del du vill se, tryck på kartan för att lägga till en punkt, och markera en punkt och tryck på Ta bort punkt för att ta bort den. Zooma in och Zooma ut hjälper dig att placera hörnen exakt, och Återställ lägger tillbaka rektangeln. Tryck på Spara för att behålla formen. Delarna utanför formen utelämnas bara i satellitvyn. Bilden ändras inte, och gravkartans skärm och inpassningsskärmarna visar alltid hela kartan.</dd>
+        <section class="card" id="find-a-grave">
+          <h2>Hitta en grav</h2>
+          <ol class="steps">
+            <li>Öppna kyrkogården. Alla dess inpassade kartor ritas över satelliten. Använd reglaget för att tona mellan satelliten och gravkartorna.</li>
+            <li>Tryck där graven ligger på kartan för att sätta en nål. Eller tryck på <span class="ui">Ange koordinater</span> i kortet längst ned, skriv latitud och longitud (söder och väster är negativa) och tryck på <span class="ui">Sätt nål</span>.</li>
+            <li>Kortet visar nålens GPS-position, vilken gravkarta den ligger på och hur mycket den kartan kan avvika, till exempel ”På Hartwell-kartan · ± 4 m”.</li>
+            <li>Tryck på <span class="ui">Kopiera</span> för att kopiera koordinaterna, eller på <span class="ui">Vägbeskrivning</span> för att öppna gångvägbeskrivning i Apple Kartor.</li>
+            <li>Nära graven följer du pilen och avståndet i kortet.</li>
+            <li>Vid graven trycker du på <span class="ui">Hittad</span> för att registrera en exakt mätning, eller på <span class="ui">Ta bort nål</span> för att ta bort nålen.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: en röd nål satt på en gravkarta över satelliten, med kortet under som visar koordinaterna, Kopiera och Vägbeskrivning, en blå pil med avstånd och riktning, Ta bort nål och Hittad.">
+              </picture>
+              <figcaption>En satt nål, med dess koordinater, <span class="ui">Kopiera</span>, <span class="ui">Vägbeskrivning</span>, gångpilen och avståndet samt <span class="ui">Hittad</span>.</figcaption>
+            </figure>
+          </div>
 
-        <dt>Stänga av en beskärning, eller ta bort den</dt>
-        <dd>En sparad beskärning används på satelliten som standard. För att se hela kartan igen utan att förlora formen stänger du av Beskär på satellit på gravkartans skärm, eller trycker och håller på kartan i remsan eller listan och väljer Visa hela kartan. Beskär på satellit i den menyn slår på den igen. För att radera formen trycker du på Ta bort beskärning på gravkartans skärm och bekräftar. En nål som sätts utanför en kartas beskärning hamnar på kartan under, om det finns någon.</dd>
+          <h3 id="found-it">Hittad och sparade mätningar</h3>
+          <ol class="steps">
+            <li>Stå vid graven och tryck på <span class="ui">Hittad</span>. Appen tar medelvärdet av GPS-avläsningar medan du står stilla, i ungefär 15 sekunder.</li>
+            <li>Om du inte kan vänta trycker du på <span class="ui">Använd det jag har</span>.</li>
+            <li>När positionen är registrerad lägger du till ett valfritt <span class="ui">Minnes-ID</span> och <span class="ui">Namn</span> och trycker sedan på <span class="ui">Spara mätning</span> eller <span class="ui">Kassera</span>.</li>
+          </ol>
+          <p>Efter tre mätningar på samma gravkarta förfinar appen den kartans inpassning utifrån dem. För att se dina mätningar trycker du på <span class="ui">Mer</span> (<span class="ui">•••</span>) och väljer <span class="ui">Sparade mätningar</span>, där du kan byta namn, radera eller exportera dem. Mätningarna är dina: de synkroniseras till dina andra enheter med iCloud men ingår aldrig i en delad kyrkogård eller ett paket.</p>
 
-        <dt>Lägga till text</dt>
-        <dd>Tryck på Lägg till text, bredvid Lägg till gravkarta i remsan eller under kyrkogården i listan. Skriv texten; den kan ha mer än en rad. Välj en färg från paletten, eller tryck på Annan färg för valfri färg, och välj vikten Normal, Fet eller Extra fet. Tryck sedan på Placera på kartan. Texten visas över satelliten, där du drar för att flytta den, nyper för att ändra storlek och vrider med två fingrar, precis som i Snabb inpassning. Knapparna ger fin kontroll över vridning och storlek. Tryck på Spara för att behålla den. Texten har en tunn kontur så att den går att läsa över gräs och träd, och den tonas bort tillsammans med gravkartorna när du flyttar reglaget Satellit–Gravkartor.</dd>
+          <h3 id="live-activity">Liveaktivitet medan du går</h3>
+          <p>På iPhone startar en satt nål en liveaktivitet som visar avståndet till nålen och en pil som pekar mot den, på låsskärmen och i Dynamic Island, även medan telefonen är låst. Tryck på den för att gå tillbaka till kyrkogården. Den avslutas när du trycker på <span class="ui">Ta bort nål</span>, markerar graven som hittad eller avslutar appen. Om den inte visas kontrollerar du Inställningar, sedan Cartographer, sedan Liveaktiviteter.</p>
+        </section>
 
-        <dt>Ändra eller radera text</dt>
-        <dd>Tryck på textens miniatyr i remsan, eller på texten i listan, för att ändra dess ord, färg eller vikt. Tryck och håll på den för att välja Redigera text och färg, Flytta och skala, Lägg längst fram, Lägg längst bak, Dölj på kartan eller Radera text. Vid radering blir du alltid ombedd att bekräfta först. Text är ett lager precis som en gravkarta, så den kan ligga över eller under kartorna, men den används inte för att hitta gravar.</dd>
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch och Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>Sätt en nål på din iPhone. Nålen skickas till klockan, som visar en pil och avståndet.</li>
+            <li>Klockan knackar på din handled när nålen kommer fram, när du kommer nära och när du kommer fram.</li>
+            <li>Vid graven trycker du på <span class="ui">Hittad</span> på klockan. Mätningen skickas till din iPhone; nästa gång Cartographer är i förgrunden där kan du granska den och trycka på <span class="ui">Spara mätning</span> eller <span class="ui">Kassera</span>.</li>
+            <li>Tryck på <span class="ui">Pausa vägledning</span> för att sluta använda plats, och på <span class="ui">Återuppta vägledning</span> för att börja igen.</li>
+          </ol>
+          <p>På en parkopplad Apple Watch med watchOS 11 eller senare visas liveaktiviteten också i Smart Stack. För att klockans app ska komma fram medan en nål är aktiv öppnar du Inställningar på klockan, sedan Smart Stack, sedan Liveaktiviteter, slår på Starta liveaktiviteter automatiskt och ställer in Cartographer så att appen öppnas.</p>
 
-        <dt>Andra kartor i Snabb inpassning</dt>
-        <dd>Snabb inpassning döljer dina andra gravkartor och text medan du passar in en karta, så att de inte täcker kartan som du placerar. Slå på Visa andra gravkartor för att se dem under som referens.</dd>
-      </dl>
-    </section>
+          <h3>Mac</h3>
+          <p>Mac-appen är till för att ställa i ordning kyrkogårdar: att lägga till kyrkogårdar och gravkartor, passa in, beskära, textanteckningar, sätta nålar, <span class="ui">Ange koordinater</span>, <span class="ui">Kopiera</span>, <span class="ui">Vägbeskrivning</span>, delning och Gemenskapsarkivet fungerar på samma sätt. Att gå till en nål med pilen och avståndet, och <span class="ui">Hittad</span>, finns på iPhone, iPad och Apple Watch, där det finns GPS. Mätningar som registreras där synkroniseras till Mac med iCloud. Menyraden har kommandon för <span class="ui">Ny kyrkogård</span>, <span class="ui">Importera kyrkogård</span>, <span class="ui">Redigera kyrkogård</span>, <span class="ui">Ange koordinater</span>, <span class="ui">Spara nuvarande vy</span>, <span class="ui">Arkiv</span> och <span class="ui">Hjälp</span>.</p>
+        </section>
 
-    <section class="card" id="live-activity">
-      <h2>Liveaktivitet medan du går till en nål</h2>
-      <p>På iPhone startar en satt nål en liveaktivitet som visar avståndet till nålen och en grön pil som pekar mot den. Den stannar på skärmen medan du går, även med telefonen låst eller medan du använder en annan app.</p>
-      <dl class="faq">
-        <dt>Var den visas</dt>
-        <dd>På låsskärmen, och i Dynamic Island på iPhone-modeller som har en. Tryck och håll på Dynamic Island för att se hela vyn, med nålen, gravkartan den ligger på, avståndet, pilen och hur mycket nålen kan avvika. På en parkopplad Apple Watch med watchOS 11 eller senare visas den också i Smart Stack.</dd>
+        <section class="card" id="bundles-and-sync">
+          <h2>Paket och iCloud-synkronisering</h2>
+          <h3>Dela ett kyrkogårdspaket</h3>
+          <ol class="steps">
+            <li>Välj <span class="ui">Dela kyrkogårdspaket</span> i <span class="ui">Redigera kyrkogård</span>, i menyn <span class="ui">Mer</span> (<span class="ui">•••</span>), eller genom att hålla fingret på kyrkogården i listan.</li>
+            <li>Skicka .zip-filen hur du vill, till exempel med AirDrop, Mail eller Messages. Den innehåller kyrkogården och alla dess gravkartsbilder, inklusive lagerordning, dolda kartor, beskärningar och text. Sparade mätningar ingår aldrig.</li>
+          </ol>
+          <p><span class="ui">Dela fil utan bilder</span> i Redigera kyrkogård (eller <span class="ui">Dela kyrkogårdsfil (inga bilder)</span> i listans meny) skickar bara inpassningarna. Den är mycket mindre, och den andra enheten lägger till varje bild själv.</p>
 
-        <dt>Trycka på den</dt>
-        <dd>Tryck på liveaktiviteten på iPhone för att gå tillbaka till den kyrkogårdens satellitvy. På klockan trycker du på kortet i Smart Stack för att öppna Cartographer-appen på klockan, som redan vägleder dig till samma nål.</dd>
+          <h3>Importera en kyrkogård som någon har delat</h3>
+          <ol class="steps">
+            <li>Tryck på <span class="ui">Importera kyrkogård</span> längst ned i kyrkogårdslistan, eller öppna .zip-filen och välj Cartographer.</li>
+            <li>Kontrollera förhandsvisningen. Om du redan har den kyrkogården väljer du <span class="ui">Ersätt</span> (dina mätningar och kyrkogårdens namn behålls) eller <span class="ui">Behåll båda</span>. Annars trycker du på <span class="ui">Importera</span>.</li>
+            <li>Om flera filer importeras samtidigt hoppas kyrkogårdar som du redan har över.</li>
+          </ol>
 
-        <dt>Öppna klockans app automatiskt</dt>
-        <dd>På klockan öppnar du Inställningar, sedan Smart Stack, sedan Liveaktiviteter. Slå på Starta liveaktiviteter automatiskt och ställ in Cartographer så att appen öppnas. Därefter kommer Cartographer-appen på klockan fram när du lyfter handleden medan en nål är aktiv.</dd>
+          <h3>iCloud-synkronisering</h3>
+          <p>När du är inloggad på iCloud med iCloud Drive påslaget synkroniseras dina kyrkogårdar, gravkartor, text och sparade mätningar mellan din iPhone, iPad och Mac, och kyrkogårdslistan visar när synkronisering används. Kartor hämtas i bakgrunden så att de fungerar utan nät på kyrkogården. Om samma kyrkogård ändras på två enheter samtidigt behålls båda versionerna, och den äldre får ”(kopia)” efter namnet. Utan iCloud stannar allt på enheten; dela ett kyrkogårdspaket som säkerhetskopia.</p>
+          <div class="callout">
+            <span class="callout-title">Utvecklings- och App Store-byggen</span>
+            iCloud Drive-synkronisering använder samma filer för byggen som installerats från Xcode, TestFlight och App Store, så dina kyrkogårdar följer med mellan dem.
+          </div>
+        </section>
 
-        <dt>När den avslutas</dt>
-        <dd>Liveaktiviteten avslutas när du trycker på Ta bort nål, när graven markeras som hittad med Hittad på iPhone eller klockan, eller när du avslutar appen. Att sätta en ny nål uppdaterar den. För att spara batteri avslutas den också efter att iPhone har varit låst eller visat en annan app i 30 minuter, eller 5 minuter efter att du nått nålen medan appen inte visas på skärmen. Om nålen fortfarande är satt kommer liveaktiviteten tillbaka när du öppnar Cartographer igen.</dd>
+        <section class="card" id="community-vault">
+          <h2>Gemenskapsarkivet</h2>
+          <p>Gemenskapsarkivet är det offentliga biblioteket med kyrkogårdar som andra har kartlagt. Tryck på <span class="ui">Arkiv</span> längst ned i kyrkogårdslistan för att öppna det. Publicering och förslag kräver att du är inloggad på iCloud.</p>
 
-        <dt>Plats medan telefonen är låst</dt>
-        <dd>Medan en satt nål är aktiv på iPhone fortsätter appen att använda din plats när telefonen är låst eller en annan app är i förgrunden, så att liveaktiviteten och pilen och avståndet i appen hålls aktuella. En blå indikator visas medan detta pågår. Appen använder bara den platsbehörighet som du gav för medan appen används, och ber aldrig om att få använda din plats alltid. Medan telefonen är låst eller en annan app är i förgrunden fortsätter kompassen att fungera, så pilen på låsskärmen fortsätter att vrida sig med dig. Detta slutar när du trycker på Ta bort nål, markerar graven som hittad med Hittad på iPhone eller klockan, byter till en annan kyrkogård eller avslutar appen. Det slutar också för att spara batteri efter 30 minuter utanför skärmen, eller 5 minuter efter att du nått nålen, och börjar igen när du öppnar Cartographer. Din plats stannar på dina enheter.</dd>
+          <h3>Hitta och hämta en kyrkogård</h3>
+          <ol class="steps">
+            <li>Titta under <span class="ui">Nära mig</span>, använd <span class="ui">Sök</span> efter kyrkogårdens namn eller ort, eller öppna <span class="ui">Karta</span> och tryck på en nål. <span class="ui">Mina</span> listar kyrkogårdar som du förvaltar och förslag som du har skickat.</li>
+            <li>Öppna en kyrkogård för att se dess gravkartor, vem som förvaltar den och dess historik.</li>
+            <li>Tryck på <span class="ui">Hämta</span>. Den sparas som en vanlig kyrkogård som du kan ändra; dina ändringar rör aldrig den offentliga kopian.</li>
+            <li>Om du redan har den kyrkogården väljer du <span class="ui">Ersätt</span> eller <span class="ui">Behåll båda</span>.</li>
+          </ol>
+          <p>När en kyrkogård som du har hämtat har en nyare version i arkivet erbjuder dess skärm <span class="ui">Uppdatera</span>; <span class="ui">Inte nu</span> döljer det tills en ännu nyare version dyker upp. Om du har ändrat din kopia erbjuds <span class="ui">Spara som kopia</span> eller <span class="ui">Ersätt</span> i stället. Resultat sparas en stund; tryck på <span class="ui">Ladda om</span> för att kontrollera igen.</p>
 
-        <dt>Om liveaktiviteten inte visas</dt>
-        <dd>Liveaktiviteter kan vara avstängda. Kontrollera Inställningar, sedan Cartographer, sedan Liveaktiviteter. Liveaktiviteten finns bara på iPhone.</dd>
-      </dl>
-    </section>
+          <h3>Publicera en kyrkogård</h3>
+          <ol class="steps">
+            <li>Öppna kyrkogården, tryck på <span class="ui">Redigera kyrkogård</span> och spara eventuella ändringar först.</li>
+            <li>Under <strong>Gemenskapsarkivet</strong> trycker du på <span class="ui">Publicera till Gemenskapsarkivet</span>.</li>
+            <li>Om kyrkogården saknar kyrkogårds-ID hittar du kyrkogårdens sida och trycker på <span class="ui">Använd den här kyrkogården</span>.</li>
+            <li>Granska det som blir offentligt. Under <strong>Text som blir offentlig</strong> stänger du av allt du inte vill dela. Hittad-mätningar och dina personliga anteckningar ingår aldrig.</li>
+            <li>Bevis på plats behövs: var på kyrkogården, eller ha en Hittad-mätning sparad där. Lägg till en valfri versionsanteckning, bekräfta <span class="ui">Jag delar bara kartor som jag har rätt att dela.</span>, godkänn användarvillkoren första gången och tryck på <span class="ui">Publicera</span>.</li>
+          </ol>
+          <p>Den första offentliga kopian gör dig till kyrkogårdens förvaltare. Att publicera igen skapar nästa version. Om du publicerade till ett testarkiv under utvecklingen publicerar App Store- eller TestFlight-versionen den korrekt till det offentliga arkivet.</p>
 
-    <section class="card" id="faq">
-      <h2>Vanliga frågor</h2>
-      <dl class="faq">
-        <dt>Vad betyder ”± 4 m” på en karta?</dt>
-        <dd>Det är hur mycket en gravposition som hämtats från den gravkartan kan avvika. För en karta som passats in med punkter är det ungefär 1,6 gånger medelfelet plus 2 m. En karta som passats in för hand med Snabb inpassning visar ett typiskt fel på 8 m.</dd>
+          <h3>Föreslå en uppdatering</h3>
+          <p>Om någon annan förvaltar kyrkogården visar Redigera kyrkogård <span class="ui">Föreslå uppdatering</span> i stället. Granska ändringarna, lägg till en valfri anteckning till förvaltaren och tryck på <span class="ui">Skicka förslag</span>. Förvaltaren godkänner eller avvisar varje ändring.</p>
 
-        <dt>I vilka enheter visas avstånd?</dt>
-        <dd>På iPhone och iPad följer avstånd och noggrannhetsvärden enhetens inställning Måttsystem, under Inställningar, Allmänt, Språk och region. Med USA eller Storbritannien ser du fot och mile; med Metriskt meter och kilometer. Till exempel använder avståndet medan du går till en nål, GPS-noggrannheten i Hittad och felen i Exakt inpassning alla ett och samma system. Apple Watch följer samma inställning.</dd>
+          <h3>Granska förslag</h3>
+          <p>Om du förvaltar en kyrkogård och förslag väntar visar kyrkogården <span class="ui">Granska förslag</span>, och knappen <span class="ui">Arkiv</span> får en prick. Öppna ett förslag för att se varje ändring före och efter, stäng av ändringar du inte vill ha och tryck på <span class="ui">Godkänn alla</span>, <span class="ui">Godkänn valda</span> eller <span class="ui">Avvisa</span>. <span class="ui">Förhandsvisa</span> visar resultatet först.</p>
 
-        <dt>Behöver jag en internetanslutning?</dt>
-        <dd>Satellitbilderna och sökningen efter kyrkogårdar behöver det. Dina kyrkogårdar och gravkartor sparas med appen, och med iCloud påslaget hämtas de i bakgrunden så att de finns där när du är på kyrkogården.</dd>
+          <h3>Ta över ägarskap</h3>
+          <p>Om en kyrkogård i arkivet saknar förvaltare öppnar du den och trycker på <span class="ui">Ta över ägarskap</span>. Detta kräver bevis på plats. Därefter publicerar du din kopia och svarar på förslag för den.</p>
 
-        <dt>Vad är Hittad?</dt>
-        <dd>När du är vid graven trycker du på Hittad. Appen tar medelvärdet av ungefär 15 GPS-avläsningar medan du står stilla, och sedan trycker du på Spara mätning, med ett valfritt Minnes-ID och ett valfritt Namn. Efter tre mätningar på samma gravkarta förfinar appen den kartans inpassning utifrån dem. Dina mätningar listas under ••• och sedan Sparade mätningar. Hittad behöver din plats, så om den saknas kontrollerar du i Inställningar att Plats är tillåten för Cartographer.</dd>
+          <h3>Anmäl ett problem</h3>
+          <p>För att flagga en publicerad bild använder du <span class="ui">Anmäl</span> eller <span class="ui">Anmäl den här bilden</span> på kyrkogårdens sida eller ett förslag, väljer en anledning och trycker på <span class="ui">Skicka anmälan</span>. Upphovsrättsinnehavare, och alla som behöver arkivets administratör, kan skriva till <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+        </section>
 
-        <dt>Hur får jag en kyrkogård att öppnas med den vy jag vill ha?</dt>
-        <dd>Zooma och vrid kartan som du vill ha den och välj sedan Spara nuvarande vy i menyn •••. Kyrkogården öppnas därefter med det centrumet, den zoomen och den rotationen. Inpassningen av dina gravkartor ändras inte. Kyrkogårdar som sparades innan detta lades till öppnas med norr uppåt.</dd>
+        <section class="card" id="troubleshooting">
+          <h2>Felsökning och vanliga frågor</h2>
+          <dl class="faq">
+            <dt>Spara är nedtonat i Exakt inpassning.</dt>
+            <dd>Du behöver minst tre punkter, eller en med Fast skala, och en passning som fungerar. Kontrollera meddelandet i Omformningsparametrar. Till exempel betyder ”Punkterna ligger alla på linje” att du bör lägga till en punkt vid sidan av.</dd>
 
-        <dt>Hur använder jag Apple Watch?</dt>
-        <dd>Sätt en nål på din iPhone, så skickas nålen till klockan. Klockan visar en pil och avståndet. Den knackar på din handled när nålen kommer fram, när du kommer nära och när du kommer fram. Om klockans app inte visas på skärmen men fortfarande körs när en nål sätts, knackar i stället en kort notis ”Nål satt” på din handled. Om klockans app är helt stängd når nålen ändå klockan, men klockan knackar inte. Du kan ändå se nålen i liveaktiviteten på klockan, och klockans app visar den nästa gång du öppnar den. Själva iPhone vibrerar inte när du sätter en nål. Medan klockans app inte visas på skärmen använder den strömsnål GPS för att spara batteri, och den slutar använda GPS efter 30 minuter, 5 minuter efter att du kommit fram och stannat där, eller när Hittad slutförs på klockan eller sparas på iPhone. Att öppna klockans app startar vägledningen igen. Du kan också trycka på Pausa vägledning för att stoppa platsen, eller trycka på Hittad på klockan. Mätningen skickas till din iPhone, och nästa gång appen är i förgrunden kan du granska den och trycka på Spara mätning eller Kassera.</dd>
+            <dt>Min karta blev vriden, ihoptryckt eller hamnade långt fel.</dt>
+            <dd>Två punkter har troligen förväxlats, till exempel punkt 2 på gravkartan matchad med platsen för punkt 3 på satelliten. Titta på fellistan, radera den sämsta punkten och matcha den igen.</dd>
 
-        <dt>Hur fungerar iCloud-synkronisering?</dt>
-        <dd>Om du är inloggad på iCloud med iCloud Drive påslaget synkroniseras dina kyrkogårdar, gravkartor och sparade mätningar mellan din iPhone och iPad, och sidofältet visar när den används. Lagerordningen, dolda kartor, beskärningar och text är en del av kyrkogården, så de synkroniseras också. Om samma kyrkogård ändras på två enheter samtidigt behålls båda versionerna, och den äldre får ”(kopia)” efter namnet. Utan iCloud stannar allt på enheten. För en säkerhetskopia kan du dela ett kyrkogårdspaket.</dd>
+            <dt>Ersätter Snabb inpassning Exakt inpassning?</dt>
+            <dd>Ja, de ersätter varandra. Om du sparar en Snabb inpassning efter en Exakt inpassning kastas de matchade punkterna, och skärmen Snabb inpassning varnar dig först.</dd>
 
-        <dt>Hur delar jag en kyrkogård?</dt>
-        <dd>Välj Dela kyrkogårdspaket, i Redigera kyrkogård, i menyn •••, eller genom att trycka och hålla på kyrkogården i listan. Det skapar en .zip-fil med kyrkogården och alla dess gravkartor, inklusive lagerordningen, dolda kartor, beskärningar och text. För att öppna ett paket som någon har skickat till dig trycker du på Importera kyrkogård. Dela fil utan bilder skickar bara inpassningarna, och den andra enheten lägger till varje bild själv. Sparade mätningar ingår aldrig.</dd>
+            <dt>Vad betyder ”± 4 m” på en karta?</dt>
+            <dd>Det är hur mycket en gravposition som hämtats från den gravkartan kan avvika. För en karta som passats in med punkter är det ungefär 1,6 gånger medelfelet plus 2 m. En karta som passats in för hand med Snabb inpassning visar ett typiskt fel på 8 m.</dd>
 
-        <dt>Liten text på en karta ser suddig ut när jag zoomar in.</dt>
-        <dd>Kartor som lagts till från en PDF förblir skarpa vid alla zoomnivåer. Om en karta lades till från en bild, eller från en PDF innan appen sparade sidan, går det inte. För att åtgärda en PDF-karta öppnar du gravkartan och använder Ersätt bild med samma PDF-sida. Inpassningen behålls när formen är densamma.</dd>
+            <dt>Liten text på en karta ser suddig ut när jag zoomar in.</dt>
+            <dd>Kartor som lagts till från en PDF förblir skarpa vid all zoom. Om en karta lades till från en bild öppnar du gravkartan och använder <span class="ui">Ersätt bild</span> med samma PDF-sida. Inpassningen behålls när formen är densamma.</dd>
 
-        <dt>Spara är nedtonat i Exakt inpassning.</dt>
-        <dd>Du behöver minst tre punkter, eller en med Fast skala, och en passning som fungerar. Kontrollera meddelandet i Omformningsparametrar. Till exempel betyder ”Punkterna ligger alla på linje” att du bör lägga till en punkt vid sidan av.</dd>
+            <dt>Pilen, avståndet eller Hittad saknas.</dt>
+            <dd>Plats kan vara avstängd för appen. Kontrollera Inställningar, sedan Integritet och säkerhet, sedan Platstjänster, sedan Cartographer, och tillåt plats medan appen används. På Mac visas inte dessa funktioner, eftersom gångvägledning behöver GPS.</dd>
 
-        <dt>Min karta blev vriden, ihoptryckt eller hamnade långt fel.</dt>
-        <dd>Två punkter har troligen förväxlats, till exempel punkt 2 på gravkartan matchad med platsen för punkt 3 på satelliten. Titta på fellistan, radera den sämsta punkten och matcha den igen.</dd>
+            <dt>I vilka enheter visas avstånd?</dt>
+            <dd>Avstånd följer enhetens inställning Måttsystem, under Inställningar, Allmänt, Språk och region. Med USA eller Storbritannien ser du fot och mile; med Metriskt meter och kilometer. Apple Watch följer samma inställning.</dd>
 
-        <dt>Ersätter Snabb inpassning Exakt inpassning?</dt>
-        <dd>Ja, de ersätter varandra. Om du sparar en Snabb inpassning efter en Exakt inpassning kastas de matchade punkterna, och skärmen Snabb inpassning varnar dig först.</dd>
+            <dt>Behöver jag en internetanslutning?</dt>
+            <dd>Satellitbilderna och sökningen efter kyrkogårdar behöver det. Dina kyrkogårdar och gravkartor sparas med appen, och med iCloud påslaget hämtas de i bakgrunden så att de finns där när du är på kyrkogården.</dd>
 
-        <dt>Var lagras mina data?</dt>
-        <dd>Dina kyrkogårdar, gravkartor och sparade mätningar stannar på din enhet, och i ditt eget iCloud om du använder det. De skickas inte till oss. Om du raderar appen raderas det som bara lagras på enheten.</dd>
+            <dt>Mina kyrkogårdar synkroniseras inte mellan enheter.</dt>
+            <dd>Se till att varje enhet är inloggad på samma iCloud-konto och att iCloud Drive är påslaget. Längst ned i kyrkogårdslistan står det om synkronisering används eller om kyrkogårdarna bara sparas på den här enheten.</dd>
 
-        <dt>Har appen annonser eller köp i appen?</dt>
-        <dd>Nej. Graveyard Cartographer har inga annonser och inga köp i appen.</dd>
-      </dl>
-    </section>
+            <dt>Var lagras mina data?</dt>
+            <dd>Dina kyrkogårdar, gravkartor och sparade mätningar stannar på din enhet, och i ditt eget iCloud om du använder det. De skickas inte till oss. Om du raderar appen raderas det som bara lagras på enheten.</dd>
 
-    <section class="card" id="contact">
-      <h2>Kontakt</h2>
-      <p>Om du har en fråga, ett problem eller ett förslag, mejla oss på <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>. Det är det bästa sättet att nå oss.</p>
-      <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Mejla supporten</a></p>
-    </section>
-  </main>
+            <dt>Har appen annonser eller köp i appen?</dt>
+            <dd>Nej. Graveyard Cartographer har inga annonser och inga köp i appen.</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>Kontakt</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>Appsupport</h3>
+              <p>Frågor, problem eller förslag om Graveyard Cartographer? Mejla <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>.</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Mejla supporten</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>Gemenskapsarkivet</h3>
+              <p>Upphovsrättsfrågor, eller något som behöver arkivets administratör: mejla <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/sv/">Översikt över Graveyard Cartographer</a> · <a href="/graveyard-cartographer/sv/privacy/">Integritetspolicy</a></p>
+          <a class="back-to-top" href="#top">Tillbaka till toppen</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
 
   <footer class="site">
     <div class="wrap">

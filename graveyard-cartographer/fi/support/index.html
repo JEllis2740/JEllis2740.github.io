@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Graveyard Cartographer -tuki — Pine River Codeworks</title>
-  <meta name="description" content="Ohjeita ja yhteystiedot Graveyard Cartographer -appia varten.">
+  <meta name="description" content="Vaiheittaiset ohjeet Graveyard Cartographeriin: hautausmaiden ja hautakarttojen lisääminen ja muokkaaminen, rajaaminen, kohdistaminen, tekstimuistiinpanot, haudan etsiminen, jakaminen, iCloud ja Yhteisön arkisto.">
   <link rel="stylesheet" href="/styles.css">
   <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
   <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
 </head>
-<body>
+<body class="support-docs">
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
@@ -68,190 +69,471 @@
     </div>
   </nav>
 
-  <main class="wrap">
-    <h1>Graveyard Cartographer -tuki</h1>
-    <p class="lede">Ohjeita Graveyard Cartographeriin, muun muassa hautakartan kohdistamiseen satelliittinäkymään, sekä tapa ottaa meihin yhteyttä.</p>
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">Tukiopas</p>
+      <h1>Graveyard Cartographer -tuki</h1>
+      <p class="lede">Vaiheittaiset ohjeet Graveyard Cartographerin jokaiseen osaan: hautausmaiden ja hautakarttojen lisääminen ja muokkaaminen, rajaaminen, kohdistaminen, tekstimuistiinpanot, haudan etsiminen, jakaminen, iCloud ja Yhteisön arkisto.</p>
+    </header>
 
-    <section class="card">
-      <h2>Mitä Graveyard Cartographer tekee</h2>
-      <p>Graveyard Cartographer asettaa hautausmaan toimistosta saadut hautakartat satelliittinäkymän päälle, joten voit napauttaa hautaa kartalla ja saada sen GPS-sijainnin. Voit kopioida koordinaatit, saada kävelyohjeet Apple Kartoissa tai seurata nuolta paikalle. Jokainen hautausmaa on apissa hautausmaa, ja jokainen hautausmaa pitää omat hautakarttansa koossa.</p>
-      <p>Appi toimii iPhonessa ja iPadissa, ja mukana on Apple Watch -kumppanisovellus. Koti-valikossa sen nimi on Cartographer. Se vaatii iOS 17:n tai uudemman.</p>
-    </section>
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="Tällä sivulla">
+        <p class="support-sidebar-title">Tällä sivulla</p>
+        <nav aria-label="Tuen aiheet">
+          <ol>
+            <li><a href="#getting-started">Aloittaminen</a></li>
+            <li class="nav-group" aria-hidden="true">Hautausmaat</li>
+            <li><a href="#add-graveyard">Lisää hautausmaa</a></li>
+            <li><a href="#edit-graveyard">Muokkaa hautausmaata</a></li>
+            <li class="nav-group" aria-hidden="true">Hautakartat</li>
+            <li><a href="#add-plot-map">Lisää hautakartta</a></li>
+            <li><a href="#trim-photo">Rajaa kuva tai kartta</a></li>
+            <li><a href="#align-plot-map">Kohdista hautakartta</a></li>
+            <li><a href="#text-notes">Tekstimuistiinpanot</a></li>
+            <li class="nav-group" aria-hidden="true">Hautausmaalla</li>
+            <li><a href="#find-a-grave">Etsi hauta</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch ja Mac</a></li>
+            <li class="nav-group" aria-hidden="true">Jakaminen ja synkronointi</li>
+            <li><a href="#bundles-and-sync">Paketit ja iCloud-synkronointi</a></li>
+            <li><a href="#community-vault">Yhteisön arkisto</a></li>
+            <li class="nav-group" aria-hidden="true">Lisää ohjeita</li>
+            <li><a href="#troubleshooting">Vianmääritys ja UKK</a></li>
+            <li><a href="#contact">Yhteystiedot</a></li>
+          </ol>
+        </nav>
+      </aside>
 
-    <section class="card" id="getting-started">
-      <h2>Aloittaminen</h2>
-      <dl class="faq">
-        <dt>1. Luo hautausmaa</dt>
-        <dd>Napauta luettelon yläreunassa olevaa +-painiketta. Hae hautausmaata nimellä tai osoitteella, kirjoita sen koordinaatit tai napauta Käytä sijaintiani. Napauta sitten Luo hautausmaa. Satelliittinäkymä avautuu keskitettynä hautausmaan alueelle.</dd>
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>Siirry aiheeseen</summary>
+          <nav aria-label="Tuen aiheet">
+            <ol>
+              <li><a href="#getting-started">Aloittaminen</a></li>
+              <li class="nav-group" aria-hidden="true">Hautausmaat</li>
+              <li><a href="#add-graveyard">Lisää hautausmaa</a></li>
+              <li><a href="#edit-graveyard">Muokkaa hautausmaata</a></li>
+              <li class="nav-group" aria-hidden="true">Hautakartat</li>
+              <li><a href="#add-plot-map">Lisää hautakartta</a></li>
+              <li><a href="#trim-photo">Rajaa kuva tai kartta</a></li>
+              <li><a href="#align-plot-map">Kohdista hautakartta</a></li>
+              <li><a href="#text-notes">Tekstimuistiinpanot</a></li>
+              <li class="nav-group" aria-hidden="true">Hautausmaalla</li>
+              <li><a href="#find-a-grave">Etsi hauta</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch ja Mac</a></li>
+              <li class="nav-group" aria-hidden="true">Jakaminen ja synkronointi</li>
+              <li><a href="#bundles-and-sync">Paketit ja iCloud-synkronointi</a></li>
+              <li><a href="#community-vault">Yhteisön arkisto</a></li>
+              <li class="nav-group" aria-hidden="true">Lisää ohjeita</li>
+              <li><a href="#troubleshooting">Vianmääritys ja UKK</a></li>
+              <li><a href="#contact">Yhteystiedot</a></li>
+            </ol>
+          </nav>
+        </details>
 
-        <dt>2. Lisää hautakartta</dt>
-        <dd>Napauta Lisää hautakartta, joka on hautausmaan alla luettelossa tai hautausmaanäkymän alareunan nauhassa. Valitse kuva, kuvatiedosto tai PDF-tiedoston sivu. Valitse PDF-tiedostosta sivu ja kierrä sitä tarvittaessa neljänneskierroksittain. Hautausmaalla voi olla niin monta hautakarttaa kuin tarvitset.</dd>
+        <section class="card" id="getting-started">
+          <h2>Aloittaminen</h2>
+          <p>Graveyard Cartographer asettaa hautausmaan toimistosta saadut hautakartat satelliittinäkymän päälle, joten voit napauttaa hautaa kartalla ja saada sen GPS-sijainnin. Voit kopioida koordinaatit, saada kävelyohjeet Apple Kartoissa tai seurata nuolta paikalle. Jokainen hautausmaa on apissa hautausmaa, ja jokainen hautausmaa pitää omat hautakarttansa koossa.</p>
+          <p>Appi toimii iPhonessa, iPadissa ja Macissa, ja mukana on Apple Watch -kumppanisovellus. Koti-valikossa sen nimi on Cartographer. Se vaatii iOS 17:n tai uudemman.</p>
+          <ol class="steps">
+            <li><strong>Luo hautausmaa.</strong> Napauta <span class="ui">+</span>-painiketta (sen nimi on <span class="ui">Uusi hautausmaa</span>) ja etsi hautausmaa. Katso <a href="#add-graveyard">Lisää hautausmaa</a>.</li>
+            <li><strong>Lisää hautakartta.</strong> Napauta <span class="ui">Lisää hautakartta</span> hautausmaan alareunan nauhassa ja valitse kuva, kuvatiedosto tai PDF-sivu. Katso <a href="#add-plot-map">Lisää hautakartta</a>.</li>
+            <li><strong>Kohdista kartta.</strong> Käytä <span class="ui">Pikakohdistus</span>-toimintoa ja vedä, nipistä ja kierrä karttaa satelliittinäkymän päällä, tai käytä <span class="ui">Tarkka kohdistus</span> -toimintoa maamerkkien yhdistämiseen. Katso <a href="#align-plot-map">Kohdista hautakartta</a>.</li>
+            <li><strong>Etsi hauta.</strong> Napauta kartalla kohtaa, jossa hauta on, pudottaaksesi neulan. Alareunan kortti näyttää sen GPS-sijainnin. Katso <a href="#find-a-grave">Etsi hauta</a>.</li>
+            <li><strong>Mene paikalle.</strong> Napauta <span class="ui">Kopioi</span> tai <span class="ui">Reittiohjeet</span>, seuraa nuolta ja etäisyyttä ja napauta haudalla <span class="ui">Löytyi</span>.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: hautausmaaluettelo vasemmalla ja Sunset Memorial Gardens Cemetery satelliittinäkymässä, kaksi hautakartta-arkkia piirrettynä osan alueesta päälle sekä karttanauha ja Satelliitti–Hautakartat-liukusäädin alareunassa.">
+              </picture>
+              <figcaption>Hautausmaa iPadilla, ja kaksi hautakarttaa piirrettynä satelliittinäkymän päälle. Alareunan nauhassa ovat hautakartat ja <span class="ui">Lisää hautakartta</span>.</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: hautakartta asetettuna hautausmaan satelliittinäkymän päälle ja häivytettynä niin, että alla olevat tiet ja osastot näkyvät edelleen.">
+              </picture>
+              <figcaption>Kohdistettu hautakartta satelliittinäkymän päällä. <span class="ui">Satelliitti</span>–<span class="ui">Hautakartat</span>-liukusäädin häivyttää niiden välillä.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Vinkki: valmistaudu ennen lähtöä</span>
+            Lisää ja kohdista hautakarttasi kotona, jossa sinulla on hyvä internetyhteys. Karttasi tallennetaan appiin, joten ne ovat käytettävissä hautausmaalla myös heikolla matkapuhelinverkolla. Itse satelliittikuvat tarvitsevat yhteyden latautuakseen.
+          </div>
+        </section>
 
-        <dt>3. Kohdista kartta</dt>
-        <dd>Käytä Pikakohdistusta ja vedä, nipistä ja kierrä karttaa satelliittinäkymän päällä, kunnes tiet, polut ja rakennukset osuvat kohdalleen, ja napauta sitten Tallenna. Tarkempaan kohdistukseen käytä Tarkkaa kohdistusta, joka selitetään alla. Luettelo näyttää kunkin kartan tilan, esimerkiksi Ei kohdistettu, Kohdistettu käsin tai Kohdistettu tietyllä määrällä pisteitä.</dd>
+        <section class="card" id="add-graveyard">
+          <h2>Lisää hautausmaa</h2>
+          <ol class="steps">
+            <li>Napauta hautausmaaluettelossa <span class="ui">+</span>-painiketta yläreunassa. iPadilla ja Macilla sen nimi on <span class="ui">Uusi hautausmaa</span>. <span class="ui">Uusi hautausmaa</span> -näkymä avautuu.</li>
+            <li>Kohdassa <strong>Etsi hautausmaa</strong> kirjoita hautausmaan nimi tai osoite kenttään <span class="ui">Hautausmaan nimi tai osoite</span> ja napauta <span class="ui">Hae</span>.</li>
+            <li>Napauta oikeaa tulosta. Se on merkitty <span class="ui">Valittu</span>.</li>
+            <li>Jos haku ei löydä sitä, käytä sen sijaan kohtaa <strong>Tai syötä koordinaatit</strong>: kirjoita leveys- ja pituusaste desimaaliasteina, esimerkiksi <span class="ui">43.0350, -82.4888</span>, tai napauta <span class="ui">Käytä sijaintiani</span>, kun olet hautausmaalla.</li>
+            <li>Kohdassa <strong>Hautausmaa</strong> tarkista tai muuta kenttää <span class="ui">Hautausmaan nimi</span>. Pieni satelliittiesikatselu näyttää valitsemasi kohdan.</li>
+            <li>Napauta <span class="ui">Luo hautausmaa</span>. Hautausmaa avautuu satelliittinäkymässä keskitettynä alueelle.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Vinkki</span>
+            Haku tarvitsee internetyhteyden. Ilman sitä voit silti luoda hautausmaan koordinaateista.
+          </div>
+        </section>
 
-        <dt>4. Etsi hauta</dt>
-        <dd>Avaa hautausmaa. Kaikki sen kohdistetut kartat piirretään satelliittinäkymän päälle. Häivytä liukusäätimellä satelliittinäkymän ja hautakarttojen välillä. Napauta kartalla kohtaa, jossa hauta on, pudottaaksesi neulan (jos kartat ovat päällekkäin, neula osuu päällimmäiseen näkyvään karttaan) tai valitse •••-valikosta Syötä koordinaatit ja kirjoita leveys- ja pituusaste. Alareunan kortti näyttää neulan GPS-sijainnin, millä hautakartalla se on ja kuinka paljon kyseinen kartta voi poiketa.</dd>
+        <section class="card" id="edit-graveyard">
+          <h2>Muokkaa hautausmaata</h2>
+          <p>Avaa hautausmaa ja napauta <span class="ui">Muokkaa hautausmaata</span> alareunan kortissa (näkyy, kun neulaa ei ole pudotettu). Voit myös pitää hautausmaata painettuna luettelossa ja valita <span class="ui">Muokkaa hautausmaata</span>.</p>
 
-        <dt>5. Mene paikalle</dt>
-        <dd>Napauta Kopioi kopioidaksesi koordinaatit tai Reittiohjeet avataksesi kävelyohjeet Apple Kartoissa. Seuraa nuolta ja etäisyyttä, kun olet lähellä hautaa. Kun olet haudalla, napauta Löytyi.</dd>
-      </dl>
-    </section>
+          <h3>Muuta tietoja</h3>
+          <ol class="steps">
+            <li><strong>Nimi:</strong> muuta kenttää <span class="ui">Hautausmaan nimi</span>.</li>
+            <li><strong>Hautausmaan tunnus:</strong> kirjoita hautausmaan numero sen muistosivustolta tai liitä sivun linkki. Yhteisön arkisto käyttää sitä hautausmaiden yhdistämiseen oikeaan hautausmaahan. Jätä se tyhjäksi, jos et tiedä sitä.</li>
+            <li><strong>Hautausmaan verkkosivusto</strong> ja <strong>Hautapaikkojen verkkotiedot:</strong> valinnaiset verkko-osoitteet hautausmaan omalle sivulle ja sen hautapaikkojen verkkotiedoille.</li>
+            <li><strong>Keskipiste:</strong> napauta <span class="ui">Keskipiste</span> avataksesi kartan ja napauta sitten kohtaa, jossa satelliittinäkymän pitäisi avautua. Valitse kohta alueen keskeltä.</li>
+            <li><strong>Muistiinpanot:</strong> pidä omat muistiinpanosi hautausmaasta.</li>
+            <li>Napauta <span class="ui">Tallenna</span>. Appi palaa edelliseen näkymään.</li>
+          </ol>
 
-    <section class="card" id="precise-alignment">
-      <h2>Tarkka kohdistus selitettynä</h2>
-      <p>Tarkka kohdistus kohdistaa hautakartan satelliittinäkymään yhdistämällä maamerkkejä. Napautat kohtaa hautakartalla, sitten samaa kohtaa satelliittinäkymässä, ja toistat. Kun yhdistettyjä pisteitä on kolme tai enemmän, appi laskee parhaan sovituksen ja kertoo, kuinka paljon kukin piste poikkeaa, joten näet, kuinka hyvä kohdistus on, ja voit korjata väärän pisteen.</p>
-      <p>Sitä ei ole pakko käyttää. Pikakohdistus riittää usein. Tarkka kohdistus kannattaa, kun haluat hautojen osuvan parin metrin tarkkuudella tai kun karttaa ei saa käsin kohdistumaan kaikkialta yhtä aikaa. Helpoin aloitus on tehdä ensin Pikakohdistus. Tarkka kohdistus avautuu silloin niin, että kartta on jo käännetty oikein päin ja sijoitettu suunnilleen paikalleen.</p>
+          <h3>Valitse näkymä, jossa hautausmaa avautuu</h3>
+          <ol class="steps">
+            <li>Avaa hautausmaa ja siirrä, zoomaa ja kierrä karttaa, kunnes se näyttää haluamaltasi.</li>
+            <li>Napauta <span class="ui">Lisää</span> (<span class="ui">•••</span>) -painiketta yläreunassa ja valitse <span class="ui">Tallenna nykyinen näkymä</span>.</li>
+            <li>Lyhyt viesti vahvistaa: ”Tallennettu. … avautuu tähän näkymään.” Siitä lähtien hautausmaa avautuu kyseisellä keskipisteellä, zoomauksella ja kierrolla. Hautakarttojesi kohdistukset eivät muutu.</li>
+          </ol>
+          <p>Samassa <span class="ui">Lisää</span>-valikossa ovat <span class="ui">Näytä koko hautausmaa</span>, <span class="ui">Näytä neula ja minä</span> (kun neula on pudotettu), <span class="ui">Jaa hautausmaapaketti</span> ja <span class="ui">Tallennetut sijainnit</span>.</p>
 
-      <dl class="faq">
-        <dt>Maamerkkien valinta</dt>
-        <dd>Valitse kolmesta kuuteen kohtaa, jotka näet sekä hautakartalla että satelliittinäkymässä: teiden ja ajoväylien kulmat, kohta, jossa kaksi ajoväylää kohtaa, rakennusten, kappelien tai mausoleumien kulmat, portti, lipputanko tai pensasaidan pää. Levitä ne koko kartan alueelle, mieluiten lähelle sen kulmia. Vältä hautakiviä ja puita, joita on vaikea nähdä ylhäältä, ja puut muuttuvat vuodenaikojen mukaan.</dd>
+          <h3>Jaa tai julkaise Muokkaa hautausmaata -näkymästä</h3>
+          <p>Osiossa <span class="ui">Jaa</span> ovat <span class="ui">Jaa hautausmaapaketti</span> ja <span class="ui">Jaa tiedosto ilman kuvia</span> (katso <a href="#bundles-and-sync">Paketit ja iCloud-synkronointi</a>). Osio <span class="ui">Yhteisön arkisto</span> näyttää hautausmaan tilan ja painikkeen julkaisemiseen tai päivityksen ehdottamiseen (katso <a href="#community-vault">Yhteisön arkisto</a>).</p>
 
-        <dt>Avaaminen</dt>
-        <dd>Avaa hautakartta luettelosta ja napauta sitten Tarkka kohdistus. Voit myös pitää hautakarttaa painettuna luettelossa ja valita Tarkka kohdistus.</dd>
+          <h3>Poista hautausmaa</h3>
+          <ol class="steps">
+            <li>Kohdassa <span class="ui">Muokkaa hautausmaata</span> napauta punaista <span class="ui">Poista hautausmaa</span> -painiketta. Tai pyyhkäise hautausmaata vasemmalle luettelossa ja napauta <span class="ui">Poista</span>, tai pidä sitä painettuna ja valitse <span class="ui">Poista hautausmaa…</span>.</li>
+            <li>Vahvista painikkeella <span class="ui">Poista hautausmaa</span>. Sen hautakartat, niiden kuvat ja tallennetut sijaintisi poistetaan. Jos käytät iCloudia, ne poistetaan myös muilta laitteilta.</li>
+          </ol>
+        </section>
 
-        <dt>Näkymä</dt>
-        <dd>Hautakartta on toisella puolella (pystyasennossa pidetyssä iPhonessa ylhäällä) ja satelliittinäkymä toisella. Zoomaa nipistämällä, siirrä vetämällä ja kierrä hautakarttaa kahdella sormella. Sen vieressä olevat painikkeet zoomaavat, kiertävät sitä 90° tai sovittavat koko kartan näkyviin. Yläreunan nauha kertoo, mitä napauttaa seuraavaksi, ja alareunan palkki näyttää Kumoa piste -painikkeen ja yhteenvedon, kuten ”4 pistettä · keskimääräinen virhe 1,2 m”.</dd>
+        <section class="card" id="add-plot-map">
+          <h2>Lisää hautakartta</h2>
+          <p>Hautakartta on hautausmaan karttakuva, yleensä hautausmaan hoitajalta: valokuva paperikartasta, kuvatiedosto tai PDF-tiedoston sivu. Hautausmaalla voi olla niin monta hautakarttaa kuin tarvitset.</p>
+          <ol class="steps">
+            <li>Avaa hautausmaa ja napauta <span class="ui">Lisää hautakartta</span>, katkoviivalla merkittyä ruutua nauhan lopussa alareunassa.</li>
+            <li>Näkymässä <span class="ui">Karttakuva</span> napauta <span class="ui">Valitse kuvista</span> käyttääksesi kuvaa tai valokuvaa, joka sinulla jo on, tai <span class="ui">Valitse PDF- tai kuvatiedosto</span> valitaksesi tiedoston.</li>
+            <li>Jos PDF-tiedostossa on useampi kuin yksi sivu, käytä <span class="ui">Sivu … / …</span> valitaksesi sivun.</li>
+            <li>Jos kartta on sivuttain, napauta <span class="ui">Kierrä 90° myötäpäivään</span>, kunnes se on pystyssä.</li>
+            <li>Napauta <span class="ui">Käytä kuvaa</span>. Hautakartta lisätään ja sen näkymä avautuu, jossa voit nimetä sen uudelleen.</li>
+            <li>Kohdista se satelliittinäkymään. Katso <a href="#align-plot-map">Kohdista hautakartta</a>.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Vinkki: PDF-kartat pysyvät terävinä</span>
+            PDF-tiedostosta lisätyt kartat pysyvät terävinä, kuinka pitkälle tahansa zoomaat. Paperikartan valokuva toimii myös; ota se suoraan edestä tasaisessa valossa, jotta reunat eivät vääristy.
+          </div>
 
-        <dt>Pisteen yhdistäminen</dt>
-        <dd>Napauta ensin tarkasti maamerkkiä hautakartalla. Napauta sitten samaa kohtaa satelliittinäkymässä. Oranssi ? satelliittinäkymässä näyttää, missä nykyinen kohdistus arvelee ensimmäisen napautuksesi olevan. Se on vain vihje, joten napauta kohtaa, jossa maamerkki todella on. Parista tulee vihreä numeroitu piste molempiin. Toista seuraavalle maamerkille ja kierrä karttaa ympäri. Jos napautat väärää kohtaa, Peruuta napautus unohtaa ensimmäisen napautuksen, ja Kumoa piste poistaa viimeisen parin.</dd>
+          <h3>Hautakartan näkymä</h3>
+          <p>Napauta hautakartan pienoiskuvaa nauhassa avataksesi sen. Täällä voit nimetä sen uudelleen, lisätä tai korvata sen kuvan (<span class="ui">Lisää kuva</span> tai <span class="ui">Korvaa kuva</span>), nähdä sen kohdistuksen tilan, avata <span class="ui">Pikakohdistus</span>- tai <span class="ui">Tarkka kohdistus</span> -näkymän, rajata sen ja lisätä kohdan <strong>Kartan lähde tai tekijä</strong>. Napauta <span class="ui">Tallenna</span> säilyttääksesi nimen ja lähteen muutokset.</p>
 
-        <dt>Tallentaminen</dt>
-        <dd>Tallenna on käytettävissä, kun sinulla on kolme pistettä ja sovitus onnistuu. Appi tallentaa pisteesi ja uuden kohdistuksen ja palaa edelliseen näkymään. Mikään ei muutu ennen kuin napautat Tallenna, ja Takaisin jättää vanhan kohdistuksen ennalleen.</dd>
+          <h3>Korvaa kartan kuva</h3>
+          <p>Napauta <span class="ui">Korvaa kuva</span> ja valitse uusi kuva. Korvaava kuva, jolla on sama muoto, säilyttää kohdistuksen. Käytä tätä vaihtaaksesi sumean kuvan hautausmaan hoitajan PDF-tiedostoon, jotta teksti pysyy terävänä.</p>
 
-        <dt>Vinkkejä tarkkoihin pisteisiin</dt>
-        <dd>Zoomaa sekä hautakarttaa että satelliittinäkymää ennen napauttamista, koska napautus on vain niin tarkka kuin se, mitä näet. Napauta samaa kohdetta molemmissa, esimerkiksi saman rakennuksen samaa kulmaa. Satelliittikuvat otetaan usein hieman vinosti, joten korkeat kohteet, kuten kappelit ja puut, kallistuvat. Käytä kohtaa, jossa rakennus kohtaa maan, tai tasaisia kohteita, kuten tien kulmia. Kolme pistettä on vähimmäismäärä, mutta täsmälleen riittävällä määrällä pisteitä sovitus näyttää aina täydelliseltä. Neljästä kuuteen pistettä eri puolilla karttaa antaa todellisen tarkistuksen.</dd>
-      </dl>
-    </section>
+          <h3>Poista hautakartta</h3>
+          <p>Napauta hautakartan näkymässä punaista <span class="ui">Poista hautakartta</span> -painiketta ja vahvista. Kartta, sen kuva ja sen kohdistus poistetaan. Tallentamasi sijainnit säilyvät.</p>
+        </section>
 
-    <section class="card" id="reshape">
-      <h2>Muodonmuutosparametrit</h2>
-      <p>Muodonmuutosparametrit valitsevat, miten hautakartta saa muuttaa muotoaan osuakseen pisteisiisi, ja näyttävät, kuinka hyvin se sopii. iPadilla se on paneeli karttojen vieressä. iPhonessa se avautuu lomakkeena, ja Valmis sulkee sen.</p>
-      <dl class="faq">
-        <dt>Säilytä muoto</dt>
-        <dd>Tavallinen valinta. Karttaa siirretään, kierretään ja skaalataan kokonaisuutena, mutta sitä ei koskaan vääristetä. Se sopii parhaiten mittakaavassa piirrettyihin karttoihin, kuten mitattuihin suunnitelmiin ja useimpiin hautausmaan toimiston karttoihin.</dd>
+        <section class="card" id="trim-photo">
+          <h2>Rajaa kuva tai kartta</h2>
+          <p>Rajaaminen määrittää hautakartasta sen osan, joka piirretään satelliittinäkymän päälle, jotta loput (otsikko, selite, kuvan tausta tai viereinen alue) eivät ole tiellä. Itse kuvaa ei koskaan muuteta.</p>
+          <ol class="steps">
+            <li>Napauta hautakartan pienoiskuvaa nauhassa avataksesi sen.</li>
+            <li>Kohdassa <strong>Rajaus</strong> napauta <span class="ui">Rajaa kartta</span>. Muoto alkaa suorakulmiona koko kartan ympärillä.</li>
+            <li>Vedä kulmat sen osan ympärille, jonka haluat piirrettävän satelliittinäkymään.</li>
+            <li>Napauta karttaa lisätäksesi pisteen muotoon, joka ei ole suorakulmio. Poista piste valitsemalla se ja napauttamalla <span class="ui">Poista piste</span>.</li>
+            <li>Käytä <span class="ui">Lähennä</span> ja <span class="ui">Loitonna</span> sijoittaaksesi kulmat tarkasti. <span class="ui">Nollaa</span> palauttaa suorakulmion.</li>
+            <li>Napauta <span class="ui">Tallenna</span>.</li>
+          </ol>
 
-        <dt>Salli venytys</dt>
-        <dd>Kartta saa myös venyä enemmän yhteen suuntaan kuin toiseen. Käytä sitä luonnoskarttoihin, jotka eivät ole mittakaavassa, tai vinosti otettuun valokuvaan paperikartasta, ja käytä vähintään neljää eri puolille sijoitettua pistettä. Jos kartta, jonka pitäisi olla mittakaavassa, vaatii paljon venytystä, jokin piste on todennäköisesti väärin, ja paneeli varoittaa, kun venytys on suuri.</dd>
+          <h3>Poista rajaus käytöstä tai poista se</h3>
+          <ul>
+            <li><strong>Näe koko kartta menettämättä muotoa:</strong> poista <span class="ui">Rajaa satelliitissa</span> käytöstä hautakartan näkymässä tai pidä karttaa painettuna nauhassa ja valitse <span class="ui">Näytä koko kartta</span>. Valitse <span class="ui">Rajaa satelliitissa</span> ottaaksesi sen uudelleen käyttöön.</li>
+            <li><strong>Poista muoto:</strong> napauta punaista <span class="ui">Poista rajaus</span> -painiketta hautakartan näkymässä ja vahvista.</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">Hyvä tietää</span>
+            Hautakartan näkymä ja kohdistusnäkymät näyttävät aina koko kartan. Neula, joka pudotetaan kartan rajauksen ulkopuolelle, osuu alla olevaan karttaan, jos sellainen on.
+          </div>
+        </section>
 
-        <dt>Kiinteä mittakaava</dt>
-        <dd>Mittakaava lukitaan antamaasi arvoon metreinä pikseliä kohden, ja pisteesi vain siirtävät ja kiertävät karttaa. Käytä sitä, kun luotat mittakaavaan, esimerkiksi mittakaavajanasta, mutta löydät vain yhden tai kaksi maamerkkiä.</dd>
+        <section class="card" id="align-plot-map">
+          <h2>Kohdista hautakartta</h2>
+          <p>Kohdistus kertoo apille, missä hautakartta sijaitsee maapallolla. Avaa hautakartta nauhasta; osio <strong>Kohdistus</strong> näyttää sen tilan, esimerkiksi <em>Ei kohdistettu</em>, <em>Kohdistettu käsin</em> tai <em>Kohdistettu 4 pisteellä</em>, sekä sen, kuinka paljon se voi poiketa.</p>
 
-        <dt>Mittakaava, Keskimääräinen virhe ja Huonoin piste</dt>
-        <dd>Mittakaava on metrejä maastossa hautakartan kutakin pikseliä kohden. Keskimääräinen virhe on tyypillinen etäisyys sen kohdan, jota napautit satelliittinäkymässä, ja sen kohdan välillä, johon sovitettu kartta sijoittaa saman kohdan. Alle noin 2 m on erittäin hyvä hautausmaalle, ja yli 5 m tarkoittaa, että jokin on pielessä. Huonoin piste on suurin yksittäinen virhe.</dd>
+          <h3 id="quick-align">Pikakohdistus</h3>
+          <ol class="steps">
+            <li>Napauta hautakartan näkymässä <span class="ui">Pikakohdistus</span>.</li>
+            <li>Siirrä karttaa vetämällä, muuta sen kokoa nipistämällä ja kierrä sitä kahdella sormella, kunnes tiet, ajoväylät ja rakennukset osuvat satelliittinäkymään. Painikkeilla voit säätää tarkasti: <span class="ui">Kierrä</span>, <span class="ui">Suurempi</span> ja <span class="ui">Pienempi</span>.</li>
+            <li>Jos haluat sen sijaan siirtää alla olevaa satelliittinäkymää, vaihda <strong>Eleet siirtävät</strong> asetukseksi <span class="ui">Siirrä satelliittinäkymää</span> ja vaihda sitten takaisin asetukseen <span class="ui">Siirrä karttakuvaa</span>.</li>
+            <li>Ota <span class="ui">Näytä muut hautakartat</span> käyttöön, jos haluat muut karttasi ja tekstin alle viitteeksi.</li>
+            <li>Napauta <span class="ui">Tallenna</span>.</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">Huomio</span>
+            Pikakohdistus ja Tarkka kohdistus korvaavat toisensa. Jos tallennat Pikakohdistuksen Tarkan kohdistuksen jälkeen, yhdistetyt pisteet hylätään, ja Pikakohdistuksen näkymä varoittaa sinua ensin.
+          </div>
 
-        <dt>Pisteen poistaminen</dt>
-        <dd>Napauta alareunan palkissa Muodonmuutosparametrit. Pyyhkäise Pisteet-kohdassa poistettavaa pistettä vasemmalle, napauta Poista ja vahvista. Voit poistaa viimeksi lisäämäsi pisteen myös napauttamalla alareunan palkissa Kumoa piste. Sovitus ja virheluettelo päivittyvät heti, eikä tallennettu kohdistus muutu ennen kuin napautat Tallenna. Pisteet, joilla on yhä oletusnimensä, kuten ”Piste 7”, numeroidaan poiston jälkeen uudelleen kartan mukaisesti. Itse nimeämäsi pisteet säilyttävät nimensä.</dd>
+          <h3 id="precise-alignment">Tarkka kohdistus</h3>
+          <p>Tarkka kohdistus yhdistää maamerkkejä. Napautat kohtaa hautakartalla, sitten samaa kohtaa satelliittinäkymässä, ja toistat. Kun yhdistettyjä pisteitä on kolme tai enemmän, appi laskee parhaan sovituksen ja kertoo, kuinka paljon kukin piste poikkeaa. Se kannattaa, kun haluat hautojen osuvan parin metrin tarkkuudella tai kun karttaa ei saa käsin kohdistumaan kaikkialta yhtä aikaa. Helpoin aloitus on tehdä ensin Pikakohdistus, jotta Tarkka kohdistus avautuu niin, että kartta on jo käännetty oikein päin.</p>
+          <ol class="steps">
+            <li>Napauta hautakartan näkymässä <span class="ui">Tarkka kohdistus</span>. Hautakartta on toisella puolella (pystyasennossa pidetyssä iPhonessa ylhäällä) ja satelliittinäkymä toisella.</li>
+            <li><strong>Vaihe 1:</strong> napauta tarkasti maamerkkiä hautakartalla, esimerkiksi tien kulmaa, rakennuksen kulmaa tai porttia.</li>
+            <li><strong>Vaihe 2:</strong> napauta samaa kohtaa satelliittinäkymässä. Oranssi <strong>?</strong> näyttää, missä nykyinen kohdistus arvelee ensimmäisen napautuksesi olevan; se on vain vihje. Parista tulee vihreä numeroitu piste molempiin.</li>
+            <li>Toista useammalle maamerkille ja levitä ne koko kartan alueelle, mieluiten lähelle sen kulmia. Neljästä kuuteen pistettä antaa todellisen tarkistuksen sovituksesta.</li>
+            <li>Jos napautat väärää kohtaa, <span class="ui">Peruuta napautus</span> unohtaa ensimmäisen napautuksen, ja <span class="ui">Kumoa piste</span> poistaa viimeisen parin.</li>
+            <li>Napauta <span class="ui">Tallenna</span>, kun sinulla on kolme pistettä ja sovitus onnistuu. Mikään ei muutu ennen kuin tallennat; palaaminen jättää vanhan kohdistuksen ennalleen.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: Tarkan kohdistuksen näkymä, jossa hautakartta on ylhäällä ja satelliittinäkymä alhaalla ja kummassakin on 12 vastaavaa vihreää numeroitua pistettä eri puolilla hautausmaata.">
+              </picture>
+              <figcaption>Tarkka kohdistus: vastaavat numeroidut pisteet hautakartalla (ylhäällä) ja satelliittinäkymässä (alhaalla).</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: Muodonmuutosparametrit-lomake Tarkan kohdistuksen päällä, jossa ovat Säilytä muoto, Salli venytys (valittuna) ja Kiinteä mittakaava, ja tulos näyttää mittakaavan, keskimääräisen virheen ja huonoimman pisteen.">
+              </picture>
+              <figcaption>Muodonmuutosparametrit: valitse, miten kartta saa muuttaa muotoaan, ja tarkista sovitus.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Vinkkejä tarkkoihin pisteisiin</span>
+            Zoomaa molempia näkymiä ennen napauttamista. Käytä tasaisia kohteita, kuten tien kulmia tai kohtaa, jossa rakennus kohtaa maan, koska korkeat kohteet kallistuvat satelliittikuvissa. Vältä hautakiviä ja puita.
+          </div>
 
-        <dt>Virhe kussakin pisteessä</dt>
-        <dd>Jokainen piste luetellaan virheineen, huonoin ensin. Piste, joka on paljon huonompi kuin muut, merkitään sanalla ”tarkista”. Se tarkoittaa yleensä, että kaksi napautusta eivät osuneet samaan kohtaan. Poista kyseinen piste ja yhdistä se uudelleen, huolellisemmin tai eri maamerkin avulla. Jos kaikki virheet ovat samankaltaisia mutta suuria, kartta ei ehkä ole mittakaavassa, joten kokeile Salli venytys -vaihtoehtoa.</dd>
-      </dl>
-    </section>
+          <h3 id="reshape">Muodonmuutosparametrit</h3>
+          <p><span class="ui">Muodonmuutosparametrit</span> Tarkan kohdistuksen alareunan palkissa valitsevat, miten hautakartta saa muuttaa muotoaan osuakseen pisteisiisi, ja näyttävät, kuinka hyvin se sopii. iPadilla ja Macilla ne ovat paneeli karttojen vieressä. iPhonessa ne avautuvat lomakkeena, ja <span class="ui">Valmis</span> sulkee sen.</p>
+          <ul>
+            <li><strong>Säilytä muoto:</strong> tavallinen valinta. Karttaa siirretään, kierretään ja skaalataan kokonaisuutena, mutta sitä ei koskaan vääristetä. Sopii parhaiten mittakaavassa piirrettyihin karttoihin.</li>
+            <li><strong>Salli venytys:</strong> kartta saa myös venyä enemmän yhteen suuntaan kuin toiseen. Käytä sitä luonnoskarttoihin, jotka eivät ole mittakaavassa, tai vinosti otettuun valokuvaan, ja käytä vähintään neljää eri puolille sijoitettua pistettä.</li>
+            <li><strong>Kiinteä mittakaava:</strong> mittakaava pysyy antamassasi arvossa metreinä pikseliä kohden, ja pisteesi vain siirtävät ja kiertävät karttaa. Käytä sitä, kun luotat mittakaavaan mutta löydät vain yhden tai kaksi maamerkkiä.</li>
+          </ul>
+          <p><strong>Mittakaava</strong>, <strong>Keskimääräinen virhe</strong> ja <strong>Huonoin piste</strong> tiivistävät sovituksen. Alle noin 2 m:n keskimääräinen virhe on erittäin hyvä hautausmaalle, ja yli 5 m tarkoittaa, että jokin on pielessä. Kohdassa <strong>Virhe kussakin pisteessä</strong> jokainen piste luetellaan huonoin ensin, ja piste, joka on paljon huonompi kuin muut, merkitään sanalla ”tarkista”.</p>
+          <p>Poista piste avaamalla <span class="ui">Muodonmuutosparametrit</span>, pyyhkäise pistettä vasemmalle kohdassa <strong>Pisteet</strong>, napauta <span class="ui">Poista</span> ja vahvista. Tallennettu kohdistus ei muutu ennen kuin napautat <span class="ui">Tallenna</span>.</p>
 
-    <section class="card" id="layers">
-      <h2>Tasot, rajaus ja teksti</h2>
-      <p>Kun hautausmaalla on useampi kuin yksi hautakartta tai lisäät tekstiä, kartat ja teksti ovat tasoja satelliittinäkymän päällä. Voit valita, mikä on päällimmäisenä, piilottaa joitakin, rajata kartan olennaiseen osaan ja kirjoittaa muistiinpanoja kartalle. Itse hautakarttojen kuvia ei koskaan muuteta.</p>
-      <dl class="faq">
-        <dt>Päällimmäisen kartan valinta</dt>
-        <dd>Pidä kartan pienoiskuvaa painettuna hautausmaanäkymän alareunan nauhassa tai pidä hautakarttaa painettuna luettelossa. Valitse Tuo eteen, niin se piirretään muiden päälle, tai Vie taakse, niin se piirretään niiden alle. Järjestys tallennetaan hautausmaan mukana. Kun pudotat neulan kohtaan, jossa kartat ovat päällekkäin, se osuu päällimmäiseen näkyvään karttaan, joten kortti näyttää kyseisen kartan nimen ja tarkkuuden.</dd>
+          <h3 id="layers">Tasot: järjestys ja piilottaminen</h3>
+          <p>Kun hautausmaalla on useampi kuin yksi hautakartta tai lisäät tekstiä, ne ovat tasoja satelliittinäkymän päällä.</p>
+          <ul>
+            <li><strong>Päällimmäinen kartta:</strong> pidä kartan pienoiskuvaa painettuna nauhassa ja valitse <span class="ui">Tuo eteen</span> tai <span class="ui">Vie taakse</span>. Neula, joka pudotetaan kohtaan, jossa kartat ovat päällekkäin, osuu päällimmäiseen näkyvään karttaan.</li>
+            <li><strong>Piilota kartta:</strong> pidä sitä painettuna ja valitse <span class="ui">Piilota kartalla</span>. Se jää nauhaan himmennettynä, ja siinä on yliviivatun silmän merkki. Pidä sitä uudelleen painettuna ja valitse <span class="ui">Näytä kartalla</span> saadaksesi sen takaisin.</li>
+            <li><strong>Häivytys:</strong> vedä <span class="ui">Satelliitti</span>–<span class="ui">Hautakartat</span>-liukusäädintä häivyttääksesi satelliittinäkymän ja hautakarttojen välillä.</li>
+          </ul>
+        </section>
 
-        <dt>Kartan piilottaminen</dt>
-        <dd>Valitse samasta painamalla avautuvasta valikosta Piilota kartalla. Karttaa ei enää piirretä satelliittinäkymän päälle. Sen pienoiskuva jää nauhaan ja luetteloon himmennettynä, ja siinä on yliviivatun silmän merkki. Saat sen takaisin pitämällä sitä painettuna ja valitsemalla Näytä kartalla. Piilotettua karttaa ei käytetä neulan ”Kartalla …” -nimeen, mutta sitä käytetään edelleen, kun haet hautapaikkaa.</dd>
+        <section class="card" id="text-notes">
+          <h2>Tekstimuistiinpanot</h2>
+          <p>Tekstimuistiinpanot ovat satelliittinäkymän päälle piirrettyjä merkintöjä, kuten osaston nimi tai muistutus. Ne ovat tasoja kuten hautakartat, mutta niitä ei käytetä hautojen etsimiseen.</p>
+          <h3>Lisää teksti</h3>
+          <ol class="steps">
+            <li>Avaa hautausmaa ja napauta <span class="ui">Lisää teksti</span>, joka on <span class="ui">Lisää hautakartta</span> -painikkeen vieressä alareunan nauhassa.</li>
+            <li>Kirjoita teksti kenttään <span class="ui">Kirjoita teksti</span>. Siinä voi olla useampi kuin yksi rivi.</li>
+            <li>Valitse väri paletista tai napauta <span class="ui">Muu väri</span> valitaksesi minkä tahansa värin. Valitse paksuudeksi <strong>Normaali</strong>, <strong>Lihavoitu</strong> tai <strong>Erittäin lihavoitu</strong>.</li>
+            <li>Napauta <span class="ui">Sijoita kartalle</span>. Siirrä tekstiä vetämällä, muuta sen kokoa nipistämällä ja kierrä sitä kahdella sormella. Painikkeilla voit säätää kiertoa ja kokoa tarkasti.</li>
+            <li>Napauta <span class="ui">Tallenna</span>.</li>
+          </ol>
+          <h3>Muuta, siirrä tai poista teksti</h3>
+          <ul>
+            <li>Napauta tekstin pienoiskuvaa nauhassa muuttaaksesi sen sanoja, väriä tai paksuutta.</li>
+            <li>Pidä sitä painettuna valitaksesi <span class="ui">Muokkaa tekstiä ja väriä</span>, <span class="ui">Siirrä ja muuta kokoa</span>, <span class="ui">Tuo eteen</span>, <span class="ui">Vie taakse</span>, <span class="ui">Piilota kartalla</span> tai <span class="ui">Poista teksti…</span>.</li>
+            <li>Tekstieditorissa punainen <span class="ui">Poista teksti</span> -painike poistaa sen. Poistaminen pyytää aina ensin vahvistuksen.</li>
+          </ul>
+          <p>Tekstissä on ohut ääriviiva, jotta se erottuu ruohon ja puiden päällä, ja se häivyttyy yhdessä hautakarttojen kanssa, kun siirrät liukusäädintä.</p>
+        </section>
 
-        <dt>Kartan rajaaminen</dt>
-        <dd>Jos yksi kartta peittää toisen tai näyttää otsikon, selitteen tai viereisen alueen, jota et tarvitse satelliittinäkymässä, avaa hautakartta ja napauta Rajaa kartta. Muoto alkaa suorakulmiona koko kartan ympärillä. Vedä sen kulmat näytettävän osan ympärille, napauta karttaa lisätäksesi pisteen ja valitse piste ja napauta Poista piste poistaaksesi sen. Lähennä ja Loitonna auttavat sijoittamaan kulmat tarkasti, ja Nollaa palauttaa suorakulmion. Napauta Tallenna säilyttääksesi muodon. Muodon ulkopuoliset osat jätetään pois vain satelliittinäkymästä. Kuvaa ei muuteta, ja hautakartan näkymä ja kohdistusnäkymät näyttävät aina koko kartan.</dd>
+        <section class="card" id="find-a-grave">
+          <h2>Etsi hauta</h2>
+          <ol class="steps">
+            <li>Avaa hautausmaa. Kaikki sen kohdistetut kartat piirretään satelliittinäkymän päälle. Häivytä liukusäätimellä satelliittinäkymän ja hautakarttojen välillä.</li>
+            <li>Napauta kartalla kohtaa, jossa hauta on, pudottaaksesi neulan. Tai napauta <span class="ui">Syötä koordinaatit</span> alareunan kortissa, kirjoita leveys- ja pituusaste (etelä ja länsi ovat negatiivisia) ja napauta <span class="ui">Pudota neula</span>.</li>
+            <li>Kortti näyttää neulan GPS-sijainnin, millä hautakartalla se on ja kuinka paljon kyseinen kartta voi poiketa, esimerkiksi ”Kartalla Hartwell · ± 4 m”.</li>
+            <li>Napauta <span class="ui">Kopioi</span> kopioidaksesi koordinaatit tai <span class="ui">Reittiohjeet</span> avataksesi kävelyohjeet Apple Kartoissa.</li>
+            <li>Seuraa nuolta ja etäisyyttä kortissa, kun olet lähellä hautaa.</li>
+            <li>Napauta haudalla <span class="ui">Löytyi</span> tallentaaksesi tarkan sijainnin tai napauta <span class="ui">Poista neula</span> poistaaksesi neulan.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: punainen neula pudotettuna hautakartalle satelliittinäkymän päälle, ja alla oleva kortti näyttää koordinaatit, Kopioi ja Reittiohjeet, sinisen nuolen etäisyyden ja suunnan kanssa, Poista neula ja Löytyi.">
+              </picture>
+              <figcaption>Pudotettu neula, sen koordinaatit, <span class="ui">Kopioi</span>, <span class="ui">Reittiohjeet</span>, kävelynuoli ja etäisyys sekä <span class="ui">Löytyi</span>.</figcaption>
+            </figure>
+          </div>
 
-        <dt>Rajauksen poistaminen käytöstä tai sen poistaminen</dt>
-        <dd>Tallennettua rajausta käytetään satelliittinäkymässä oletuksena. Jos haluat nähdä koko kartan uudelleen menettämättä muotoa, poista Rajaa satelliitissa käytöstä hautakartan näkymässä tai pidä karttaa painettuna nauhassa tai luettelossa ja valitse Näytä koko kartta. Saman valikon Rajaa satelliitissa ottaa sen uudelleen käyttöön. Poista muoto napauttamalla hautakartan näkymässä Poista rajaus ja vahvistamalla. Neula, joka pudotetaan kartan rajauksen ulkopuolelle, osuu alla olevaan karttaan, jos sellainen on.</dd>
+          <h3 id="found-it">Löytyi ja tallennetut sijainnit</h3>
+          <ol class="steps">
+            <li>Seiso haudalla ja napauta <span class="ui">Löytyi</span>. Appi laskee GPS-lukemien keskiarvon, kun pysyt paikallasi, noin 15 sekunnin ajan.</li>
+            <li>Jos et jaksa odottaa, napauta <span class="ui">Käytä sitä, mitä minulla on</span>.</li>
+            <li>Kun sijainti on tallessa, lisää halutessasi <span class="ui">Muistomerkin tunnus</span> ja <span class="ui">Nimi</span> ja napauta sitten <span class="ui">Tallenna sijainti</span> tai <span class="ui">Hylkää</span>.</li>
+          </ol>
+          <p>Kun samalla hautakartalla on kolme sijaintia, appi tarkentaa niiden perusteella kyseisen kartan kohdistusta. Näet sijaintisi napauttamalla <span class="ui">Lisää</span> (<span class="ui">•••</span>) ja valitsemalla <span class="ui">Tallennetut sijainnit</span>, jossa voit nimetä ne uudelleen, poistaa tai viedä ne. Sijainnit ovat sinun: ne synkronoituvat muihin laitteisiisi iCloudin avulla, mutta ne eivät ole koskaan osa jaettua hautausmaata tai pakettia.</p>
 
-        <dt>Tekstin lisääminen</dt>
-        <dd>Napauta Lisää teksti, joka on Lisää hautakartta -painikkeen vieressä nauhassa tai hautausmaan alla luettelossa. Kirjoita teksti; siinä voi olla useampi kuin yksi rivi. Valitse väri paletista tai napauta Muu väri valitaksesi minkä tahansa värin, ja valitse paksuudeksi Normaali, Lihavoitu tai Erittäin lihavoitu. Napauta sitten Sijoita kartalle. Teksti näkyy satelliittinäkymän päällä, ja voit siirtää sitä vetämällä, muuttaa sen kokoa nipistämällä ja kiertää sitä kahdella sormella aivan kuten Pikakohdistuksessa. Painikkeilla voit säätää kiertoa ja kokoa tarkasti. Napauta Tallenna säilyttääksesi sen. Tekstissä on ohut ääriviiva, jotta se erottuu ruohon ja puiden päällä, ja se häivyttyy yhdessä hautakarttojen kanssa, kun siirrät Satelliitti–Hautakartat-liukusäädintä.</dd>
+          <h3 id="live-activity">Live-aktiviteetti, kun kävelet</h3>
+          <p>iPhonessa neulan pudottaminen käynnistää Live-aktiviteetin, joka näyttää etäisyyden neulaan ja nuolen, joka osoittaa sitä kohti, lukitulla näytöllä ja Dynamic Islandissa, myös puhelimen ollessa lukittuna. Napauta sitä palataksesi hautausmaalle. Se päättyy, kun napautat <span class="ui">Poista neula</span>, merkitset haudan löytyneeksi tai lopetat apin. Jos se ei näy, tarkista Asetukset, sitten Cartographer ja sitten Live-aktiviteetit.</p>
+        </section>
 
-        <dt>Tekstin muuttaminen tai poistaminen</dt>
-        <dd>Napauta tekstin pienoiskuvaa nauhassa tai tekstiä luettelossa muuttaaksesi sen sanoja, väriä tai paksuutta. Pidä sitä painettuna valitaksesi Muokkaa tekstiä ja väriä, Siirrä ja muuta kokoa, Tuo eteen, Vie taakse, Piilota kartalla tai Poista teksti. Poistaminen pyytää aina ensin vahvistuksen. Teksti on taso kuten hautakartta, joten se voi olla karttojen päällä tai alla, mutta sitä ei käytetä hautojen etsimiseen.</dd>
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch ja Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>Pudota neula iPhonellasi. Neula lähetetään kelloon, joka näyttää nuolen ja etäisyyden.</li>
+            <li>Kello napauttaa rannettasi, kun neula saapuu, kun tulet lähelle ja kun saavut perille.</li>
+            <li>Napauta haudalla <span class="ui">Löytyi</span> kellossa. Sijainti lähetetään iPhoneesi; kun Cartographer on seuraavan kerran etualalla, voit tarkistaa sen ja napauttaa <span class="ui">Tallenna sijainti</span> tai <span class="ui">Hylkää</span>.</li>
+            <li>Napauta <span class="ui">Keskeytä ohjaus</span> lopettaaksesi sijainnin käytön ja <span class="ui">Jatka ohjausta</span> aloittaaksesi uudelleen.</li>
+          </ol>
+          <p>Pariksi liitetyssä Apple Watchissa, jossa on watchOS 11 tai uudempi, Live-aktiviteetti näkyy myös Smart Stackissa. Jotta kellosovellus tulee esiin, kun neula on aktiivinen, avaa kellossa Asetukset, sitten Smart Stack ja sitten Live-aktiviteetit, ota Käynnistä Live-aktiviteetit automaattisesti käyttöön ja aseta Cartographer avaamaan appi.</p>
 
-        <dt>Muut kartat Pikakohdistuksessa</dt>
-        <dd>Pikakohdistus piilottaa muut hautakarttasi ja tekstin, kun kohdistat karttaa, jotta ne eivät peitä sijoittamaasi karttaa. Ota Näytä muut hautakartat käyttöön, niin näet ne alla viitteenä.</dd>
-      </dl>
-    </section>
+          <h3>Mac</h3>
+          <p>Mac-appi on hautausmaiden käyttöönottoa varten: hautausmaiden ja hautakarttojen lisääminen, kohdistaminen, rajaaminen, tekstimuistiinpanot, neulojen pudottaminen, <span class="ui">Syötä koordinaatit</span>, <span class="ui">Kopioi</span>, <span class="ui">Reittiohjeet</span>, jakaminen ja Yhteisön arkisto toimivat samalla tavalla. Kävely neulalle nuolen ja etäisyyden avulla sekä <span class="ui">Löytyi</span> ovat iPhonessa, iPadissa ja Apple Watchissa, joissa on GPS. Siellä tallennetut sijainnit synkronoituvat Maciin iCloudin avulla. Valikkorivillä on komennot <span class="ui">Uusi hautausmaa</span>, <span class="ui">Tuo hautausmaa</span>, <span class="ui">Muokkaa hautausmaata</span>, <span class="ui">Syötä koordinaatit</span>, <span class="ui">Tallenna nykyinen näkymä</span>, <span class="ui">Arkisto</span> ja <span class="ui">Ohje</span>.</p>
+        </section>
 
-    <section class="card" id="live-activity">
-      <h2>Live-aktiviteetti, kun kävelet neulalle</h2>
-      <p>iPhonessa neulan pudottaminen käynnistää Live-aktiviteetin, joka näyttää etäisyyden neulaan ja vihreän nuolen, joka osoittaa sitä kohti. Se pysyy näytöllä kävellessäsi, myös puhelimen ollessa lukittuna tai käyttäessäsi toista appia.</p>
-      <dl class="faq">
-        <dt>Missä se näkyy</dt>
-        <dd>Lukitulla näytöllä ja Dynamic Islandissa niissä iPhone-malleissa, joissa se on. Pidä Dynamic Islandia painettuna nähdäksesi koko näkymän, jossa ovat neula, hautakartta, jolla se on, etäisyys, nuoli ja se, kuinka paljon neula voi poiketa. Se näkyy myös Smart Stackissa pariksi liitetyssä Apple Watchissa, jossa on watchOS 11 tai uudempi.</dd>
+        <section class="card" id="bundles-and-sync">
+          <h2>Paketit ja iCloud-synkronointi</h2>
+          <h3>Jaa hautausmaapaketti</h3>
+          <ol class="steps">
+            <li>Valitse <span class="ui">Jaa hautausmaapaketti</span> kohdassa <span class="ui">Muokkaa hautausmaata</span>, <span class="ui">Lisää</span> (<span class="ui">•••</span>) -valikosta tai pitämällä hautausmaata painettuna luettelossa.</li>
+            <li>Lähetä .zip-tiedosto miten haluat, esimerkiksi AirDropilla, Maililla tai Messagesilla. Siinä ovat hautausmaa ja kaikki sen hautakarttojen kuvat, mukaan lukien tasojen järjestys, piilotetut kartat, rajaukset ja teksti. Tallennetut sijainnit eivät ole koskaan mukana.</li>
+          </ol>
+          <p><span class="ui">Jaa tiedosto ilman kuvia</span> kohdassa Muokkaa hautausmaata (tai <span class="ui">Jaa hautausmaatiedosto (ei kuvia)</span> luettelon valikossa) lähettää vain kohdistukset. Se on paljon pienempi, ja toinen laite lisää jokaisen kuvan itse.</p>
 
-        <dt>Sen napauttaminen</dt>
-        <dd>Napauta Live-aktiviteettia iPhonessa palataksesi kyseisen hautausmaan satelliittinäkymään. Napauta kellossa Smart Stackin korttia avataksesi Cartographer-kellosovelluksen, joka ohjaa sinua jo samaan neulaan.</dd>
+          <h3>Tuo jonkun jakama hautausmaa</h3>
+          <ol class="steps">
+            <li>Napauta <span class="ui">Tuo hautausmaa</span> hautausmaaluettelon alareunassa tai avaa .zip-tiedosto ja valitse Cartographer.</li>
+            <li>Tarkista esikatselu. Jos sinulla on jo kyseinen hautausmaa, valitse <span class="ui">Korvaa</span> (sijaintisi ja hautausmaan nimi säilyvät) tai <span class="ui">Säilytä molemmat</span>. Muussa tapauksessa napauta <span class="ui">Tuo</span>.</li>
+            <li>Jos useita tiedostoja tuodaan kerralla, hautausmaat, jotka sinulla jo on, ohitetaan.</li>
+          </ol>
 
-        <dt>Kellosovelluksen avaaminen automaattisesti</dt>
-        <dd>Avaa kellossa Asetukset, sitten Smart Stack ja sitten Live-aktiviteetit. Ota Käynnistä Live-aktiviteetit automaattisesti käyttöön ja aseta Cartographer avaamaan appi. Sen jälkeen Cartographer-kellosovellus tulee esiin, kun nostat rannettasi neulan ollessa aktiivinen.</dd>
+          <h3>iCloud-synkronointi</h3>
+          <p>Kun olet kirjautunut iCloudiin ja iCloud Drive on käytössä, hautausmaasi, hautakarttasi, teksti ja tallennetut sijaintisi synkronoituvat iPhonesi, iPadisi ja Macisi välillä, ja hautausmaaluettelo kertoo, kun synkronointi on käytössä. Kartat ladataan taustalla, jotta ne toimivat ilman verkkoa hautausmaalla. Jos samaa hautausmaata muutetaan kahdella laitteella yhtä aikaa, molemmat versiot säilytetään, ja vanhemman nimen perään lisätään ”(kopio)”. Ilman iCloudia kaikki pysyy laitteella; jaa hautausmaapaketti varmuuskopioksi.</p>
+          <div class="callout">
+            <span class="callout-title">Kehitysversiot ja App Store -versiot</span>
+            iCloud Drive -synkronointi käyttää samoja tiedostoja Xcodesta, TestFlightista ja App Storesta asennetuissa versioissa, joten hautausmaasi siirtyvät niiden välillä.
+          </div>
+        </section>
 
-        <dt>Milloin se päättyy</dt>
-        <dd>Live-aktiviteetti päättyy, kun napautat Poista neula, kun hauta merkitään löytyneeksi Löytyi-painikkeella iPhonessa tai kellossa tai kun lopetat apin. Uuden neulan pudottaminen päivittää sen. Akun säästämiseksi se päättyy myös, kun iPhone on ollut lukittuna tai näyttänyt toista appia 30 minuuttia, tai 5 minuuttia sen jälkeen, kun olet saavuttanut neulan apin ollessa poissa näytöltä. Jos neula on yhä asetettuna, Live-aktiviteetti palaa, kun avaat Cartographerin uudelleen.</dd>
+        <section class="card" id="community-vault">
+          <h2>Yhteisön arkisto</h2>
+          <p>Yhteisön arkisto on julkinen kirjasto hautausmaista, jotka muut ovat kartoittaneet. Napauta <span class="ui">Arkisto</span> hautausmaaluettelon alareunassa avataksesi sen. Julkaiseminen ja ehdotukset vaativat, että olet kirjautunut iCloudiin.</p>
 
-        <dt>Sijainti puhelimen ollessa lukittuna</dt>
-        <dd>Kun pudotettu neula on aktiivinen iPhonessa, appi käyttää sijaintiasi myös silloin, kun puhelin on lukittu tai toinen appi on etualalla, joten Live-aktiviteetti sekä apin nuoli ja etäisyys pysyvät ajan tasalla. Sininen ilmaisin näkyy tämän aikana. Appi käyttää vain sijaintilupaa, jonka annoit apin käytön ajaksi, eikä koskaan pyydä lupaa käyttää sijaintiasi aina. Kun puhelin on lukittu tai toinen appi on etualalla, kompassi toimii edelleen, joten lukitun näytön nuoli kääntyy edelleen mukanasi. Tämä loppuu, kun napautat Poista neula, merkitset haudan löytyneeksi Löytyi-painikkeella iPhonessa tai kellossa, vaihdat toiseen hautausmaahan tai lopetat apin. Se loppuu myös akun säästämiseksi 30 minuutin kuluttua siitä, kun appi ei ole näytöllä, tai 5 minuuttia neulan saavuttamisen jälkeen, ja alkaa uudelleen, kun avaat Cartographerin. Sijaintisi pysyy laitteillasi.</dd>
+          <h3>Etsi ja lataa hautausmaa</h3>
+          <ol class="steps">
+            <li>Katso kohdasta <span class="ui">Lähellä minua</span>, käytä <span class="ui">Hae</span> hautausmaan nimellä tai paikkakunnalla tai avaa <span class="ui">Kartta</span> ja napauta neulaa. <span class="ui">Omat</span> luettelee hautausmaat, joita hallinnoit, ja lähettämäsi ehdotukset.</li>
+            <li>Avaa hautausmaa nähdäksesi sen hautakartat, kuka sitä hallinnoi ja sen historian.</li>
+            <li>Napauta <span class="ui">Lataa</span>. Se tallennetaan tavallisena hautausmaana, jota voit muuttaa; muutoksesi eivät koskaan koske julkista kopiota.</li>
+            <li>Jos sinulla on jo kyseinen hautausmaa, valitse <span class="ui">Korvaa</span> tai <span class="ui">Säilytä molemmat</span>.</li>
+          </ol>
+          <p>Kun lataamallasi hautausmaalla on uudempi versio arkistossa, sen näkymä tarjoaa <span class="ui">Päivitä</span>; <span class="ui">Ei nyt</span> piilottaa tämän, kunnes vielä uudempi versio ilmestyy. Jos muutit kopiotasi, se tarjoaa <span class="ui">Tallenna kopiona</span> tai <span class="ui">Korvaa</span> sen sijaan. Tulokset säilytetään jonkin aikaa; napauta <span class="ui">Päivitä</span> tarkistaaksesi uudelleen.</p>
 
-        <dt>Jos Live-aktiviteetti ei näy</dt>
-        <dd>Live-aktiviteetit voi poistaa käytöstä. Tarkista Asetukset, sitten Cartographer ja sitten Live-aktiviteetit. Live-aktiviteetti on vain iPhonessa.</dd>
-      </dl>
-    </section>
+          <h3>Julkaise hautausmaa</h3>
+          <ol class="steps">
+            <li>Avaa hautausmaa, napauta <span class="ui">Muokkaa hautausmaata</span> ja tallenna ensin mahdolliset muutokset.</li>
+            <li>Kohdassa <strong>Yhteisön arkisto</strong> napauta <span class="ui">Julkaise Yhteisön arkistoon</span>.</li>
+            <li>Jos hautausmaalla ei ole hautausmaan tunnusta, etsi hautausmaan sivu ja napauta <span class="ui">Käytä tätä hautausmaata</span>.</li>
+            <li>Tarkista, mikä tulee julkiseksi. Kohdassa <strong>Julkiseksi tuleva teksti</strong> poista käytöstä kaikki, mitä et halua jakaa. Löytyi-sijainnit ja henkilökohtaiset muistiinpanosi eivät ole koskaan mukana.</li>
+            <li>Paikan päällä oleva todiste tarvitaan: ole hautausmaalla tai sinulla on siellä tallennettu Löytyi-sijainti. Lisää valinnainen versiomuistiinpano, vahvista <span class="ui">Jaan vain karttoja, joita minulla on oikeus jakaa.</span>, hyväksy käyttöehdot ensimmäisellä kerralla ja napauta <span class="ui">Julkaise</span>.</li>
+          </ol>
+          <p>Ensimmäinen julkinen kopio tekee sinusta hautausmaan hallinnoijan. Uudelleen julkaiseminen tekee sen seuraavan version. Jos julkaisit testiarkistoon kehityksen aikana, julkaiseminen App Store- tai TestFlight-versiosta julkaisee sen siististi julkiseen arkistoon.</p>
 
-    <section class="card" id="faq">
-      <h2>Usein kysytyt kysymykset</h2>
-      <dl class="faq">
-        <dt>Mitä ”± 4 m” tarkoittaa kartalla?</dt>
-        <dd>Se kertoo, kuinka paljon kyseiseltä hautakartalta otettu haudan sijainti voi poiketa. Pisteillä kohdistetulle kartalle se on noin 1,6 kertaa keskimääräinen virhe plus 2 m. Käsin Pikakohdistuksella kohdistettu kartta näyttää tyypillisen virheen 8 m.</dd>
+          <h3>Ehdota päivitystä</h3>
+          <p>Jos joku toinen hallinnoi hautausmaata, Muokkaa hautausmaata näyttää <span class="ui">Ehdota päivitystä</span> sen sijaan. Tarkista muutokset, lisää valinnainen viesti hallinnoijalle ja napauta <span class="ui">Lähetä ehdotus</span>. Hallinnoija hyväksyy tai hylkää kunkin muutoksen.</p>
 
-        <dt>Missä yksiköissä etäisyydet näytetään?</dt>
-        <dd>iPhonessa ja iPadissa etäisyydet ja tarkkuusluvut noudattavat laitteesi Mittajärjestelmä-asetusta, joka on kohdassa Asetukset, Yleiset, Kieli ja alue. Kun valittuna on Yhdysvallat tai Yhdistynyt kuningaskunta, näet jalat ja mailit; kun valittuna on Metrinen, metrit ja kilometrit. Esimerkiksi etäisyys kävellessäsi neulalle, GPS-tarkkuus Löytyi-toiminnossa ja virheet Tarkassa kohdistuksessa käyttävät kaikki samaa järjestelmää. Apple Watch noudattaa samaa asetusta.</dd>
+          <h3>Tarkista ehdotukset</h3>
+          <p>Jos hallinnoit hautausmaata ja ehdotuksia odottaa, hautausmaa näyttää <span class="ui">Tarkista ehdotukset</span>, ja <span class="ui">Arkisto</span>-painikkeeseen tulee piste. Avaa ehdotus nähdäksesi kunkin muutoksen ennen ja jälkeen, poista käytöstä muutokset, joita et halua, ja napauta <span class="ui">Hyväksy kaikki</span>, <span class="ui">Hyväksy valitut</span> tai <span class="ui">Hylkää</span>. <span class="ui">Esikatselu</span> näyttää tuloksen ensin.</p>
 
-        <dt>Tarvitsenko internetyhteyden?</dt>
-        <dd>Satelliittikuvat ja hautausmaiden haku tarvitsevat sen. Hautausmaasi ja hautakarttasi tallennetaan appiin, ja kun iCloud on käytössä, ne ladataan taustalla, joten ne ovat käytettävissä, kun olet hautausmaalla.</dd>
+          <h3>Ota omistajuus</h3>
+          <p>Jos arkiston hautausmaalla ei ole hallinnoijaa, avaa se ja napauta <span class="ui">Ota omistajuus</span>. Tämä vaatii todisteen paikan päältä. Sen jälkeen julkaiset kopiosi ja vastaat sitä koskeviin ehdotuksiin.</p>
 
-        <dt>Mikä on Löytyi?</dt>
-        <dd>Kun olet haudalla, napauta Löytyi. Appi laskee noin 15 GPS-lukeman keskiarvon, kun seisot paikallasi, ja sitten napautat Tallenna sijainti. Voit halutessasi lisätä Muistomerkin tunnuksen ja Nimen. Kun samalla hautakartalla on kolme sijaintia, appi tarkentaa niiden perusteella kyseisen kartan kohdistusta. Sijaintisi näkyvät kohdassa ••• ja sitten Tallennetut sijainnit. Löytyi tarvitsee sijaintisi, joten jos se puuttuu, tarkista Asetuksista, että Sijainti on sallittu Cartographerille.</dd>
+          <h3>Ilmoita ongelmasta</h3>
+          <p>Ilmianna julkaistu kuva käyttämällä <span class="ui">Ilmianna</span> tai <span class="ui">Ilmianna tämä kuva</span> hautausmaan sivulla tai ehdotuksessa, valitse syy ja napauta <span class="ui">Lähetä ilmianto</span>. Tekijänoikeuksien haltijat ja kaikki, jotka tarvitsevat arkiston ylläpitäjää, voivat kirjoittaa osoitteeseen <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+        </section>
 
-        <dt>Miten saan hautausmaan avautumaan haluamaani näkymään?</dt>
-        <dd>Zoomaa ja kierrä karttaa haluamallasi tavalla ja valitse sitten •••-valikosta Tallenna nykyinen näkymä. Hautausmaa avautuu siitä lähtien kyseisellä keskipisteellä, zoomauksella ja kierrolla. Hautakarttojesi kohdistukset eivät muutu. Hautausmaat, jotka tallennettiin ennen tämän lisäämistä, avautuvat pohjoinen ylöspäin.</dd>
+        <section class="card" id="troubleshooting">
+          <h2>Vianmääritys ja UKK</h2>
+          <dl class="faq">
+            <dt>Tallenna näkyy harmaana Tarkassa kohdistuksessa.</dt>
+            <dd>Tarvitset vähintään kolme pistettä, tai yhden Kiinteällä mittakaavalla, ja sovituksen, joka onnistuu. Tarkista Muodonmuutosparametrien viesti. Esimerkiksi ”Pisteet ovat kaikki samalla suoralla” tarkoittaa, että sinun kannattaa lisätä piste sivuun.</dd>
 
-        <dt>Miten käytän Apple Watchia?</dt>
-        <dd>Pudota neula iPhonellasi, niin neula lähetetään kelloon. Kello näyttää nuolen ja etäisyyden. Se napauttaa rannettasi, kun neula saapuu, kun tulet lähelle ja kun saavut perille. Jos kellosovellus ei ole näytöllä mutta on yhä käynnissä, kun neula pudotetaan, lyhyt ”Neula pudotettu” -ilmoitus napauttaa rannettasi sen sijaan. Jos kellosovellus on kokonaan suljettu, neula saapuu silti kelloon, mutta kello ei napauta. Näet neulan silti kellon Live-aktiviteetissa, ja kellosovellus näyttää sen, kun avaat sen seuraavan kerran. iPhone itse ei värise, kun pudotat neulan. Kun kellosovellus ei ole näytöllä, se käyttää virtaa säästävää GPS:ää akun säästämiseksi ja lopettaa GPS:n käytön 30 minuutin kuluttua, 5 minuuttia sen jälkeen, kun olet saapunut ja jäänyt paikalle, tai kun Löytyi valmistuu kellossa tai tallennetaan iPhonessa. Kellosovelluksen avaaminen aloittaa ohjauksen uudelleen. Voit myös napauttaa Keskeytä ohjaus lopettaaksesi sijainnin käytön tai napauttaa Löytyi kellossa. Sijainti lähetetään iPhoneesi, ja kun appi on seuraavan kerran etualalla, voit tarkistaa sen ja napauttaa Tallenna sijainti tai Hylkää.</dd>
+            <dt>Karttani kääntyi vinoon, litistyi tai päätyi kauas väärään paikkaan.</dt>
+            <dd>Kaksi pistettä on todennäköisesti mennyt ristiin, esimerkiksi hautakartan piste 2 on yhdistetty pisteen 3 kohtaan satelliittinäkymässä. Katso virheluetteloa, poista huonoin piste ja yhdistä se uudelleen.</dd>
 
-        <dt>Miten iCloud-synkronointi toimii?</dt>
-        <dd>Jos olet kirjautunut iCloudiin ja iCloud Drive on käytössä, hautausmaasi, hautakarttasi ja tallennetut sijaintisi synkronoituvat iPhonesi ja iPadisi välillä, ja sivupalkki kertoo, kun se on käytössä. Tasojen järjestys, piilotetut kartat, rajaukset ja teksti ovat osa hautausmaata, joten nekin synkronoituvat. Jos samaa hautausmaata muutetaan kahdella laitteella yhtä aikaa, molemmat versiot säilytetään, ja vanhemman nimen perään lisätään ”(kopio)”. Ilman iCloudia kaikki pysyy laitteella. Varmuuskopioksi voit jakaa hautausmaapaketin.</dd>
+            <dt>Korvaako Pikakohdistus Tarkan kohdistuksen?</dt>
+            <dd>Kyllä, ne korvaavat toisensa. Jos tallennat Pikakohdistuksen Tarkan kohdistuksen jälkeen, yhdistetyt pisteet hylätään, ja Pikakohdistuksen näkymä varoittaa sinua ensin.</dd>
 
-        <dt>Miten jaan hautausmaan?</dt>
-        <dd>Valitse Jaa hautausmaapaketti kohdassa Muokkaa hautausmaata, •••-valikosta tai pitämällä hautausmaata painettuna luettelossa. Se luo yhden .zip-tiedoston, jossa ovat hautausmaa ja kaikki sen hautakartat, mukaan lukien tasojen järjestys, piilotetut kartat, rajaukset ja teksti. Avaa sinulle lähetetty paketti napauttamalla Tuo hautausmaa. Jaa tiedosto ilman kuvia lähettää vain kohdistukset, ja toinen laite lisää jokaisen kuvan itse. Tallennetut sijainnit eivät ole koskaan mukana.</dd>
+            <dt>Mitä ”± 4 m” tarkoittaa kartalla?</dt>
+            <dd>Se kertoo, kuinka paljon kyseiseltä hautakartalta otettu haudan sijainti voi poiketa. Pisteillä kohdistetulle kartalle se on noin 1,6 kertaa keskimääräinen virhe plus 2 m. Käsin Pikakohdistuksella kohdistettu kartta näyttää tyypillisen virheen 8 m.</dd>
 
-        <dt>Kartan pieni teksti näyttää sumealta, kun zoomaan sisään.</dt>
-        <dd>PDF-tiedostosta lisätyt kartat pysyvät terävinä kaikilla zoomaustasoilla. Jos kartta lisättiin kuvasta tai PDF-tiedostosta ennen kuin appi tallensi sivun, se ei pysy. Korjaa PDF-kartta avaamalla hautakartta ja käyttämällä Korvaa kuva saman PDF-sivun kanssa. Kohdistus säilyy, kun muoto on sama.</dd>
+            <dt>Kartan pieni teksti näyttää sumealta, kun zoomaan sisään.</dt>
+            <dd>PDF-tiedostosta lisätyt kartat pysyvät terävinä kaikilla zoomaustasoilla. Jos kartta lisättiin kuvasta, avaa hautakartta ja käytä <span class="ui">Korvaa kuva</span> saman PDF-sivun kanssa. Kohdistus säilyy, kun muoto on sama.</dd>
 
-        <dt>Tallenna näkyy harmaana Tarkassa kohdistuksessa.</dt>
-        <dd>Tarvitset vähintään kolme pistettä, tai yhden Kiinteällä mittakaavalla, ja sovituksen, joka onnistuu. Tarkista Muodonmuutosparametrien viesti. Esimerkiksi ”Pisteet ovat kaikki samalla suoralla” tarkoittaa, että sinun kannattaa lisätä piste sivuun.</dd>
+            <dt>Nuoli, etäisyys tai Löytyi puuttuu.</dt>
+            <dd>Sijainti voi olla pois käytöstä apilta. Tarkista Asetukset, sitten Tietosuoja ja suojaus, sitten Sijaintipalvelut, sitten Cartographer, ja salli sijainti apin käytön aikana. Macissa näitä ominaisuuksia ei näytetä, koska kävelyohjaus tarvitsee GPS:n.</dd>
 
-        <dt>Karttani kääntyi vinoon, litistyi tai päätyi kauas väärään paikkaan.</dt>
-        <dd>Kaksi pistettä on todennäköisesti mennyt ristiin, esimerkiksi hautakartan piste 2 on yhdistetty pisteen 3 kohtaan satelliittinäkymässä. Katso virheluetteloa, poista huonoin piste ja yhdistä se uudelleen.</dd>
+            <dt>Missä yksiköissä etäisyydet näytetään?</dt>
+            <dd>Etäisyydet noudattavat laitteesi Mittajärjestelmä-asetusta, joka on kohdassa Asetukset, Yleiset, Kieli ja alue. Kun valittuna on Yhdysvallat tai Yhdistynyt kuningaskunta, näet jalat ja mailit; kun valittuna on Metrinen, metrit ja kilometrit. Apple Watch noudattaa samaa asetusta.</dd>
 
-        <dt>Korvaako Pikakohdistus Tarkan kohdistuksen?</dt>
-        <dd>Kyllä, ne korvaavat toisensa. Jos tallennat Pikakohdistuksen Tarkan kohdistuksen jälkeen, yhdistetyt pisteet hylätään, ja Pikakohdistuksen näkymä varoittaa sinua ensin.</dd>
+            <dt>Tarvitsenko internetyhteyden?</dt>
+            <dd>Satelliittikuvat ja hautausmaiden haku tarvitsevat sen. Hautausmaasi ja hautakarttasi tallennetaan appiin, ja kun iCloud on käytössä, ne ladataan taustalla, joten ne ovat käytettävissä, kun olet hautausmaalla.</dd>
 
-        <dt>Missä tietoni säilytetään?</dt>
-        <dd>Hautausmaasi, hautakarttasi ja tallennetut sijaintisi pysyvät laitteellasi ja omassa iCloudissasi, jos käytät sitä. Niitä ei lähetetä meille. Apin poistaminen poistaa sen, mikä on tallennettu vain laitteelle.</dd>
+            <dt>Hautausmaani eivät synkronoidu laitteiden välillä.</dt>
+            <dd>Varmista, että jokainen laite on kirjautunut samaan iCloud-tiliin ja että iCloud Drive on käytössä. Hautausmaaluettelon alareuna kertoo, onko synkronointi käytössä vai onko hautausmaat tallennettu vain tälle laitteelle.</dd>
 
-        <dt>Onko apissa mainoksia tai apin sisäisiä ostoksia?</dt>
-        <dd>Ei. Graveyard Cartographerissa ei ole mainoksia eikä apin sisäisiä ostoksia.</dd>
-      </dl>
-    </section>
+            <dt>Missä tietoni säilytetään?</dt>
+            <dd>Hautausmaasi, hautakarttasi ja tallennetut sijaintisi pysyvät laitteellasi ja omassa iCloudissasi, jos käytät sitä. Niitä ei lähetetä meille. Apin poistaminen poistaa sen, mikä on tallennettu vain laitteelle.</dd>
 
-    <section class="card" id="contact">
-      <h2>Yhteystiedot</h2>
-      <p>Jos sinulla on kysymys, ongelma tai ehdotus, lähetä meille sähköpostia osoitteeseen <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>. Se on paras tapa tavoittaa meidät.</p>
-      <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Lähetä sähköpostia tukeen</a></p>
-    </section>
-  </main>
+            <dt>Onko apissa mainoksia tai apin sisäisiä ostoksia?</dt>
+            <dd>Ei. Graveyard Cartographerissa ei ole mainoksia eikä apin sisäisiä ostoksia.</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>Yhteystiedot</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>Apin tuki</h3>
+              <p>Kysymyksiä, ongelmia tai ehdotuksia Graveyard Cartographerista? Lähetä sähköpostia osoitteeseen <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>.</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Lähetä sähköpostia tukeen</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>Yhteisön arkisto</h3>
+              <p>Tekijänoikeushuolet tai mikä tahansa, joka tarvitsee arkiston ylläpitäjää: lähetä sähköpostia osoitteeseen <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/fi/">Graveyard Cartographerin yleiskatsaus</a> · <a href="/graveyard-cartographer/fi/privacy/">Tietosuojakäytäntö</a></p>
+          <a class="back-to-top" href="#top">Takaisin ylös</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
 
   <footer class="site">
     <div class="wrap">

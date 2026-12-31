@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Graveyard Cartographer サポート — Pine River Codeworks</title>
-  <meta name="description" content="Graveyard Cartographer アプリのヘルプと連絡先情報。">
+  <meta name="description" content="Graveyard Cartographer の手順付きヘルプ：墓地の追加と編集、区画図、トリミング、位置合わせ、テキストメモ、お墓の検索、共有、iCloud、コミュニティ保管庫。">
   <link rel="stylesheet" href="/styles.css">
   <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
   <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
 </head>
-<body>
+<body class="support-docs">
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
@@ -68,190 +69,471 @@
     </div>
   </nav>
 
-  <main class="wrap">
-    <h1>Graveyard Cartographer サポート</h1>
-    <p class="lede">区画図を衛星表示に合わせる方法などの Graveyard Cartographer のヘルプと、お問い合わせ方法。</p>
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">サポートガイド</p>
+      <h1>Graveyard Cartographer サポート</h1>
+      <p class="lede">Graveyard Cartographer のすべての機能についての手順付きヘルプ：墓地の追加と編集、区画図、トリミング、位置合わせ、テキストメモ、お墓の検索、共有、iCloud、コミュニティ保管庫。</p>
+    </header>
 
-    <section class="card">
-      <h2>Graveyard Cartographer の機能</h2>
-      <p>Graveyard Cartographer は、墓地事務所の区画図を衛星表示の上に重ねるので、地図上のお墓をタップしてその GPS 位置を取得できます。座標をコピーしたり、Apple マップで徒歩の道順を表示したり、矢印に従ってその場所へ行ったりできます。各墓地はアプリ内の 1 つの墓地となり、それぞれの墓地が自分の区画図をまとめて保持します。</p>
-      <p>アプリは iPhone と iPad で動作し、Apple Watch 用のコンパニオンアプリも付属しています。ホーム画面での名前は Cartographer です。iOS 17 以降が必要です。</p>
-    </section>
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="このページの内容">
+        <p class="support-sidebar-title">このページの内容</p>
+        <nav aria-label="サポート項目">
+          <ol>
+            <li><a href="#getting-started">はじめに</a></li>
+            <li class="nav-group" aria-hidden="true">墓地</li>
+            <li><a href="#add-graveyard">墓地を追加する</a></li>
+            <li><a href="#edit-graveyard">墓地を編集する</a></li>
+            <li class="nav-group" aria-hidden="true">区画図</li>
+            <li><a href="#add-plot-map">区画図を追加する</a></li>
+            <li><a href="#trim-photo">写真や地図をトリミングする</a></li>
+            <li><a href="#align-plot-map">区画図を位置合わせする</a></li>
+            <li><a href="#text-notes">テキストメモ</a></li>
+            <li class="nav-group" aria-hidden="true">墓地での使い方</li>
+            <li><a href="#find-a-grave">お墓を見つける</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch と Mac</a></li>
+            <li class="nav-group" aria-hidden="true">共有と同期</li>
+            <li><a href="#bundles-and-sync">バンドルと iCloud 同期</a></li>
+            <li><a href="#community-vault">コミュニティ保管庫</a></li>
+            <li class="nav-group" aria-hidden="true">その他のヘルプ</li>
+            <li><a href="#troubleshooting">トラブルシューティングとよくある質問</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ol>
+        </nav>
+      </aside>
 
-    <section class="card" id="getting-started">
-      <h2>はじめに</h2>
-      <dl class="faq">
-        <dt>1. 墓地を作成する</dt>
-        <dd>リストの上部にある + ボタンをタップします。墓地を名前や住所で検索するか、座標を入力するか、「現在地を使用」をタップします。次に「墓地を作成」をタップします。衛星表示が墓地の敷地を中心にして開きます。</dd>
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>項目へ移動</summary>
+          <nav aria-label="サポート項目">
+            <ol>
+              <li><a href="#getting-started">はじめに</a></li>
+              <li class="nav-group" aria-hidden="true">墓地</li>
+              <li><a href="#add-graveyard">墓地を追加する</a></li>
+              <li><a href="#edit-graveyard">墓地を編集する</a></li>
+              <li class="nav-group" aria-hidden="true">区画図</li>
+              <li><a href="#add-plot-map">区画図を追加する</a></li>
+              <li><a href="#trim-photo">写真や地図をトリミングする</a></li>
+              <li><a href="#align-plot-map">区画図を位置合わせする</a></li>
+              <li><a href="#text-notes">テキストメモ</a></li>
+              <li class="nav-group" aria-hidden="true">墓地での使い方</li>
+              <li><a href="#find-a-grave">お墓を見つける</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch と Mac</a></li>
+              <li class="nav-group" aria-hidden="true">共有と同期</li>
+              <li><a href="#bundles-and-sync">バンドルと iCloud 同期</a></li>
+              <li><a href="#community-vault">コミュニティ保管庫</a></li>
+              <li class="nav-group" aria-hidden="true">その他のヘルプ</li>
+              <li><a href="#troubleshooting">トラブルシューティングとよくある質問</a></li>
+              <li><a href="#contact">お問い合わせ</a></li>
+            </ol>
+          </nav>
+        </details>
 
-        <dt>2. 区画図を追加する</dt>
-        <dd>リストの墓地の下、または墓地画面の下部のストリップにある「区画図を追加」をタップします。写真、画像ファイル、または PDF のページを選びます。PDF の場合はページを選び、必要に応じて 90 度ずつ回転させます。1 つの墓地には必要なだけ区画図を入れられます。</dd>
+        <section class="card" id="getting-started">
+          <h2>はじめに</h2>
+          <p>Graveyard Cartographer は、墓地事務所の区画図を衛星表示の上に重ねるので、地図上のお墓をタップしてその GPS 位置を取得できます。座標をコピーしたり、Apple マップで徒歩の道順を表示したり、矢印に従ってその場所へ行ったりできます。各墓地はアプリ内の 1 つの墓地となり、それぞれの墓地が自分の区画図をまとめて保持します。</p>
+          <p>アプリは iPhone、iPad、Mac で動作し、Apple Watch 用のコンパニオンアプリも付属しています。ホーム画面での名前は Cartographer です。iOS 17 以降が必要です。</p>
+          <ol class="steps">
+            <li><strong>墓地を作成します。</strong> <span class="ui">+</span> ボタン（ラベルは <span class="ui">新しい墓地</span>）をタップして、墓地を探します。<a href="#add-graveyard">墓地を追加する</a>を参照してください。</li>
+            <li><strong>区画図を追加します。</strong> 墓地の下部のストリップで <span class="ui">区画図を追加</span> をタップし、写真、画像ファイル、または PDF のページを選びます。<a href="#add-plot-map">区画図を追加する</a>を参照してください。</li>
+            <li><strong>地図を位置合わせします。</strong> <span class="ui">クイック位置合わせ</span> で衛星表示の上の地図をドラッグ、ピンチ、回転するか、<span class="ui">精密位置合わせ</span> で目印を対応させます。<a href="#align-plot-map">区画図を位置合わせする</a>を参照してください。</li>
+            <li><strong>お墓を見つけます。</strong> 地図上でお墓がある場所をタップしてピンを置きます。下部のカードにその GPS 位置が表示されます。<a href="#find-a-grave">お墓を見つける</a>を参照してください。</li>
+            <li><strong>そこへ行きます。</strong> <span class="ui">コピー</span> または <span class="ui">経路</span> をタップし、矢印と距離に従って進み、お墓で <span class="ui">見つけた</span> をタップします。</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad：左側に墓地リスト、衛星表示に Sunset Memorial Gardens Cemetery。敷地の一部に 2 枚の区画図が重ねて描かれ、下部に地図のストリップと「衛星表示–区画図」スライダーがあります。">
+              </picture>
+              <figcaption>iPad 上の墓地。衛星表示の上に 2 枚の区画図が描かれています。下部のストリップには区画図と <span class="ui">区画図を追加</span> があります。</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad：墓地の衛星表示の上に重ねた区画図。下の道路や区画が見えるようにフェードしています。">
+              </picture>
+              <figcaption>衛星表示の上に位置合わせした区画図。<span class="ui">衛星表示</span>–<span class="ui">区画図</span> スライダーで両者の間をフェードします。</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">ヒント：出かける前に準備する</span>
+            インターネット接続が良い自宅で区画図を追加し、位置合わせしてください。地図はアプリに保存されるので、電波が弱い墓地でも利用できます。衛星画像自体の読み込みには接続が必要です。
+          </div>
+        </section>
 
-        <dt>3. 地図を位置合わせする</dt>
-        <dd>クイック位置合わせを使って、道路、通路、建物が一致するまで衛星表示の上で地図をドラッグ、ピンチ、回転し、「保存」をタップします。より正確に合わせるには、以下で説明する精密位置合わせを使います。リストには、各地図の状態（「未調整」「手動で調整済み」「ポイント数で調整済み」など）が表示されます。</dd>
+        <section class="card" id="add-graveyard">
+          <h2>墓地を追加する</h2>
+          <ol class="steps">
+            <li>墓地リストで、上部の <span class="ui">+</span> ボタンをタップします。iPad と Mac では <span class="ui">新しい墓地</span> と表示されます。<span class="ui">新しい墓地</span> の画面が開きます。</li>
+            <li><strong>墓地を探す</strong> の下で、<span class="ui">墓地の名前または住所</span> に墓地の名前または住所を入力し、<span class="ui">検索</span> をタップします。</li>
+            <li>正しい結果をタップします。その結果には <span class="ui">選択済み</span> と表示されます。</li>
+            <li>検索で見つからない場合は、代わりに <strong>または座標を入力</strong> を使います。緯度と経度を十進度で入力します（例：<span class="ui">43.0350, -82.4888</span>）。または、墓地にいるときに <span class="ui">現在地を使用</span> をタップします。</li>
+            <li><strong>墓地</strong> の下で、<span class="ui">墓地の名前</span> を確認または変更します。小さな衛星表示のプレビューに、選んだ場所が表示されます。</li>
+            <li><span class="ui">墓地を作成</span> をタップします。墓地が衛星表示で開き、敷地が中央に表示されます。</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">ヒント</span>
+            検索にはインターネット接続が必要です。接続がなくても、座標から墓地を作成できます。
+          </div>
+        </section>
 
-        <dt>4. お墓を見つける</dt>
-        <dd>墓地を開きます。位置合わせ済みの地図がすべて衛星表示の上に描画されます。スライダーで衛星表示と区画図の間をフェードします。地図上でお墓がある場所をタップしてピンを置くか（地図が重なっている場合、ピンは見えている一番上の地図に置かれます）、••• メニューから「座標を入力」を選んで緯度と経度を入力します。下部のカードには、ピンの GPS 位置、それがどの区画図上にあるか、その地図がどれだけずれている可能性があるかが表示されます。</dd>
+        <section class="card" id="edit-graveyard">
+          <h2>墓地を編集する</h2>
+          <p>墓地を開き、下部のカードにある <span class="ui">墓地を編集</span> をタップします（ピンが置かれていないときに表示されます）。リストの墓地をタッチして押さえたまま、<span class="ui">墓地を編集</span> を選ぶこともできます。</p>
 
-        <dt>5. そこへ行く</dt>
-        <dd>「コピー」をタップして座標をコピーするか、「経路」をタップして Apple マップで徒歩の道順を開きます。お墓の近くでは、矢印と距離に従って進みます。お墓に着いたら、「見つけた」をタップします。</dd>
-      </dl>
-    </section>
+          <h3>詳細を変更する</h3>
+          <ol class="steps">
+            <li><strong>名前：</strong> <span class="ui">墓地の名前</span> を変更します。</li>
+            <li><strong>墓地 ID：</strong> 記念サイトのページにある墓地の番号を入力するか、ページのリンクを貼り付けます。コミュニティ保管庫は、これを使って墓地を対応付けます。わからない場合は空のままにしてください。</li>
+            <li><strong>墓地のウェブサイト</strong> と <strong>オンライン区画記録：</strong> 墓地自身のページとオンラインの区画記録の、任意のウェブアドレスです。</li>
+            <li><strong>中心：</strong> <span class="ui">中心</span> をタップして地図を開き、衛星表示を開く場所をタップします。敷地の中央付近を選んでください。</li>
+            <li><strong>メモ：</strong> 墓地についての自分用のメモを残せます。</li>
+            <li><span class="ui">保存</span> をタップします。アプリは前の画面に戻ります。</li>
+          </ol>
 
-    <section class="card" id="precise-alignment">
-      <h2>精密位置合わせの説明</h2>
-      <p>精密位置合わせは、目印を対応させることで区画図を衛星表示に合わせます。区画図上のある場所をタップし、次に衛星表示の同じ場所をタップして、これを繰り返します。対応する点が 3 つ以上あると、アプリが最適な合わせ方を計算し、各点がどれだけずれているかを知らせるので、位置合わせの良さを確認し、間違っている点を修正できます。</p>
-      <p>必ず使う必要はありません。クイック位置合わせで十分なこともよくあります。お墓を数メートル以内の精度で特定したいときや、手作業では地図全体を同時に合わせられないときに、精密位置合わせが役立ちます。最も簡単に始めるには、まずクイック位置合わせを行います。すると、精密位置合わせは地図がすでに正しい向きに回転し、おおよそ配置された状態で開きます。</p>
+          <h3>墓地が開く表示を選ぶ</h3>
+          <ol class="steps">
+            <li>墓地を開き、希望の見え方になるまで地図を移動、拡大縮小、回転します。</li>
+            <li>上部の <span class="ui">その他</span>（<span class="ui">•••</span>）ボタンをタップし、<span class="ui">現在の表示を保存</span> を選びます。</li>
+            <li>短いメッセージで確認されます。「保存しました。… はこの表示で開きます。」それ以降、墓地はその中心、ズーム、回転で開きます。区画図の位置合わせは変わりません。</li>
+          </ol>
+          <p>同じ <span class="ui">その他</span> メニューには、<span class="ui">墓地全体を表示</span>、<span class="ui">ピンと現在地を表示</span>（ピンが置かれているとき）、<span class="ui">墓地バンドルを共有</span>、<span class="ui">保存した位置</span> があります。</p>
 
-      <dl class="faq">
-        <dt>目印の選び方</dt>
-        <dd>区画図と衛星表示の両方で見える場所を 3 〜 6 か所選びます。道路や車道の角、2 本の車道が交わる場所、建物、礼拝堂、霊廟の角、門、旗竿、生け垣の端などです。できれば地図の四隅近くなど、地図全体に散らばるように選びます。上から見えにくい墓標や木は避けてください。木は季節によっても変わります。</dd>
+          <h3>「墓地を編集」から共有または公開する</h3>
+          <p><span class="ui">共有</span> セクションには、<span class="ui">墓地バンドルを共有</span> と <span class="ui">画像なしでファイルを共有</span> があります（<a href="#bundles-and-sync">バンドルと iCloud 同期</a>を参照）。<span class="ui">コミュニティ保管庫</span> セクションには、墓地の状態と、公開または更新の提案をするためのボタンが表示されます（<a href="#community-vault">コミュニティ保管庫</a>を参照）。</p>
 
-        <dt>開き方</dt>
-        <dd>リストから区画図を開き、「精密位置合わせ」をタップします。リストの区画図をタッチして押さえたまま「精密位置合わせ」を選ぶこともできます。</dd>
+          <h3>墓地を削除する</h3>
+          <ol class="steps">
+            <li><span class="ui">墓地を編集</span> で、赤い <span class="ui">墓地を削除</span> ボタンをタップします。または、リストで墓地を左にスワイプして <span class="ui">削除</span> をタップするか、タッチして押さえたまま <span class="ui">墓地を削除…</span> を選びます。</li>
+            <li><span class="ui">墓地を削除</span> で確認します。区画図、その画像、保存した位置が削除されます。iCloud を使っている場合は、他のデバイスからも削除されます。</li>
+          </ol>
+        </section>
 
-        <dt>画面</dt>
-        <dd>区画図が片側（縦向きの iPhone では上側）に、衛星表示が反対側に表示されます。ピンチで拡大縮小、ドラッグで移動し、2 本の指で区画図を回転します。横のボタンで拡大縮小、90° 回転、地図全体の表示ができます。上部のストリップには次にタップするものが表示され、下部のバーには「ポイントを取り消す」と、「4 ポイント · 平均誤差 1.2 m」のような概要が表示されます。</dd>
+        <section class="card" id="add-plot-map">
+          <h2>区画図を追加する</h2>
+          <p>区画図は墓地の地図画像で、通常は墓地管理人から入手します。紙の地図の写真、画像ファイル、または PDF のページです。1 つの墓地には必要なだけ区画図を入れられます。</p>
+          <ol class="steps">
+            <li>墓地を開き、下部のストリップの端にある破線のタイル <span class="ui">区画図を追加</span> をタップします。</li>
+            <li><span class="ui">地図画像</span> の画面で、<span class="ui">写真から選ぶ</span> をタップしてすでにある写真や画像を使うか、<span class="ui">PDF または画像ファイルを選ぶ</span> をタップしてファイルを選びます。</li>
+            <li>複数ページの PDF では、<span class="ui">ページ … / …</span> を使ってページを選びます。</li>
+            <li>地図が横向きの場合は、直立するまで <span class="ui">時計回りに 90° 回転</span> をタップします。</li>
+            <li><span class="ui">この画像を使う</span> をタップします。区画図が追加され、その画面が開きます。そこで名前を変更できます。</li>
+            <li>衛星表示に合わせて位置合わせします。<a href="#align-plot-map">区画図を位置合わせする</a>を参照してください。</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">ヒント：PDF の地図は鮮明なまま</span>
+            PDF から追加した地図は、どれだけ拡大しても鮮明なままです。紙の地図の写真も使えます。端がゆがまないよう、正面から均一な光で撮影してください。
+          </div>
 
-        <dt>ポイントの対応</dt>
-        <dd>まず、区画図上の目印を正確にタップします。次に、衛星表示の同じ場所をタップします。衛星表示上のオレンジ色の ? は、現在の位置合わせが最初のタップの位置だと推定している場所を示します。これは目安にすぎないので、目印が実際にある場所をタップしてください。このペアは両方で緑の番号付きポイントになります。次の目印についても繰り返し、地図の周りを進めていきます。間違った場所をタップした場合は、「タップをキャンセル」で最初のタップが取り消され、「ポイントを取り消す」で最後のペアが削除されます。</dd>
+          <h3>区画図の画面</h3>
+          <p>ストリップの区画図のサムネイルをタップして開きます。ここでは名前の変更、画像の追加または置き換え（<span class="ui">画像を追加</span> または <span class="ui">画像を置き換え</span>）、位置合わせの状態の確認、<span class="ui">クイック位置合わせ</span> または <span class="ui">精密位置合わせ</span> を開くこと、トリミング、<strong>地図のクレジットまたは出典</strong> の追加ができます。名前とクレジットの変更を保持するには <span class="ui">保存</span> をタップします。</p>
 
-        <dt>保存</dt>
-        <dd>ポイントが 3 つあり、合わせ方がうまくいくと「保存」が使えるようになります。アプリはポイントと新しい位置合わせを保存し、前の画面に戻ります。「保存」をタップするまで何も変わらず、「戻る」を押すと以前の位置合わせがそのまま残ります。</dd>
+          <h3>地図の画像を置き換える</h3>
+          <p><span class="ui">画像を置き換え</span> をタップし、新しい画像を選びます。同じ形の置き換えでは位置合わせが保持されます。ぼやけた写真を墓地管理人の PDF に差し替え、文字を鮮明に保つときに使います。</p>
 
-        <dt>正確なポイントのためのヒント</dt>
-        <dd>タップする前に区画図と衛星表示の両方を拡大してください。タップの精度は、見えている範囲の精度に限られるからです。両方で同じ部分、たとえば同じ建物の同じ角をタップします。衛星写真は少し斜めから撮影されていることが多いので、礼拝堂や木のような高いものは傾いて見えます。建物が地面に接する場所や、道路の角のような平らな部分を使ってください。ポイントは最低 3 つ必要ですが、ちょうど足りる数のポイントでは、合わせ方が常に完璧に見えます。地図全体に散らばった 4 〜 6 個のポイントがあれば、実際に確認できます。</dd>
-      </dl>
-    </section>
+          <h3>区画図を削除する</h3>
+          <p>区画図の画面で、赤い <span class="ui">区画図を削除</span> ボタンをタップして確認します。地図、その画像、位置合わせが削除されます。記録した位置は残ります。</p>
+        </section>
 
-    <section class="card" id="reshape">
-      <h2>変形パラメータ</h2>
-      <p>「変形パラメータ」では、区画図がポイントに合うためにどのように形を変えてよいかを選び、どれだけ合っているかを表示します。iPad では地図の横のパネルです。iPhone ではシートとして開き、「完了」で閉じます。</p>
-      <dl class="faq">
-        <dt>形状を保持</dt>
-        <dd>通常の選択です。地図は全体として移動、回転、拡大縮小されますが、ゆがむことはありません。測量図や墓地事務所のほとんどの地図など、縮尺どおりに描かれた地図に最適です。</dd>
+        <section class="card" id="trim-photo">
+          <h2>写真や地図をトリミングする</h2>
+          <p>トリミングは、区画図のうち衛星表示の上に描画する部分を囲むので、残り（タイトル、凡例、写真の背景、隣接する領域）が邪魔になりません。画像自体は変更されません。</p>
+          <ol class="steps">
+            <li>ストリップの区画図のサムネイルをタップして開きます。</li>
+            <li><strong>トリミング</strong> の下で、<span class="ui">地図をトリミング</span> をタップします。形は地図全体を囲む長方形から始まります。</li>
+            <li>衛星表示に描画したい部分の周りに角をドラッグします。</li>
+            <li>長方形ではない形にするには、地図をタップしてポイントを追加します。取り除くには、ポイントを選択して <span class="ui">ポイントを削除</span> をタップします。</li>
+            <li><span class="ui">拡大</span> と <span class="ui">縮小</span> を使って、角を正確に配置します。<span class="ui">リセット</span> で長方形が元に戻ります。</li>
+            <li><span class="ui">保存</span> をタップします。</li>
+          </ol>
 
-        <dt>伸縮を許可</dt>
-        <dd>地図は一方向に他の方向より大きく伸びることもできます。縮尺どおりでないスケッチ地図や、斜めから撮影した紙の地図の写真に、散らばった 4 つ以上のポイントとともに使います。縮尺どおりのはずの地図が大きく伸びる必要がある場合、どこかのポイントが間違っている可能性が高く、伸びが大きいとパネルが警告します。</dd>
+          <h3>トリミングをオフにする、または削除する</h3>
+          <ul>
+            <li><strong>形を失わずに地図全体を見る：</strong> 区画図の画面で <span class="ui">衛星表示でトリミング</span> をオフにするか、ストリップの地図をタッチして押さえたまま <span class="ui">地図全体を表示</span> を選びます。再びオンにするには <span class="ui">衛星表示でトリミング</span> を選びます。</li>
+            <li><strong>形を削除する：</strong> 区画図の画面で赤い <span class="ui">トリミングを削除</span> ボタンをタップして確認します。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">知っておきたいこと</span>
+            区画図の画面と位置合わせの画面には、常に地図全体が表示されます。地図のトリミング範囲の外側に置かれたピンは、下に地図があればその地図に置かれます。
+          </div>
+        </section>
 
-        <dt>縮尺を固定</dt>
-        <dd>縮尺は入力した 1 ピクセルあたりのメートル数に固定され、ポイントは地図を移動および回転させるだけです。スケールバーなどから縮尺がわかっていて信頼できるが、目印が 1 つまたは 2 つしか見つからない場合に使います。</dd>
+        <section class="card" id="align-plot-map">
+          <h2>区画図を位置合わせする</h2>
+          <p>位置合わせは、区画図が地球上のどこにあるかをアプリに伝えます。ストリップから区画図を開きます。<strong>位置合わせ</strong> セクションには、状態（例：<em>未位置合わせ</em>、<em>手動で位置合わせ済み</em>、<em>4 ポイントで位置合わせ済み</em>）と、どれだけずれている可能性があるかが表示されます。</p>
 
-        <dt>縮尺、平均誤差、最悪のポイント</dt>
-        <dd>縮尺は、区画図の 1 ピクセルあたりの地上のメートル数です。平均誤差は、衛星表示でタップした場所と、合わせた地図が同じ場所を置く位置との間の典型的な距離です。約 2 m 未満は墓地としては非常に良好で、5 m を超える場合は何かがずれていることを意味します。最悪のポイントは、最も大きい 1 つの誤差です。</dd>
+          <h3 id="quick-align">クイック位置合わせ</h3>
+          <ol class="steps">
+            <li>区画図の画面で、<span class="ui">クイック位置合わせ</span> をタップします。</li>
+            <li>地図をドラッグして移動し、ピンチでサイズを変え、2 本の指で回転して、道路、車道、建物が衛星表示と一致するまで合わせます。ボタンで細かく調整できます：<span class="ui">回転</span>、<span class="ui">大きく</span>、<span class="ui">小さく</span>。</li>
+            <li>代わりに下の衛星表示を動かすには、<strong>ジェスチャの対象</strong> を <span class="ui">衛星表示を移動</span> に切り替え、その後 <span class="ui">地図画像を移動</span> に戻します。</li>
+            <li>他の地図やテキストを参考として下に表示したい場合は、<span class="ui">他の区画図を表示</span> をオンにします。</li>
+            <li><span class="ui">保存</span> をタップします。</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">注意</span>
+            クイック位置合わせと精密位置合わせは、互いに置き換えます。精密位置合わせの後にクイック位置合わせを保存すると、対応させたポイントは破棄され、クイック位置合わせの画面がまず警告します。
+          </div>
 
-        <dt>ポイントの削除</dt>
-        <dd>下部のバーで「変形パラメータ」をタップします。「ポイント」の下で、削除したいポイントを左にスワイプして「削除」をタップし、確認します。最後に追加したポイントを削除するには、下部のバーの「ポイントを取り消す」をタップすることもできます。合わせ方と誤差のリストはすぐに更新され、保存された位置合わせは「保存」をタップするまで変わりません。「ポイント 7」のようにデフォルトの名前のままのポイントは、削除後に地図に合わせて番号が振り直されます。自分で名前を付けたポイントは、その名前を保持します。</dd>
+          <h3 id="precise-alignment">精密位置合わせ</h3>
+          <p>精密位置合わせは目印を対応させます。区画図上のある場所をタップし、次に衛星表示の同じ場所をタップして、これを繰り返します。対応する点が 3 つ以上あると、アプリが最適な合わせ方を計算し、各点がどれだけずれているかを知らせます。お墓を数メートル以内の精度で特定したいときや、手作業では地図全体を同時に合わせられないときに役立ちます。最も簡単に始めるには、まずクイック位置合わせを行い、精密位置合わせが地図をすでに正しい向きにした状態で開くようにします。</p>
+          <ol class="steps">
+            <li>区画図の画面で、<span class="ui">精密位置合わせ</span> をタップします。区画図が片側（縦向きの iPhone では上側）に、衛星表示が反対側に表示されます。</li>
+            <li><strong>手順 1：</strong> 区画図上の目印（道路の角、建物の角、門など）を正確にタップします。</li>
+            <li><strong>手順 2：</strong> 衛星表示の同じ場所をタップします。オレンジ色の <strong>?</strong> は、現在の位置合わせが最初のタップ位置だと考えている場所を示します。これはヒントにすぎません。このペアは、両方に緑の番号付きポイントになります。</li>
+            <li>地図全体に散らばるように、できれば四隅近くで、さらに目印を対応させます。4 〜 6 個のポイントがあれば、合わせ方を実際に確認できます。</li>
+            <li>間違った場所をタップした場合は、<span class="ui">タップをキャンセル</span> で最初のタップが取り消され、<span class="ui">ポイントを取り消す</span> で最後のペアが削除されます。</li>
+            <li>ポイントが 3 つあり、合わせ方がうまくいったら <span class="ui">保存</span> をタップします。保存するまで何も変わらず、戻ると以前の位置合わせがそのまま残ります。</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad：精密位置合わせの画面。区画図が上、衛星表示が下にあり、墓地全体に散らばった 12 個の対応する緑の番号付きポイントが両方に表示されています。">
+              </picture>
+              <figcaption>精密位置合わせ：区画図（上）と衛星表示（下）で対応する番号付きポイント。</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad：精密位置合わせの上に表示された変形パラメータのシート。「形状を保持」「伸縮を許可」（チェック済み）「縮尺を固定」があり、結果に縮尺、平均誤差、最悪のポイントが表示されています。">
+              </picture>
+              <figcaption>変形パラメータ：地図の形の変え方を選び、合い具合を確認します。</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">正確なポイントのためのヒント</span>
+            タップする前に両方の表示を拡大してください。衛星写真では高いものが傾いて見えるので、道路の角や建物が地面に接する場所など、平らな部分を使います。墓標や木は避けてください。
+          </div>
 
-        <dt>各ポイントの誤差</dt>
-        <dd>すべてのポイントが誤差とともに、悪い順にリスト表示されます。他よりずっと悪いポイントには「要確認」と表示されます。これは通常、2 回のタップが同じ場所ではなかったことを意味します。そのポイントを削除し、より注意深く、または別の目印で対応させ直してください。すべての誤差が同じくらいで大きい場合は、地図が縮尺どおりでない可能性があるので、「伸縮を許可」を試してください。</dd>
-      </dl>
-    </section>
+          <h3 id="reshape">変形パラメータ</h3>
+          <p>精密位置合わせの下部バーにある <span class="ui">変形パラメータ</span> では、区画図がポイントに合うためにどのように形を変えてよいかを選び、合い具合を表示します。iPad と Mac では地図の横のパネルです。iPhone ではシートとして開き、<span class="ui">完了</span> で閉じます。</p>
+          <ul>
+            <li><strong>形状を保持：</strong> 通常の選択です。地図は全体として移動、回転、拡大縮小されますが、ゆがむことはありません。縮尺どおりに描かれた地図に最適です。</li>
+            <li><strong>伸縮を許可：</strong> 地図は一方の方向にもう一方より大きく伸びることがあります。縮尺どおりでないスケッチ地図や、斜めから撮った写真に、散らばった 4 つ以上のポイントとともに使います。</li>
+            <li><strong>縮尺を固定：</strong> 縮尺は入力したメートル/ピクセルの値のままになり、ポイントは地図の移動と回転だけを行います。縮尺は信頼できるが、目印が 1 つか 2 つしか見つからないときに使います。</li>
+          </ul>
+          <p><strong>縮尺</strong>、<strong>平均誤差</strong>、<strong>最悪のポイント</strong> が合い具合を要約します。平均誤差が約 2 m 未満なら墓地としては非常に良く、5 m を超えると何かがずれています。<strong>各ポイントの誤差</strong> の下では、すべてのポイントが悪い順に並び、他より大幅に悪いものは「要確認」と表示されます。</p>
+          <p>ポイントを削除するには、<span class="ui">変形パラメータ</span> を開き、<strong>ポイント</strong> の下でポイントを左にスワイプし、<span class="ui">削除</span> をタップして確認します。保存された位置合わせは、<span class="ui">保存</span> をタップするまで変わりません。</p>
 
-    <section class="card" id="layers">
-      <h2>レイヤー、トリミング、テキスト</h2>
-      <p>墓地に複数の区画図がある場合や、テキストを追加した場合、地図とテキストは衛星表示の上のレイヤーになります。どれを上にするかを選んだり、一部を非表示にしたり、地図を必要な部分にトリミングしたり、地図上にメモを書いたりできます。区画図の画像自体が変更されることはありません。</p>
-      <dl class="faq">
-        <dt>上に表示する地図の選択</dt>
-        <dd>墓地画面の下部のストリップにある地図のサムネイルをタッチして押さえたままにするか、リストの区画図をタッチして押さえたままにします。「最前面へ移動」を選ぶと他の地図より上に描画され、「最背面へ移動」を選ぶと下に描画されます。順序は墓地とともに保存されます。地図が重なっている場所にピンを置くと、見えている一番上の地図に置かれるので、カードにはその地図の名前と精度が表示されます。</dd>
+          <h3 id="layers">レイヤー：順序と非表示</h3>
+          <p>墓地に複数の区画図がある場合や、テキストを追加した場合、それらは衛星表示の上のレイヤーになります。</p>
+          <ul>
+            <li><strong>上に表示する地図：</strong> ストリップの地図のサムネイルをタッチして押さえたまま、<span class="ui">最前面へ移動</span> または <span class="ui">最背面へ移動</span> を選びます。地図が重なっている場所に置いたピンは、見えている一番上の地図に置かれます。</li>
+            <li><strong>地図を非表示にする：</strong> タッチして押さえたまま、<span class="ui">地図上で非表示</span> を選びます。地図はストリップに残り、薄く表示され、斜線付きの目のバッジが付きます。もう一度タッチして押さえたまま <span class="ui">地図上で表示</span> を選ぶと、再び表示されます。</li>
+            <li><strong>フェード：</strong> <span class="ui">衛星表示</span>–<span class="ui">区画図</span> スライダーをドラッグして、衛星表示と区画図の間をフェードします。</li>
+          </ul>
+        </section>
 
-        <dt>地図の非表示</dt>
-        <dd>同じタッチして押さえたまま表示するメニューで、「地図上で非表示」を選びます。地図は衛星表示の上に描画されなくなります。そのサムネイルはストリップとリストに残り、暗く表示され、斜線入りの目のバッジが付きます。元に戻すには、タッチして押さえたまま「地図上で表示」を選びます。非表示の地図は、ピンの「… の地図上」という名前には使われませんが、区画を検索するときには引き続き使われます。</dd>
+        <section class="card" id="text-notes">
+          <h2>テキストメモ</h2>
+          <p>テキストメモは、区画名や覚え書きなど、衛星表示の上に描かれるラベルです。区画図と同じくレイヤーですが、お墓を見つけるためには使われません。</p>
+          <h3>テキストを追加する</h3>
+          <ol class="steps">
+            <li>墓地を開き、下部のストリップで <span class="ui">区画図を追加</span> の横にある <span class="ui">テキストを追加</span> をタップします。</li>
+            <li><span class="ui">テキストを入力</span> にテキストを入力します。複数行にすることもできます。</li>
+            <li>パレットから色を選ぶか、任意の色のために <span class="ui">その他の色</span> をタップします。太さは <strong>標準</strong>、<strong>太字</strong>、または <strong>極太</strong> から選びます。</li>
+            <li><span class="ui">地図に配置</span> をタップします。ドラッグでテキストを移動し、ピンチでサイズを変え、2 本の指で回転します。ボタンで回転とサイズを細かく調整できます。</li>
+            <li><span class="ui">保存</span> をタップします。</li>
+          </ol>
+          <h3>テキストの変更、移動、削除</h3>
+          <ul>
+            <li>ストリップのテキストのサムネイルをタップすると、言葉、色、太さを変更できます。</li>
+            <li>タッチして押さえたまま、<span class="ui">テキストと色を編集</span>、<span class="ui">移動とサイズ変更</span>、<span class="ui">最前面へ移動</span>、<span class="ui">最背面へ移動</span>、<span class="ui">地図上で非表示</span>、または <span class="ui">テキストを削除…</span> を選びます。</li>
+            <li>テキストエディタでは、赤い <span class="ui">テキストを削除</span> ボタンで削除します。削除するときは、必ず先に確認を求められます。</li>
+          </ul>
+          <p>テキストには細い縁取りがあるので、草や木の上でも読めます。スライダーを動かすと、区画図と一緒にフェードします。</p>
+        </section>
 
-        <dt>地図のトリミング</dt>
-        <dd>1 枚の地図が別の地図を覆っている場合や、衛星表示では必要ないタイトル、凡例、隣接する領域が写っている場合は、区画図を開いて「地図をトリミング」をタップします。形は地図全体を囲む長方形から始まります。表示したい部分の周りに角をドラッグし、地図をタップしてポイントを追加し、ポイントを選択して「ポイントを削除」をタップすると取り除けます。「拡大」と「縮小」で角を正確に配置でき、「リセット」で長方形が元に戻ります。「保存」をタップして形を保持します。形の外側の部分は衛星表示でのみ除外されます。画像は変更されず、区画図の画面と位置合わせの画面には常に地図全体が表示されます。</dd>
+        <section class="card" id="find-a-grave">
+          <h2>お墓を見つける</h2>
+          <ol class="steps">
+            <li>墓地を開きます。位置合わせ済みの地図がすべて衛星表示の上に描画されます。スライダーで衛星表示と区画図の間をフェードします。</li>
+            <li>地図上でお墓がある場所をタップしてピンを置きます。または、下部のカードで <span class="ui">座標を入力</span> をタップし、緯度と経度を入力して（南と西は負の値）、<span class="ui">ピンを置く</span> をタップします。</li>
+            <li>カードには、ピンの GPS 位置、それがどの区画図上にあるか、その地図がどれだけずれている可能性があるかが表示されます。例：「Hartwell の地図上 · ± 4 m」。</li>
+            <li><span class="ui">コピー</span> をタップして座標をコピーするか、<span class="ui">経路</span> をタップして Apple マップで徒歩の道順を開きます。</li>
+            <li>お墓の近くでは、カードの矢印と距離に従って進みます。</li>
+            <li>お墓では、<span class="ui">見つけた</span> をタップして正確な位置を記録するか、<span class="ui">ピンを削除</span> をタップしてピンを消します。</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad：衛星表示の上の区画図に置かれた赤いピン。下のカードに座標、「コピー」と「経路」、距離と方向を示す青い矢印、「ピンを削除」、「見つけた」が表示されています。">
+              </picture>
+              <figcaption>置かれたピン。座標、<span class="ui">コピー</span>、<span class="ui">経路</span>、徒歩の矢印と距離、および <span class="ui">見つけた</span> が表示されています。</figcaption>
+            </figure>
+          </div>
 
-        <dt>トリミングのオフまたは削除</dt>
-        <dd>保存したトリミングは、デフォルトで衛星表示に使われます。形を失わずに地図全体を再び表示するには、区画図の画面で「衛星表示でトリミング」をオフにするか、ストリップまたはリストの地図をタッチして押さえたまま「地図全体を表示」を選びます。そのメニューの「衛星表示でトリミング」で再びオンになります。形を削除するには、区画図の画面で「トリミングを削除」をタップして確認します。地図のトリミング範囲の外側に置かれたピンは、下に地図があればその地図に置かれます。</dd>
+          <h3 id="found-it">「見つけた」と保存した位置</h3>
+          <ol class="steps">
+            <li>お墓に立ち、<span class="ui">見つけた</span> をタップします。じっとしている間、アプリが約 15 秒間 GPS 測定を平均します。</li>
+            <li>待てない場合は、<span class="ui">今ある位置を使う</span> をタップします。</li>
+            <li>位置が取得できたら、任意の <span class="ui">記念碑 ID</span> と <span class="ui">名前</span> を追加し、<span class="ui">位置を保存</span> または <span class="ui">破棄</span> をタップします。</li>
+          </ol>
+          <p>同じ区画図で 3 回位置を記録すると、アプリはそれらからその地図の位置合わせを調整します。記録した位置を見るには、<span class="ui">その他</span>（<span class="ui">•••</span>）をタップして <span class="ui">保存した位置</span> を選びます。そこで名前の変更、削除、書き出しができます。記録した位置はあなた自身のものです。iCloud で他のデバイスに同期されますが、共有する墓地やバンドルには含まれません。</p>
 
-        <dt>テキストの追加</dt>
-        <dd>ストリップの「区画図を追加」の横、またはリストの墓地の下にある「テキストを追加」をタップします。テキストを入力します。複数行にすることもできます。パレットから色を選ぶか、「その他の色」をタップして任意の色を選び、太さを「標準」「太字」「極太」から選びます。次に「地図に配置」をタップします。テキストが衛星表示の上に表示され、ドラッグで移動、ピンチでサイズ変更、2 本の指で回転できます。クイック位置合わせと同じ操作です。ボタンで回転とサイズを細かく調整できます。「保存」をタップして保持します。テキストには細い縁取りがあるので、草や木の上でも読めます。また、「衛星表示–区画図」スライダーを動かすと、区画図と一緒にフェードします。</dd>
+          <h3 id="live-activity">歩いている間のライブアクティビティ</h3>
+          <p>iPhone では、ピンを置くと、ピンまでの距離とピンを指す矢印を表示するライブアクティビティが始まります。ロック画面と Dynamic Island に表示され、電話がロックされていても表示されます。タップすると墓地に戻ります。<span class="ui">ピンを削除</span> をタップしたとき、お墓を見つけたと記録したとき、またはアプリを終了したときに終わります。表示されない場合は、「設定」、「Cartographer」、「ライブアクティビティ」の順に確認してください。</p>
+        </section>
 
-        <dt>テキストの変更または削除</dt>
-        <dd>ストリップのテキストのサムネイル、またはリストのテキストをタップすると、言葉、色、太さを変更できます。タッチして押さえたままにすると、「テキストと色を編集」「移動とサイズ変更」「最前面へ移動」「最背面へ移動」「地図上で非表示」「テキストを削除」を選べます。削除するときは必ず最初に確認を求められます。テキストは区画図と同じくレイヤーなので、地図の上にも下にも置けますが、お墓を見つけるためには使われません。</dd>
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch と Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>iPhone でピンを置きます。ピンは Watch に送られ、Watch には矢印と距離が表示されます。</li>
+            <li>Watch は、ピンが届いたとき、近づいたとき、到着したときに手首をタップします。</li>
+            <li>お墓では、Watch で <span class="ui">見つけた</span> をタップします。位置は iPhone に送られ、次に Cartographer が前面にあるときに確認して、<span class="ui">位置を保存</span> または <span class="ui">破棄</span> をタップできます。</li>
+            <li><span class="ui">案内を一時停止</span> をタップして位置情報の使用を停止し、<span class="ui">案内を再開</span> をタップして再開します。</li>
+          </ol>
+          <p>watchOS 11 以降のペアリングされた Apple Watch では、ライブアクティビティはスマートスタックにも表示されます。ピンが有効な間に Watch アプリを前面に出すには、Watch で「設定」、「スマートスタック」、「ライブアクティビティ」の順に開き、「ライブアクティビティを自動起動」をオンにし、Cartographer がアプリを開くように設定します。</p>
 
-        <dt>クイック位置合わせでの他の地図</dt>
-        <dd>クイック位置合わせは、地図を位置合わせしている間、他の区画図とテキストを非表示にするので、配置中の地図を覆うことはありません。「他の区画図を表示」をオンにすると、それらを下に参考として表示できます。</dd>
-      </dl>
-    </section>
+          <h3>Mac</h3>
+          <p>Mac アプリは墓地の準備用です。墓地と区画図の追加、位置合わせ、トリミング、テキストメモ、ピンを置くこと、<span class="ui">座標を入力</span>、<span class="ui">コピー</span>、<span class="ui">経路</span>、共有、コミュニティ保管庫は、同じように動作します。矢印と距離でピンまで歩くことと <span class="ui">見つけた</span> は、GPS がある iPhone、iPad、Apple Watch で使えます。そこで記録した位置は、iCloud で Mac に同期されます。メニューバーには、<span class="ui">新しい墓地</span>、<span class="ui">墓地を読み込む</span>、<span class="ui">墓地を編集</span>、<span class="ui">座標を入力</span>、<span class="ui">現在の表示を保存</span>、<span class="ui">保管庫</span>、<span class="ui">ヘルプ</span> のコマンドがあります。</p>
+        </section>
 
-    <section class="card" id="live-activity">
-      <h2>ピンまで歩く間のライブアクティビティ</h2>
-      <p>iPhone では、ピンを置くと、ピンまでの距離とピンを指す緑の矢印を表示するライブアクティビティが始まります。歩いている間、電話がロックされていても、別のアプリを使っていても、画面に表示され続けます。</p>
-      <dl class="faq">
-        <dt>表示される場所</dt>
-        <dd>ロック画面、および Dynamic Island がある iPhone では Dynamic Island に表示されます。Dynamic Island をタッチして押さえたままにすると、ピン、それが置かれている区画図、距離、矢印、ピンがどれだけずれている可能性があるかを含む全体表示が見られます。watchOS 11 以降のペアリングされた Apple Watch では、スマートスタックにも表示されます。</dd>
+        <section class="card" id="bundles-and-sync">
+          <h2>バンドルと iCloud 同期</h2>
+          <h3>墓地バンドルを共有する</h3>
+          <ol class="steps">
+            <li><span class="ui">墓地を編集</span>、<span class="ui">その他</span>（<span class="ui">•••</span>）メニュー、またはリストで墓地をタッチして押さえたまま、<span class="ui">墓地バンドルを共有</span> を選びます。</li>
+            <li>.zip ファイルは、AirDrop、メール、メッセージなど、好きな方法で送れます。墓地とすべての区画図の画像が含まれ、レイヤーの順序、非表示の地図、トリミング、テキストも含まれます。保存した位置は含まれません。</li>
+          </ol>
+          <p>「墓地を編集」の <span class="ui">画像なしでファイルを共有</span>（またはリストのメニューの <span class="ui">墓地ファイルを共有（画像なし）</span>）は、位置合わせだけを送ります。サイズははるかに小さく、相手のデバイスが各画像を自分で追加します。</p>
 
-        <dt>タップしたとき</dt>
-        <dd>iPhone でライブアクティビティをタップすると、その墓地の衛星表示に戻ります。Watch では、スマートスタックのカードをタップすると、すでに同じピンへ案内している Cartographer の Watch アプリが開きます。</dd>
+          <h3>誰かが共有した墓地を読み込む</h3>
+          <ol class="steps">
+            <li>墓地リストの下部で <span class="ui">墓地を読み込む</span> をタップするか、.zip ファイルを開いて Cartographer を選びます。</li>
+            <li>プレビューを確認します。その墓地がすでにある場合は、<span class="ui">置き換え</span>（記録した位置と墓地の名前は保持されます）または <span class="ui">両方を残す</span> を選びます。それ以外の場合は <span class="ui">読み込む</span> をタップします。</li>
+            <li>複数のファイルを一度に読み込むと、すでにある墓地はスキップされます。</li>
+          </ol>
 
-        <dt>Watch アプリを自動的に開く</dt>
-        <dd>Watch で「設定」、「スマートスタック」、「ライブアクティビティ」の順に開きます。「ライブアクティビティを自動起動」をオンにし、Cartographer がアプリを開くように設定します。それ以降、ピンが有効な間に手首を上げると、Cartographer の Watch アプリが前面に表示されます。</dd>
+          <h3>iCloud 同期</h3>
+          <p>iCloud Drive をオンにして iCloud にサインインしていると、墓地、区画図、テキスト、保存した位置が iPhone、iPad、Mac の間で同期され、墓地リストに同期の使用状況が表示されます。地図はバックグラウンドでダウンロードされるので、墓地でもオフラインで使えます。同じ墓地が 2 台のデバイスで同時に変更された場合、両方のバージョンが保持され、古いほうの名前の後に「（コピー）」が付きます。iCloud がない場合は、すべてデバイスに残ります。バックアップとして墓地バンドルを共有できます。</p>
+          <div class="callout">
+            <span class="callout-title">開発用ビルドと App Store ビルド</span>
+            iCloud Drive の同期は、Xcode、TestFlight、App Store からインストールしたビルドで同じファイルを使うので、墓地はそれらの間で引き継がれます。
+          </div>
+        </section>
 
-        <dt>終了するとき</dt>
-        <dd>ライブアクティビティは、「ピンを削除」をタップしたとき、iPhone または Watch で「見つけた」によってお墓が見つかったと記録されたとき、またはアプリを終了したときに終わります。新しいピンを置くと更新されます。バッテリーを節約するため、iPhone が 30 分間ロックされていたか別のアプリを表示していた後、またはアプリが画面に表示されていない状態でピンに到着してから 5 分後にも終了します。ピンがまだ設定されている場合は、Cartographer を再び開くとライブアクティビティが戻ります。</dd>
+        <section class="card" id="community-vault">
+          <h2>コミュニティ保管庫</h2>
+          <p>コミュニティ保管庫は、他の人が地図化した墓地の公開ライブラリです。墓地リストの下部で <span class="ui">保管庫</span> をタップして開きます。公開と提案には、iCloud へのサインインが必要です。</p>
 
-        <dt>電話がロックされている間の位置情報</dt>
-        <dd>iPhone で置いたピンが有効な間、アプリは電話がロックされているときや別のアプリが前面にあるときも位置情報を使い続けるので、ライブアクティビティとアプリ内の矢印と距離は最新の状態を保ちます。この間は青いインジケータが表示されます。アプリは、使用中のみの位置情報の許可だけを使い、常に位置情報を使う許可を求めることはありません。電話がロックされているときや別のアプリが前面にあるときもコンパスは動き続けるので、ロック画面の矢印はあなたの動きに合わせて回り続けます。これは、「ピンを削除」をタップしたとき、iPhone または Watch で「見つけた」によってお墓が見つかったと記録したとき、別の墓地に切り替えたとき、またはアプリを終了したときに停止します。また、バッテリーを節約するため、画面に表示されなくなってから 30 分後、またはピンに到着してから 5 分後にも停止し、Cartographer を開くと再開します。位置情報はお使いのデバイスにとどまります。</dd>
+          <h3>墓地を探してダウンロードする</h3>
+          <ol class="steps">
+            <li><span class="ui">近く</span> の下を見るか、墓地の名前または町で <span class="ui">検索</span> するか、<span class="ui">地図</span> を開いてピンをタップします。<span class="ui">自分の項目</span> には、管理している墓地と送った提案が一覧表示されます。</li>
+            <li>墓地を開くと、区画図、管理者、履歴を確認できます。</li>
+            <li><span class="ui">ダウンロード</span> をタップします。変更できる通常の墓地として保存されます。自分の変更が公開コピーに影響することはありません。</li>
+            <li>その墓地がすでにある場合は、<span class="ui">置き換え</span> または <span class="ui">両方を残す</span> を選びます。</li>
+          </ol>
+          <p>ダウンロードした墓地に保管庫の新しいバージョンがある場合、その画面に <span class="ui">アップデート</span> が表示されます。<span class="ui">今はしない</span> を選ぶと、さらに新しいバージョンが出るまで非表示になります。自分のコピーを変更している場合は、代わりに <span class="ui">コピーとして保存</span> または <span class="ui">置き換え</span> が表示されます。結果はしばらく保持されます。再確認するには <span class="ui">更新</span> をタップします。</p>
 
-        <dt>ライブアクティビティが表示されない場合</dt>
-        <dd>ライブアクティビティはオフにできます。「設定」、「Cartographer」、「ライブアクティビティ」の順に確認してください。ライブアクティビティは iPhone のみです。</dd>
-      </dl>
-    </section>
+          <h3>墓地を公開する</h3>
+          <ol class="steps">
+            <li>墓地を開き、<span class="ui">墓地を編集</span> をタップし、先に変更を保存してください。</li>
+            <li><strong>コミュニティ保管庫</strong> の下で、<span class="ui">コミュニティ保管庫に公開</span> をタップします。</li>
+            <li>墓地に墓地 ID がない場合は、墓地のページを探して <span class="ui">この墓地を使う</span> をタップします。</li>
+            <li>公開される内容を確認します。<strong>公開されるテキスト</strong> の下で、共有したくないものをオフにします。「見つけた」の位置と個人的なメモは含まれません。</li>
+            <li>現地での証明が必要です。墓地にいるか、そこで「見つけた」の位置を保存している必要があります。任意のバージョンメモを追加し、<span class="ui">共有する権利がある地図だけを共有します。</span> を確認し、初回は利用規約に同意して、<span class="ui">公開</span> をタップします。</li>
+          </ol>
+          <p>最初の公開コピーによって、あなたがその墓地の管理者になります。再度公開すると次のバージョンになります。開発中にテスト用の保管庫へ公開していた場合、App Store または TestFlight 版から公開すると、公開保管庫へ正しく公開されます。</p>
 
-    <section class="card" id="faq">
-      <h2>よくある質問</h2>
-      <dl class="faq">
-        <dt>地図上の「± 4 m」はどういう意味ですか？</dt>
-        <dd>その区画図から取得したお墓の位置がどれだけずれている可能性があるかを示します。ポイントで位置合わせした地図では、平均誤差の約 1.6 倍に 2 m を足した値です。クイック位置合わせで手動で位置合わせした地図では、典型的な誤差として 8 m が表示されます。</dd>
+          <h3>更新を提案する</h3>
+          <p>他の人が墓地を管理している場合、「墓地を編集」には代わりに <span class="ui">更新を提案</span> が表示されます。変更を確認し、管理者への任意のメモを追加して、<span class="ui">提案を送信</span> をタップします。管理者は各変更を承認または却下します。</p>
 
-        <dt>距離はどの単位で表示されますか？</dt>
-        <dd>iPhone と iPad では、距離と精度の数値は、デバイスの「設定」>「一般」>「言語と地域」にある「計測単位」の設定に従います。米国または英国の場合はフィートとマイル、メートル法の場合はメートルとキロメートルで表示されます。たとえば、ピンまで歩く間の距離、「見つけた」での GPS 精度、精密位置合わせでの誤差は、すべて同じ単位系を使います。Apple Watch も同じ設定に従います。</dd>
+          <h3>提案を確認する</h3>
+          <p>墓地を管理していて提案が待っている場合、墓地に <span class="ui">提案を確認</span> が表示され、<span class="ui">保管庫</span> ボタンに点が付きます。提案を開くと、各変更の前後を確認し、不要な変更をオフにして、<span class="ui">すべて承認</span>、<span class="ui">選択項目を承認</span>、または <span class="ui">却下</span> をタップできます。<span class="ui">プレビュー</span> で結果を先に確認できます。</p>
 
-        <dt>インターネット接続は必要ですか？</dt>
-        <dd>衛星画像と墓地の検索には必要です。墓地と区画図はアプリに保存され、iCloud がオンの場合はバックグラウンドでダウンロードされるので、墓地にいるときも利用できます。</dd>
+          <h3>管理を引き継ぐ</h3>
+          <p>保管庫の墓地に管理者がいない場合は、開いて <span class="ui">管理を引き継ぐ</span> をタップします。これには現地での証明が必要です。その後、自分のコピーを公開し、それに対する提案に答えます。</p>
 
-        <dt>「見つけた」とは何ですか？</dt>
-        <dd>お墓に着いたら「見つけた」をタップします。じっとしている間にアプリが約 15 回の GPS 測定を平均し、その後、任意の記念碑 ID と任意の名前を付けて「位置を保存」をタップします。同じ区画図で 3 回位置を記録すると、アプリはそれらからその地図の位置合わせを調整します。記録した位置は、••• の「保存した位置」に一覧表示されます。「見つけた」には位置情報が必要なので、表示されない場合は、「設定」で Cartographer に位置情報が許可されているか確認してください。</dd>
+          <h3>問題を報告する</h3>
+          <p>公開された画像を通報するには、墓地のページまたは提案で <span class="ui">通報</span> または <span class="ui">この画像を通報</span> を使い、理由を選んで <span class="ui">報告を送信</span> をタップします。著作権者や、保管庫の管理者への連絡が必要な人は、<a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a> まで書けます。</p>
+        </section>
 
-        <dt>墓地を希望の表示で開くにはどうすればいいですか？</dt>
-        <dd>好きなように地図を拡大縮小して回転し、••• メニューから「現在の表示を保存」を選びます。それ以降、墓地はその中心、ズーム、回転で開きます。区画図の位置合わせは変わりません。この機能が追加される前に保存された墓地は、北を上にして開きます。</dd>
+        <section class="card" id="troubleshooting">
+          <h2>トラブルシューティングとよくある質問</h2>
+          <dl class="faq">
+            <dt>精密位置合わせで「保存」がグレー表示になっています。</dt>
+            <dd>少なくとも 3 つのポイント（「縮尺を固定」の場合は 1 つ）、およびうまくいく合わせ方が必要です。「変形パラメータ」のメッセージを確認してください。たとえば、「ポイントがすべて一直線上にあります」は、横にずれた位置にポイントを追加すべきことを意味します。</dd>
 
-        <dt>Apple Watch はどう使いますか？</dt>
-        <dd>iPhone でピンを置くと、ピンが Watch に送られます。Watch には矢印と距離が表示されます。ピンが届いたとき、近づいたとき、到着したときに手首をタップします。ピンを置いたときに Watch アプリが画面に表示されていないがまだ動作している場合は、代わりに短い「ピンを置きました」通知が手首をタップします。Watch アプリが完全に終了している場合、ピンは Watch に届きますが、Watch はタップしません。それでも Watch のライブアクティビティでピンを見ることができ、次に Watch アプリを開いたときに表示されます。ピンを置いたときに iPhone 自体は振動しません。Watch アプリが画面に表示されていない間は、バッテリーを節約するために省電力の GPS を使い、30 分後、到着してそこに留まってから 5 分後、または「見つけた」が Watch で完了したか iPhone で保存されたときに GPS の使用を停止します。Watch アプリを開くと案内が再開します。「案内を一時停止」をタップして位置情報を停止したり、Watch で「見つけた」をタップしたりすることもできます。位置は iPhone に送られ、次にアプリが前面にあるときに確認して、「位置を保存」または「破棄」をタップできます。</dd>
+            <dt>地図がねじれたり、つぶれたり、大きくずれたりしました。</dt>
+            <dd>2 つのポイントが入れ替わっている可能性があります。たとえば、区画図のポイント 2 が衛星表示のポイント 3 の場所と対応している場合です。誤差のリストを見て、最も悪いポイントを削除し、対応させ直してください。</dd>
 
-        <dt>iCloud の同期はどのように機能しますか？</dt>
-        <dd>iCloud Drive をオンにして iCloud にサインインしていると、墓地、区画図、保存した位置が iPhone と iPad の間で同期され、サイドバーに使用中かどうかが表示されます。レイヤーの順序、非表示の地図、トリミング、テキストは墓地の一部なので、これらも同期されます。同じ墓地が 2 台のデバイスで同時に変更された場合、両方のバージョンが保持され、古いほうの名前の後に「（コピー）」が付きます。iCloud がない場合は、すべてデバイスに残ります。バックアップとして、墓地のバンドルを共有できます。</dd>
+            <dt>クイック位置合わせは精密位置合わせを置き換えますか？</dt>
+            <dd>はい、互いに置き換えます。精密位置合わせの後にクイック位置合わせを保存すると、対応させたポイントは破棄され、クイック位置合わせの画面がまず警告します。</dd>
 
-        <dt>墓地を共有するにはどうすればいいですか？</dt>
-        <dd>「墓地を編集」、••• メニュー、またはリストの墓地をタッチして押さえたままにして、「墓地バンドルを共有」を選びます。墓地とすべての区画図を含む 1 つの .zip ファイルが作成され、レイヤーの順序、非表示の地図、トリミング、テキストも含まれます。誰かから送られたバンドルを開くには、「墓地を読み込む」をタップします。「画像なしでファイルを共有」は位置合わせだけを送り、もう一方のデバイスが各画像を自分で追加します。保存した位置は含まれません。</dd>
+            <dt>地図上の「± 4 m」はどういう意味ですか？</dt>
+            <dd>その区画図から取得したお墓の位置がどれだけずれている可能性があるかを示します。ポイントで位置合わせした地図では、平均誤差の約 1.6 倍に 2 m を足した値です。クイック位置合わせで手動で位置合わせした地図では、典型的な誤差として 8 m が表示されます。</dd>
 
-        <dt>拡大すると地図の小さな文字がぼやけて見えます。</dt>
-        <dd>PDF から追加した地図は、どの倍率でも鮮明なままです。画像から追加した地図や、アプリがページを保存する前の PDF から追加した地図は、そうなりません。PDF の地図を修正するには、区画図を開いて、同じ PDF ページで「画像を置き換え」を使います。形が同じであれば、位置合わせは保持されます。</dd>
+            <dt>拡大すると地図の小さな文字がぼやけて見えます。</dt>
+            <dd>PDF から追加した地図は、どの倍率でも鮮明なままです。写真から追加した地図の場合は、区画図を開き、同じ PDF ページで <span class="ui">画像を置き換え</span> を使います。形が同じなら位置合わせは保持されます。</dd>
 
-        <dt>精密位置合わせで「保存」がグレー表示になっています。</dt>
-        <dd>少なくとも 3 つのポイント（「縮尺を固定」の場合は 1 つ）、およびうまくいく合わせ方が必要です。「変形パラメータ」のメッセージを確認してください。たとえば、「ポイントがすべて一直線上にあります」は、横にずれた位置にポイントを追加すべきことを意味します。</dd>
+            <dt>矢印、距離、または「見つけた」が表示されません。</dt>
+            <dd>アプリの位置情報がオフになっている可能性があります。「設定」、「プライバシーとセキュリティ」、「位置情報サービス」、「Cartographer」の順に確認し、アプリの使用中の位置情報を許可してください。Mac では、徒歩の案内に GPS が必要なため、これらの機能は表示されません。</dd>
 
-        <dt>地図がねじれたり、つぶれたり、大きくずれたりしました。</dt>
-        <dd>2 つのポイントが入れ替わっている可能性があります。たとえば、区画図のポイント 2 が衛星表示のポイント 3 の場所と対応している場合です。誤差のリストを見て、最も悪いポイントを削除し、対応させ直してください。</dd>
+            <dt>距離はどの単位で表示されますか？</dt>
+            <dd>距離は、デバイスの「設定」>「一般」>「言語と地域」にある「計測単位」の設定に従います。米国または英国の場合はフィートとマイル、メートル法の場合はメートルとキロメートルで表示されます。Apple Watch も同じ設定に従います。</dd>
 
-        <dt>クイック位置合わせは精密位置合わせを置き換えますか？</dt>
-        <dd>はい、互いに置き換えます。精密位置合わせの後にクイック位置合わせを保存すると、対応させたポイントは破棄され、クイック位置合わせの画面がまず警告します。</dd>
+            <dt>インターネット接続は必要ですか？</dt>
+            <dd>衛星画像と墓地の検索には必要です。墓地と区画図はアプリに保存され、iCloud がオンの場合はバックグラウンドでダウンロードされるので、墓地にいるときも利用できます。</dd>
 
-        <dt>データはどこに保存されますか？</dt>
-        <dd>墓地、区画図、保存した位置は、お使いのデバイスと、使用している場合はご自身の iCloud にとどまります。私たちに送信されることはありません。アプリを削除すると、デバイスにのみ保存されているものが削除されます。</dd>
+            <dt>墓地がデバイス間で同期されません。</dt>
+            <dd>各デバイスが同じ iCloud アカウントにサインインし、iCloud Drive がオンになっていることを確認してください。墓地リストの下部に、同期が使われているか、墓地がこのデバイスにのみ保存されているかが表示されます。</dd>
 
-        <dt>アプリに広告やアプリ内課金はありますか？</dt>
-        <dd>いいえ。Graveyard Cartographer には広告もアプリ内課金もありません。</dd>
-      </dl>
-    </section>
+            <dt>データはどこに保存されますか？</dt>
+            <dd>墓地、区画図、保存した位置は、お使いのデバイスと、使用している場合はご自身の iCloud にとどまります。私たちに送信されることはありません。アプリを削除すると、デバイスにのみ保存されているものが削除されます。</dd>
 
-    <section class="card" id="contact">
-      <h2>お問い合わせ</h2>
-      <p>ご質問、問題、ご提案がある場合は、<a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a> までメールでお知らせください。これが最も確実にご連絡いただける方法です。</p>
-      <p><a class="btn" href="mailto:support@pinerivercodeworks.com">サポートにメールする</a></p>
-    </section>
-  </main>
+            <dt>アプリに広告やアプリ内課金はありますか？</dt>
+            <dd>いいえ。Graveyard Cartographer には広告もアプリ内課金もありません。</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>お問い合わせ</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>アプリのサポート</h3>
+              <p>Graveyard Cartographer についての質問、問題、提案はありますか? <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a> までメールしてください。</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">サポートにメールする</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>コミュニティ保管庫</h3>
+              <p>著作権に関する懸念、または保管庫の管理者への連絡が必要な場合は、<a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a> までメールしてください。</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/ja/">Graveyard Cartographer の概要</a> · <a href="/graveyard-cartographer/ja/privacy/">プライバシーポリシー</a></p>
+          <a class="back-to-top" href="#top">ページの先頭へ</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
 
   <footer class="site">
     <div class="wrap">

@@ -1,9 +1,9 @@
 {
  "Flex Fuel — Pine River Codeworks": "Flex Fuel — Pine River Codeworks",
- "Flex Fuel compares E85 and gasoline by cost per mile, so you can see which fuel is cheaper before you fill up, and shows E85 stations near you on a map. A paid iPhone and iPad app with no ads.": "Flex Fuel vergleicht E85 und Benzin anhand der Kosten pro Meile, damit du vor dem Tanken siehst, welcher Kraftstoff g\u00fcnstiger ist. Eine kostenpflichtige App f\u00fcr iPhone und iPad ohne Werbung.",
+ "Flex Fuel compares E85 and gasoline by cost per mile, so you can see which fuel is cheaper before you fill up, and shows E85 stations near you on a map. A paid iPhone and iPad app with no ads.": "Flex Fuel vergleicht E85 und Benzin anhand der Kosten pro Meile, damit du vor dem Tanken siehst, welcher Kraftstoff günstiger ist. Eine kostenpflichtige App für iPhone und iPad ohne Werbung.",
  "Know which fuel is cheaper per mile before you fill up.": "Sieh vor dem Tanken, welcher Kraftstoff pro Meile günstiger ist.",
  "Home": "Startseite",
- "Flex Fuel app banner: the Flex Fuel gas pump logo centered between the E85 and gasoline logos on a blue background.": "Banner der App Flex Fuel: das Flex-Fuel-Logo mit einer Zapfs\u00e4ule, mittig zwischen den Logos von E85 und Benzin auf blauem Hintergrund.",
+ "Flex Fuel app banner: the Flex Fuel gas pump logo centered between the E85 and gasoline logos on a blue background.": "Banner der App Flex Fuel: das Flex-Fuel-Logo mit einer Zapfsäule, mittig zwischen den Logos von E85 und Benzin auf blauem Hintergrund.",
  "iPhone and iPad": "iPhone und iPad",
  "E85 or gasoline? Know which fuel is cheaper per mile.": "E85 oder Benzin? Sieh, welcher Kraftstoff pro Meile günstiger ist.",
  "Enter the price and your miles per gallon for each fuel, and Flex Fuel shows the cost per mile side by side — so you can decide before you fill up.": "Gib für jeden Kraftstoff den Preis und deine Meilen pro Gallone ein, und Flex Fuel zeigt die Kosten pro Meile nebeneinander – so kannst du dich vor dem Tanken entscheiden.",
@@ -41,7 +41,7 @@
  "Pricing": "Preis",
  "Flex Fuel is a paid app. It has no advertisements and no in-app purchases.": "Flex Fuel ist eine kostenpflichtige App. Sie enthält keine Werbung und keine In-App-Käufe.",
  "<a href=\"/flex-fuel/support/\">Support</a>\n      <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>\n      <a href=\"/\">Pine River Codeworks</a>": "<a href=\"/flex-fuel/support/\">Support</a>\n      <a href=\"/flex-fuel/privacy/\">Datenschutzerklärung</a>\n      <a href=\"/\">Pine River Codeworks</a>",
- "&copy; 2026 James Ellis, doing business as Pine River Codeworks.": "&copy; 2026 James Ellis, handelnd unter dem Namen Pine River Codeworks.",
+ "&copy; 2026 Pine River Codeworks LLC.": "&copy; 2026 Pine River Codeworks LLC.",
  "Flex Fuel Support — Pine River Codeworks": "Flex Fuel Support — Pine River Codeworks",
  "Help and contact information for the Flex Fuel app.": "Hilfe und Kontaktinformationen für die App Flex Fuel.",
  "Flex Fuel Support": "Flex Fuel Support",
@@ -67,7 +67,7 @@
  "Contact": "Kontakt",
  "If you have a question, a problem, or a suggestion, email us at <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a>. That is the best way to reach us.": "Wenn du eine Frage, ein Problem oder einen Vorschlag hast, schreib uns eine E-Mail an <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a>. Das ist der beste Weg, uns zu erreichen.",
  "<a class=\"btn\" href=\"mailto:support@pinerivercodeworks.com\">Email support</a>": "<a class=\"btn\" href=\"mailto:support@pinerivercodeworks.com\">E-Mail an den Support</a>",
- "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>": "&copy; 2026 James Ellis, handelnd unter dem Namen Pine River Codeworks. <a href=\"/flex-fuel/privacy/\">Datenschutzerklärung</a>",
+ "&copy; 2026 Pine River Codeworks LLC. <a href=\"/flex-fuel/privacy/\">Privacy Policy</a>": "&copy; 2026 Pine River Codeworks LLC. <a href=\"/flex-fuel/privacy/\">Datenschutzerklärung</a>",
  "Flex Fuel Privacy Policy — Pine River Codeworks": "Datenschutzerklärung für Flex Fuel — Pine River Codeworks",
  "Privacy policy for the Flex Fuel app from Pine River Codeworks.": "Datenschutzerklärung für die App Flex Fuel von Pine River Codeworks.",
  "Flex Fuel Privacy Policy": "Datenschutzerklärung für Flex Fuel",
@@ -89,5 +89,5 @@
  "Changes to this policy": "Änderungen dieser Erklärung",
  "If this privacy policy changes, we will post the updated policy on this page with a new effective date. Continued use of the app after a change means you accept the updated policy.": "Wenn sich diese Datenschutzerklärung ändert, veröffentlichen wir die aktualisierte Erklärung auf dieser Seite mit einem neuen Gültigkeitsdatum. Die weitere Nutzung der App nach einer Änderung bedeutet, dass du die aktualisierte Erklärung akzeptierst.",
  "Questions about this policy can be sent to <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a> or through the <a href=\"/flex-fuel/support/#contact\">Flex Fuel support page</a>.": "Fragen zu dieser Erklärung können an <a href=\"mailto:support@pinerivercodeworks.com\">support@pinerivercodeworks.com</a> oder über die <a href=\"/flex-fuel/support/#contact\">Support-Seite von Flex Fuel</a> gesendet werden.",
- "&copy; 2026 James Ellis, doing business as Pine River Codeworks. <a href=\"/flex-fuel/support/\">Support</a>": "&copy; 2026 James Ellis, handelnd unter dem Namen Pine River Codeworks. <a href=\"/flex-fuel/support/\">Support</a>"
+ "&copy; 2026 Pine River Codeworks LLC. <a href=\"/flex-fuel/support/\">Support</a>": "&copy; 2026 Pine River Codeworks LLC. <a href=\"/flex-fuel/support/\">Support</a>"
 }

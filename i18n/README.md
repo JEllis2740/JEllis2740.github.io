@@ -11,7 +11,7 @@ Don't hand-edit the generated HTML; edit the sources here and regenerate.
 - `templates/<app>-<page>.html`: snapshot of the English page the template was made from.
 - `templates/<app>-<page>.tpl.html`: the same page with `{{t:English text}}` placeholders.
 - `strings/<app>/_source.en.json`: every translatable English string, in page order.
-- `strings/<app>/<lang>.json`: `{ "English text": "translation" }`. Paragraphs that contain links include the `<a ...>` markup, so the link can move to fit the language. Keep every `href` unchanged.
+- `strings/<app>/<lang>.json`: `{ "English text": "translation" }`. Paragraphs that contain links include the `<a ...>` markup, so the link can move to fit the language. Blocks with inline `<span>`, `<strong>`, or `<em>` markup are kept whole for the same reason. Keep every `href` unchanged.
 - `lang-switch.css`: styling for the language switcher bar.
 
 Review quotes, reviewer names, and product names are not placeholders; they stay as written.

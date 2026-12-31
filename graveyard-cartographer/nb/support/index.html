@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Kundestøtte for Graveyard Cartographer — Pine River Codeworks</title>
-  <meta name="description" content="Hjelp og kontaktinformasjon for appen Graveyard Cartographer.">
+  <meta name="description" content="Trinnvis hjelp for Graveyard Cartographer: legge til og redigere kirkegårder, gravkart, beskjæring, tilpasning, tekstnotater, finne en grav, deling, iCloud og Fellesskapsarkivet.">
   <link rel="stylesheet" href="/styles.css">
   <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
@@ -31,8 +31,9 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
   <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
 </head>
-<body>
+<body class="support-docs">
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
@@ -68,190 +69,471 @@
     </div>
   </nav>
 
-  <main class="wrap">
-    <h1>Kundestøtte for Graveyard Cartographer</h1>
-    <p class="lede">Hjelp for Graveyard Cartographer, blant annet hvordan du tilpasser et gravkart til satellitten, og en måte å komme i kontakt med oss på.</p>
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">Kundestøtteveiledning</p>
+      <h1>Kundestøtte for Graveyard Cartographer</h1>
+      <p class="lede">Trinnvis hjelp for hver del av Graveyard Cartographer: legge til og redigere kirkegårder, gravkart, beskjæring, tilpasning, tekstnotater, finne en grav, deling, iCloud og Fellesskapsarkivet.</p>
+    </header>
 
-    <section class="card">
-      <h2>Hva Graveyard Cartographer gjør</h2>
-      <p>Graveyard Cartographer legger gravkartene fra et kirkegårdskontor over satellittvisningen, slik at du kan trykke på en grav på kartet og få GPS-posisjonen dens. Du kan kopiere koordinatene, få veibeskrivelse til fots i Apple Kart eller følge en pil til stedet. Hver kirkegård er en kirkegård i appen, og hver kirkegård holder sine egne gravkart samlet.</p>
-      <p>Appen fungerer på iPhone og iPad, med en følgeapp for Apple Watch. På Hjem-skjermen er navnet Cartographer. Den krever iOS 17 eller nyere.</p>
-    </section>
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="På denne siden">
+        <p class="support-sidebar-title">På denne siden</p>
+        <nav aria-label="Kundestøtteemner">
+          <ol>
+            <li><a href="#getting-started">Kom i gang</a></li>
+            <li class="nav-group" aria-hidden="true">Kirkegårder</li>
+            <li><a href="#add-graveyard">Legg til en kirkegård</a></li>
+            <li><a href="#edit-graveyard">Rediger en kirkegård</a></li>
+            <li class="nav-group" aria-hidden="true">Gravkart</li>
+            <li><a href="#add-plot-map">Legg til et gravkart</a></li>
+            <li><a href="#trim-photo">Beskjær et bilde eller kart</a></li>
+            <li><a href="#align-plot-map">Tilpass et gravkart</a></li>
+            <li><a href="#text-notes">Tekstnotater</a></li>
+            <li class="nav-group" aria-hidden="true">På kirkegården</li>
+            <li><a href="#find-a-grave">Finn en grav</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch og Mac</a></li>
+            <li class="nav-group" aria-hidden="true">Deling og synkronisering</li>
+            <li><a href="#bundles-and-sync">Pakker og iCloud-synkronisering</a></li>
+            <li><a href="#community-vault">Fellesskapsarkivet</a></li>
+            <li class="nav-group" aria-hidden="true">Mer hjelp</li>
+            <li><a href="#troubleshooting">Feilsøking og vanlige spørsmål</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+          </ol>
+        </nav>
+      </aside>
 
-    <section class="card" id="getting-started">
-      <h2>Kom i gang</h2>
-      <dl class="faq">
-        <dt>1. Opprett en kirkegård</dt>
-        <dd>Trykk på +-knappen øverst i listen. Søk etter kirkegården etter navn eller adresse, skriv inn koordinatene, eller trykk på Bruk min posisjon. Trykk deretter på Opprett kirkegård. Satellittvisningen åpnes sentrert over kirkegårdens område.</dd>
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>Hopp til et emne</summary>
+          <nav aria-label="Kundestøtteemner">
+            <ol>
+              <li><a href="#getting-started">Kom i gang</a></li>
+              <li class="nav-group" aria-hidden="true">Kirkegårder</li>
+              <li><a href="#add-graveyard">Legg til en kirkegård</a></li>
+              <li><a href="#edit-graveyard">Rediger en kirkegård</a></li>
+              <li class="nav-group" aria-hidden="true">Gravkart</li>
+              <li><a href="#add-plot-map">Legg til et gravkart</a></li>
+              <li><a href="#trim-photo">Beskjær et bilde eller kart</a></li>
+              <li><a href="#align-plot-map">Tilpass et gravkart</a></li>
+              <li><a href="#text-notes">Tekstnotater</a></li>
+              <li class="nav-group" aria-hidden="true">På kirkegården</li>
+              <li><a href="#find-a-grave">Finn en grav</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch og Mac</a></li>
+              <li class="nav-group" aria-hidden="true">Deling og synkronisering</li>
+              <li><a href="#bundles-and-sync">Pakker og iCloud-synkronisering</a></li>
+              <li><a href="#community-vault">Fellesskapsarkivet</a></li>
+              <li class="nav-group" aria-hidden="true">Mer hjelp</li>
+              <li><a href="#troubleshooting">Feilsøking og vanlige spørsmål</a></li>
+              <li><a href="#contact">Kontakt</a></li>
+            </ol>
+          </nav>
+        </details>
 
-        <dt>2. Legg til et gravkart</dt>
-        <dd>Trykk på Legg til gravkart, under kirkegården i listen eller i stripen nederst på kirkegårdsskjermen. Velg et bilde, en bildefil eller en side fra en PDF. For en PDF velger du siden og vrir den i kvart omdreininger om nødvendig. En kirkegård kan inneholde så mange gravkart du trenger.</dd>
+        <section class="card" id="getting-started">
+          <h2>Kom i gang</h2>
+          <p>Graveyard Cartographer legger gravkartene fra et kirkegårdskontor over satellittvisningen, slik at du kan trykke på en grav på kartet og få GPS-posisjonen dens. Du kan kopiere koordinatene, få veibeskrivelse til fots i Apple Kart eller følge en pil til stedet. Hver kirkegård er en kirkegård i appen, og hver kirkegård holder sine egne gravkart samlet.</p>
+          <p>Appen kjører på iPhone, iPad og Mac, med en følgeapp for Apple Watch. På Hjem-skjermen er navnet Cartographer. Den krever iOS 17 eller nyere.</p>
+          <ol class="steps">
+            <li><strong>Opprett en kirkegård.</strong> Trykk på knappen <span class="ui">+</span> (den heter <span class="ui">Ny kirkegård</span>), og finn kirkegården. Se <a href="#add-graveyard">Legg til en kirkegård</a>.</li>
+            <li><strong>Legg til et gravkart.</strong> Trykk på <span class="ui">Legg til gravkart</span> i stripen nederst på kirkegården, og velg et bilde, en bildefil eller en PDF-side. Se <a href="#add-plot-map">Legg til et gravkart</a>.</li>
+            <li><strong>Tilpass kartet.</strong> Bruk <span class="ui">Hurtigtilpasning</span> til å dra, knipe og vri kartet over satellitten, eller <span class="ui">Presis tilpasning</span> til å matche landemerker. Se <a href="#align-plot-map">Tilpass et gravkart</a>.</li>
+            <li><strong>Finn graven.</strong> Trykk der graven er på kartet for å sette en nål. Kortet nederst viser GPS-posisjonen. Se <a href="#find-a-grave">Finn en grav</a>.</li>
+            <li><strong>Gå dit.</strong> Trykk på <span class="ui">Kopier</span> eller <span class="ui">Veibeskrivelse</span>, følg pilen og avstanden, og trykk på <span class="ui">Funnet</span> ved graven.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: kirkegårdslisten til venstre og Sunset Memorial Gardens Cemetery på satellitten, med to gravkartark tegnet over en del av området og kartstripen og glidebryteren Satellitt til Gravkart nederst.">
+              </picture>
+              <figcaption>En kirkegård på iPad, med to gravkart tegnet over satellitten. Stripen nederst inneholder gravkartene og <span class="ui">Legg til gravkart</span>.</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: et gravkart lagt over satellittvisningen av en kirkegård, tonet slik at veiene og seksjonene under fortsatt synes.">
+              </picture>
+              <figcaption>Et tilpasset gravkart over satellitten. Glidebryteren <span class="ui">Satellitt</span>–<span class="ui">Gravkart</span> toner mellom de to.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Tips: gjør deg klar før du drar</span>
+            Legg til og tilpass gravkartene hjemme, der du har god internettforbindelse. Kartene lagres med appen, så de er der på kirkegården selv med svakt mobilsignal. Selve satellittbildene trenger forbindelse for å lastes inn.
+          </div>
+        </section>
 
-        <dt>3. Tilpass kartet</dt>
-        <dd>Bruk Hurtigtilpasning til å dra, knipe og vri kartet over satellitten til veier, stier og bygninger stemmer overens, og trykk deretter på Lagre. For en tettere tilpasning bruker du Presis tilpasning, som forklares nedenfor. Listen viser statusen for hvert kart, for eksempel Ikke tilpasset, Tilpasset for hånd eller Tilpasset med et antall punkter.</dd>
+        <section class="card" id="add-graveyard">
+          <h2>Legg til en kirkegård</h2>
+          <ol class="steps">
+            <li>I kirkegårdslisten trykker du på knappen <span class="ui">+</span> øverst. På iPad og Mac heter den <span class="ui">Ny kirkegård</span>. Skjermen <span class="ui">Ny kirkegård</span> åpnes.</li>
+            <li>Under <strong>Finn kirkegården</strong> skriver du inn kirkegårdens navn eller adresse i <span class="ui">Kirkegårdens navn eller adresse</span> og trykker på <span class="ui">Søk</span>.</li>
+            <li>Trykk på det riktige resultatet. Det er merket <span class="ui">Valgt</span>.</li>
+            <li>Hvis søket ikke finner den, bruker du <strong>Eller angi koordinater</strong> i stedet: skriv inn breddegrad og lengdegrad i desimalgrader, for eksempel <span class="ui">43.0350, -82.4888</span>, eller trykk på <span class="ui">Bruk min posisjon</span> mens du er på kirkegården.</li>
+            <li>Under <strong>Kirkegård</strong> kontrollerer eller endrer du <span class="ui">Kirkegårdens navn</span>. En liten satellittforhåndsvisning viser stedet du valgte.</li>
+            <li>Trykk på <span class="ui">Opprett kirkegård</span>. Kirkegården åpnes på satellitten, sentrert over området.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Tips</span>
+            Søk trenger internettforbindelse. Uten den kan du likevel opprette kirkegården fra koordinater.
+          </div>
+        </section>
 
-        <dt>4. Finn graven</dt>
-        <dd>Åpne kirkegården. Alle de tilpassede kartene tegnes over satellitten. Bruk glidebryteren til å tone mellom satellitten og gravkartene. Trykk der graven er på kartet for å sette en nål (hvis kart overlapper, havner nålen på det øverste du kan se), eller velg Angi koordinater fra •••-menyen og skriv inn en breddegrad og en lengdegrad. Kortet nederst viser nålens GPS-posisjon, hvilket gravkart den ligger på, og hvor mye det kartet kan avvike.</dd>
+        <section class="card" id="edit-graveyard">
+          <h2>Rediger en kirkegård</h2>
+          <p>Åpne kirkegården og trykk på <span class="ui">Rediger kirkegård</span> i kortet nederst (vises mens ingen nål er satt). Du kan også trykke og holde på kirkegården i listen og velge <span class="ui">Rediger kirkegård</span>.</p>
 
-        <dt>5. Gå dit</dt>
-        <dd>Trykk på Kopier for å kopiere koordinatene, eller på Veibeskrivelse for å åpne veibeskrivelse til fots i Apple Kart. Nær graven følger du pilen og avstanden. Når du er ved graven, trykker du på Funnet.</dd>
-      </dl>
-    </section>
+          <h3>Endre opplysningene</h3>
+          <ol class="steps">
+            <li><strong>Navn:</strong> endre <span class="ui">Kirkegårdens navn</span>.</li>
+            <li><strong>Kirkegårds-ID:</strong> skriv inn kirkegårdens nummer fra minnesiden, eller lim inn lenken til siden. Fellesskapsarkivet bruker den til å knytte kirkegårder til kirkegården deres. La den stå tom hvis du ikke kjenner den.</li>
+            <li><strong>Kirkegårdens nettsted</strong> og <strong>Gravregistre på nett:</strong> valgfrie nettadresser til kirkegårdens egen side og gravregistrene på nett.</li>
+            <li><strong>Senter:</strong> trykk på <span class="ui">Senter</span> for å åpne et kart, og trykk deretter der satellittvisningen skal åpnes. Velg et sted midt på området.</li>
+            <li><strong>Notater:</strong> ta vare på dine egne notater om kirkegården.</li>
+            <li>Trykk på <span class="ui">Lagre</span>. Appen går tilbake til forrige skjerm.</li>
+          </ol>
 
-    <section class="card" id="precise-alignment">
-      <h2>Presis tilpasning, forklart</h2>
-      <p>Presis tilpasning tilpasser et gravkart til satellitten ved å matche landemerker. Du trykker på et sted på gravkartet, deretter på samme sted på satellitten, og gjentar. Med tre eller flere matchede punkter regner appen ut den beste tilpasningen og forteller deg hvor mye hvert punkt avviker, slik at du kan se hvor god tilpasningen er og rette det som er feil.</p>
-      <p>Du må ikke bruke den. Hurtigtilpasning er ofte god nok. Presis tilpasning er verdt det når du vil at graver skal havne innenfor et par meter, eller når kartet ikke lar seg tilpasse overalt samtidig for hånd. For den enkleste starten gjør du først en Hurtigtilpasning. Presis tilpasning åpnes da med kartet allerede vridd riktig vei og plassert omtrent på plass.</p>
+          <h3>Velg visningen kirkegården åpnes med</h3>
+          <ol class="steps">
+            <li>Åpne kirkegården og flytt, zoom og vri kartet til det ser ut slik du vil.</li>
+            <li>Trykk på knappen <span class="ui">Mer</span> (<span class="ui">•••</span>) øverst og velg <span class="ui">Lagre gjeldende visning</span>.</li>
+            <li>En kort melding bekrefter: «Lagret. … åpnes med denne visningen.» Fra da av åpnes kirkegården med det sentrumet, den zoomen og den rotasjonen. Tilpasningen av gravkartene dine endres ikke.</li>
+          </ol>
+          <p>Den samme menyen <span class="ui">Mer</span> har <span class="ui">Vis hele kirkegården</span>, <span class="ui">Vis nål og meg</span> (når en nål er satt), <span class="ui">Del kirkegårdspakke</span> og <span class="ui">Lagrede målinger</span>.</p>
 
-      <dl class="faq">
-        <dt>Velge landemerker</dt>
-        <dd>Velg tre til seks steder du kan se både på gravkartet og på satellitten: hjørner på veier og kjøreveier, der to kjøreveier møtes, hjørnene på bygninger, kapeller eller mausoleer, en port, en flaggstang eller enden av en hekk. Spre dem over hele kartet, helst nær hjørnene. Unngå gravminner og trær, som er vanskelige å se ovenfra, og trær endrer seg med årstidene.</dd>
+          <h3>Del eller publiser fra Rediger kirkegård</h3>
+          <p>Delen <span class="ui">Del</span> har <span class="ui">Del kirkegårdspakke</span> og <span class="ui">Del fil uten bilder</span> (se <a href="#bundles-and-sync">Pakker og iCloud-synkronisering</a>). Delen <span class="ui">Fellesskapsarkivet</span> viser kirkegårdens status og knappen for å publisere eller foreslå en oppdatering (se <a href="#community-vault">Fellesskapsarkivet</a>).</p>
 
-        <dt>Slik åpner du den</dt>
-        <dd>Åpne gravkartet fra listen, og trykk deretter på Presis tilpasning. Du kan også trykke og holde på gravkartet i listen og velge Presis tilpasning.</dd>
+          <h3>Slett en kirkegård</h3>
+          <ol class="steps">
+            <li>I <span class="ui">Rediger kirkegård</span> trykker du på den røde knappen <span class="ui">Slett kirkegård</span>. Eller sveip kirkegården mot venstre i listen og trykk på <span class="ui">Slett</span>, eller trykk og hold på den og velg <span class="ui">Slett kirkegård…</span>.</li>
+            <li>Bekreft med <span class="ui">Slett kirkegård</span>. Gravkartene, bildene deres og de lagrede målingene dine fjernes. Hvis du bruker iCloud, fjernes de også fra de andre enhetene dine.</li>
+          </ol>
+        </section>
 
-        <dt>Skjermen</dt>
-        <dd>Gravkartet er på den ene siden (øverst på en iPhone som holdes stående), og satellitten er på den andre. Knip for å zoome, dra for å flytte, og vri gravkartet med to fingre. Knappene ved siden av zoomer, vrir det 90° eller tilpasser hele kartet. Stripen øverst sier hva du skal trykke på neste gang, og den nederste linjen viser Angre punkt og et sammendrag som «4 punkter · gjennomsnittlig feil 1,2 m».</dd>
+        <section class="card" id="add-plot-map">
+          <h2>Legg til et gravkart</h2>
+          <p>Et gravkart er et kartbilde av kirkegården, vanligvis fra kirkegårdsforvalteren: et bilde av et papirkart, en bildefil eller en side fra en PDF. En kirkegård kan inneholde så mange gravkart du trenger.</p>
+          <ol class="steps">
+            <li>Åpne kirkegården og trykk på <span class="ui">Legg til gravkart</span>, den stiplede flisen i enden av stripen nederst.</li>
+            <li>På skjermen <span class="ui">Kartbilde</span> trykker du på <span class="ui">Velg fra Bilder</span> for å bruke et bilde eller foto du allerede har, eller på <span class="ui">Velg en PDF- eller bildefil</span> for å velge en fil.</li>
+            <li>For en PDF med mer enn én side bruker du <span class="ui">Side … av …</span> for å velge siden.</li>
+            <li>Hvis kartet ligger sidelengs, trykker du på <span class="ui">Roter 90° med klokken</span> til det står rett.</li>
+            <li>Trykk på <span class="ui">Bruk bilde</span>. Gravkartet legges til, og skjermen åpnes, der du kan gi det nytt navn.</li>
+            <li>Tilpass det til satellitten. Se <a href="#align-plot-map">Tilpass et gravkart</a>.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Tips: PDF-kart holder seg skarpe</span>
+            Kart som er lagt til fra en PDF, holder seg skarpe uansett hvor mye du zoomer inn. Et bilde av et papirkart fungerer også; ta det rett forfra, i jevnt lys, slik at kantene ikke blir skjeve.
+          </div>
 
-        <dt>Matche et punkt</dt>
-        <dd>Trykk først nøyaktig på landemerket på gravkartet. Trykk deretter på samme sted på satellitten. Et oransje ? på satellitten viser hvor den gjeldende tilpasningen tror det første trykket ditt er. Det er bare et hint, så trykk der landemerket faktisk er. Paret blir et grønt nummerert punkt på begge. Gjenta for neste landemerke, og arbeid deg rundt kartet. Hvis du trykker på feil sted, glemmer Avbryt trykk det første trykket, og Angre punkt fjerner det siste paret.</dd>
+          <h3>Gravkartskjermen</h3>
+          <p>Trykk på miniatyrbildet av et gravkart i stripen for å åpne det. Her kan du gi det nytt navn, legge til eller erstatte bildet (<span class="ui">Legg til bilde</span> eller <span class="ui">Erstatt bilde</span>), se tilpasningsstatusen, åpne <span class="ui">Hurtigtilpasning</span> eller <span class="ui">Presis tilpasning</span>, beskjære det og legge til <strong>Kartkreditering eller kilde</strong>. Trykk på <span class="ui">Lagre</span> for å beholde endringer i navn og kreditering.</p>
 
-        <dt>Lagre</dt>
-        <dd>Lagre er tilgjengelig når du har tre punkter og tilpasningen fungerer. Appen lagrer punktene dine og den nye tilpasningen, og går tilbake til forrige skjerm. Ingenting endres før du trykker på Lagre, og Tilbake lar den gamle tilpasningen være som den var.</dd>
+          <h3>Erstatt bildet til et kart</h3>
+          <p>Trykk på <span class="ui">Erstatt bilde</span> og velg det nye bildet. En erstatning med samme form beholder tilpasningen. Bruk dette til å bytte et uskarpt bilde med kirkegårdsforvalterens PDF, slik at teksten holder seg skarp.</p>
 
-        <dt>Tips for nøyaktige punkter</dt>
-        <dd>Zoom inn på både gravkartet og satellitten før du trykker, fordi et trykk bare er så nøyaktig som det du kan se. Trykk på samme detalj på begge, for eksempel samme hjørne på samme bygning. Satellittbilder tas ofte i en liten vinkel, så høye ting som kapeller og trær heller. Bruk stedet der en bygning møter bakken, eller flate detaljer som veihjørner. Tre punkter er minimum, men med akkurat nok punkter ser tilpasningen alltid perfekt ut. Fire til seks punkter spredt over kartet gir deg en ekte kontroll.</dd>
-      </dl>
-    </section>
+          <h3>Slett et gravkart</h3>
+          <p>På gravkartskjermen trykker du på den røde knappen <span class="ui">Slett gravkart</span> og bekrefter. Kartet, bildet og tilpasningen fjernes. Målinger du har registrert, blir værende.</p>
+        </section>
 
-    <section class="card" id="reshape">
-      <h2>Omformingsparametere</h2>
-      <p>Omformingsparametere velger hvordan gravkartet kan endre form for å møte punktene dine, og viser hvor godt det passer. På iPad er det et panel ved siden av kartene. På iPhone åpnes det som et ark, og Ferdig lukker det.</p>
-      <dl class="faq">
-        <dt>Behold form</dt>
-        <dd>Det vanlige valget. Kartet flyttes, vris og skaleres som en helhet, men forvrenges aldri. Det er best for kart som er tegnet i målestokk, for eksempel oppmålte planer og de fleste kart fra et kirkegårdskontor.</dd>
+        <section class="card" id="trim-photo">
+          <h2>Beskjær et bilde eller kart</h2>
+          <p>Beskjæring avgrenser den delen av et gravkart som skal tegnes over satellitten, slik at resten (en tittel, en tegnforklaring, bakgrunnen på bildet eller et naboområde) ikke er i veien. Selve bildet endres aldri.</p>
+          <ol class="steps">
+            <li>Trykk på miniatyrbildet av gravkartet i stripen for å åpne det.</li>
+            <li>Under <strong>Beskjær</strong> trykker du på <span class="ui">Beskjær kart</span>. Formen starter som et rektangel rundt hele kartet.</li>
+            <li>Dra hjørnene rundt den delen du vil ha tegnet på satellitten.</li>
+            <li>Trykk på kartet for å legge til et punkt for en form som ikke er et rektangel. For å fjerne et punkt velger du det og trykker på <span class="ui">Fjern punkt</span>.</li>
+            <li>Bruk <span class="ui">Zoom inn</span> og <span class="ui">Zoom ut</span> for å plassere hjørnene nøyaktig. <span class="ui">Tilbakestill</span> legger rektangelet tilbake.</li>
+            <li>Trykk på <span class="ui">Lagre</span>.</li>
+          </ol>
 
-        <dt>Tillat strekking</dt>
-        <dd>Kartet kan også strekkes mer i én retning enn i den andre. Bruk det for skissekart som ikke er i målestokk, eller et bilde av et papirkart tatt i vinkel, med fire eller flere spredte punkter. Hvis et kart som burde være i målestokk, trenger mye strekking, er et punkt sannsynligvis feil, og panelet advarer deg når strekkingen er stor.</dd>
+          <h3>Slå av en beskjæring, eller fjern den</h3>
+          <ul>
+            <li><strong>Se hele kartet uten å miste formen:</strong> slå av <span class="ui">Beskjær på satellitt</span> på gravkartskjermen, eller trykk og hold på kartet i stripen og velg <span class="ui">Vis hele kartet</span>. Velg <span class="ui">Beskjær på satellitt</span> for å slå den på igjen.</li>
+            <li><strong>Slett formen:</strong> trykk på den røde knappen <span class="ui">Fjern beskjæring</span> på gravkartskjermen og bekreft.</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">Greit å vite</span>
+            Gravkartskjermen og tilpasningsskjermene viser alltid hele kartet. En nål som settes utenfor beskjæringen til et kart, havner på kartet under, hvis det finnes et.
+          </div>
+        </section>
 
-        <dt>Fast målestokk</dt>
-        <dd>Målestokken låses til verdien i meter per piksel som du skriver inn, og punktene dine bare flytter og vrir kartet. Bruk det når du stoler på målestokken, for eksempel fra en målestokklinjal, men bare finner ett eller to landemerker.</dd>
+        <section class="card" id="align-plot-map">
+          <h2>Tilpass et gravkart</h2>
+          <p>Tilpasning forteller appen hvor gravkartet ligger på jorden. Åpne gravkartet fra stripen; delen <strong>Tilpasning</strong> viser statusen, for eksempel <em>Ikke tilpasset</em>, <em>Tilpasset for hånd</em> eller <em>Tilpasset med 4 punkter</em>, og hvor mye det kan avvike.</p>
 
-        <dt>Målestokk, Gjennomsnittlig feil og Dårligste punkt</dt>
-        <dd>Målestokk er meter på bakken for hver piksel i gravkartet. Gjennomsnittlig feil er den typiske avstanden mellom der du trykket på satellitten og der det tilpassede kartet plasserer samme sted. Under omtrent 2 m er svært bra for en kirkegård, og over 5 m betyr at noe er galt. Dårligste punkt er den største enkeltfeilen.</dd>
+          <h3 id="quick-align">Hurtigtilpasning</h3>
+          <ol class="steps">
+            <li>På gravkartskjermen trykker du på <span class="ui">Hurtigtilpasning</span>.</li>
+            <li>Dra kartet for å flytte det, knip for å endre størrelsen, og vri med to fingre for å dreie det, til veier, kjøreveier og bygninger stemmer overens med satellitten. Knappene gir fin kontroll: <span class="ui">Vri</span>, <span class="ui">Større</span> og <span class="ui">Mindre</span>.</li>
+            <li>For å flytte satellitten under i stedet bytter du <strong>Bevegelser flytter</strong> til <span class="ui">Flytt satellitt</span>, og bytter deretter tilbake til <span class="ui">Flytt kartbilde</span>.</li>
+            <li>Slå på <span class="ui">Vis andre gravkart</span> hvis du vil se de andre kartene og teksten under som referanse.</li>
+            <li>Trykk på <span class="ui">Lagre</span>.</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">Merk</span>
+            Hurtigtilpasning og Presis tilpasning erstatter hverandre. Hvis du lagrer en Hurtigtilpasning etter en Presis tilpasning, forkastes de matchede punktene, og skjermen Hurtigtilpasning advarer deg først.
+          </div>
 
-        <dt>Slette et punkt</dt>
-        <dd>Trykk på Omformingsparametere i den nederste linjen. Under Punkter sveiper du punktet du vil slette, mot venstre, trykker på Slett og bekrefter. For å fjerne punktet du la til sist, kan du også trykke på Angre punkt i den nederste linjen. Tilpasningen og feillisten oppdateres med en gang, og den lagrede tilpasningen endres ikke før du trykker på Lagre. Punkter som fortsatt har standardnavnet sitt, for eksempel «Punkt 7», nummereres på nytt slik at de stemmer med kartet etter en sletting. Punkter du har gitt navn selv, beholder navnene sine.</dd>
+          <h3 id="precise-alignment">Presis tilpasning</h3>
+          <p>Presis tilpasning matcher landemerker. Du trykker på et sted på gravkartet, deretter på samme sted på satellitten, og gjentar. Med tre eller flere matchede punkter regner appen ut den beste tilpasningen og forteller deg hvor mye hvert punkt avviker. Den er verdt det når du vil at graver skal havne innenfor et par meter, eller når kartet ikke lar seg tilpasse overalt samtidig for hånd. For den enkleste starten gjør du først en Hurtigtilpasning, slik at Presis tilpasning åpnes med kartet allerede vridd riktig vei.</p>
+          <ol class="steps">
+            <li>På gravkartskjermen trykker du på <span class="ui">Presis tilpasning</span>. Gravkartet er på den ene siden (øverst på en iPhone som holdes stående), og satellitten er på den andre.</li>
+            <li><strong>Trinn 1:</strong> trykk nøyaktig på et landemerke på gravkartet, for eksempel et veihjørne, et bygningshjørne eller en port.</li>
+            <li><strong>Trinn 2:</strong> trykk på samme sted på satellitten. Et oransje <strong>?</strong> viser hvor den gjeldende tilpasningen tror det første trykket ditt er; det er bare et hint. Paret blir et grønt nummerert punkt på begge.</li>
+            <li>Gjenta for flere landemerker, spredt over hele kartet, helst nær hjørnene. Fire til seks punkter gir en ekte kontroll av tilpasningen.</li>
+            <li>Hvis du trykker på feil sted, glemmer <span class="ui">Avbryt trykk</span> det første trykket, og <span class="ui">Angre punkt</span> fjerner det siste paret.</li>
+            <li>Trykk på <span class="ui">Lagre</span> når du har tre punkter og tilpasningen fungerer. Ingenting endres før du lagrer; å gå tilbake lar den gamle tilpasningen være som den var.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: skjermen Presis tilpasning med gravkartet øverst og satellitten nederst, hver med 12 samsvarende grønne nummererte punkter spredt over kirkegården.">
+              </picture>
+              <figcaption>Presis tilpasning: samsvarende nummererte punkter på gravkartet (øverst) og satellitten (nederst).</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: arket Omformingsparametere over Presis tilpasning, med Behold form, Tillat strekking (avkrysset) og Fast målestokk, og resultatet som viser målestokk, gjennomsnittlig feil og dårligste punkt.">
+              </picture>
+              <figcaption>Omformingsparametere: velg hvordan kartet kan endre form, og kontroller tilpasningen.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Tips for nøyaktige punkter</span>
+            Zoom inn på begge visningene før du trykker. Bruk flate detaljer som veihjørner eller stedet der en bygning møter bakken, fordi høye ting heller på satellittbilder. Unngå gravminner og trær.
+          </div>
 
-        <dt>Feil ved hvert punkt</dt>
-        <dd>Hvert punkt listes opp med feilen sin, det dårligste først. Et punkt som er mye dårligere enn de andre, merkes med «kontroller». Det betyr vanligvis at de to trykkene ikke var på samme sted. Slett det punktet og match det igjen, mer nøye eller med et annet landemerke. Hvis alle feilene er like, men store, er kartet kanskje ikke i målestokk, så prøv Tillat strekking.</dd>
-      </dl>
-    </section>
+          <h3 id="reshape">Omformingsparametere</h3>
+          <p><span class="ui">Omformingsparametere</span>, i den nederste linjen i Presis tilpasning, velger hvordan gravkartet kan endre form for å møte punktene dine, og viser hvor godt det passer. På iPad og Mac er det et panel ved siden av kartene. På iPhone åpnes det som et ark, og <span class="ui">Ferdig</span> lukker det.</p>
+          <ul>
+            <li><strong>Behold form:</strong> det vanlige valget. Kartet flyttes, vris og skaleres som en helhet, men forvrenges aldri. Best for kart som er tegnet i målestokk.</li>
+            <li><strong>Tillat strekking:</strong> kartet kan også strekkes mer i én retning enn i den andre. Bruk det for skissekart som ikke er i målestokk, eller et bilde tatt i vinkel, med fire eller flere spredte punkter.</li>
+            <li><strong>Fast målestokk:</strong> målestokken blir stående på verdien i meter per piksel som du skriver inn, og punktene dine bare flytter og vrir kartet. Bruk det når du stoler på målestokken, men bare finner ett eller to landemerker.</li>
+          </ul>
+          <p><strong>Målestokk</strong>, <strong>Gjennomsnittlig feil</strong> og <strong>Dårligste punkt</strong> oppsummerer tilpasningen. Under omtrent 2 m i gjennomsnittlig feil er svært bra for en kirkegård, og over 5 m betyr at noe er galt. Under <strong>Feil ved hvert punkt</strong> står hvert punkt oppført med det dårligste først, og et som er mye dårligere enn de andre, merkes med «kontroller».</p>
+          <p>For å slette et punkt åpner du <span class="ui">Omformingsparametere</span>, sveiper punktet mot venstre under <strong>Punkter</strong>, trykker på <span class="ui">Slett</span> og bekrefter. Den lagrede tilpasningen endres ikke før du trykker på <span class="ui">Lagre</span>.</p>
 
-    <section class="card" id="layers">
-      <h2>Lag, beskjæring og tekst</h2>
-      <p>Når en kirkegård har mer enn ett gravkart, eller du legger til tekst, er kartene og teksten lag over satellitten. Du kan velge hvilket som ligger øverst, skjule noen, beskjære et kart til den delen som betyr noe, og skrive notater på kartet. Selve gravkartbildene endres aldri.</p>
-      <dl class="faq">
-        <dt>Velge hvilket kart som ligger øverst</dt>
-        <dd>Trykk og hold på miniatyrbildet av et kart i stripen nederst på kirkegårdsskjermen, eller trykk og hold på gravkartet i listen. Velg Flytt fremst for å tegne det over de andre, eller Flytt bakerst for å tegne det under dem. Rekkefølgen lagres med kirkegården. Når du setter en nål der kart overlapper, havner den på det øverste kartet du kan se, så kortet viser navnet og nøyaktigheten til det kartet.</dd>
+          <h3 id="layers">Lag: rekkefølge og skjuling</h3>
+          <p>Når en kirkegård har mer enn ett gravkart, eller du legger til tekst, er de lag over satellitten.</p>
+          <ul>
+            <li><strong>Hvilket kart som ligger øverst:</strong> trykk og hold på miniatyrbildet av et kart i stripen og velg <span class="ui">Flytt fremst</span> eller <span class="ui">Flytt bakerst</span>. En nål som settes der kart overlapper, havner på det øverste kartet du kan se.</li>
+            <li><strong>Skjul et kart:</strong> trykk og hold på det og velg <span class="ui">Skjul på kartet</span>. Det blir værende i stripen, nedtonet, med et merke av et øye med strek over. Trykk og hold på det igjen og velg <span class="ui">Vis på kartet</span> for å få det tilbake.</li>
+            <li><strong>Ton:</strong> dra i glidebryteren <span class="ui">Satellitt</span>–<span class="ui">Gravkart</span> for å tone mellom satellitten og gravkartene.</li>
+          </ul>
+        </section>
 
-        <dt>Skjule et kart</dt>
-        <dd>I den samme menyen som du får ved å trykke og holde, velger du Skjul på kartet. Kartet tegnes ikke lenger over satellitten. Miniatyrbildet blir værende i stripen og listen, nedtonet, med et merke av et øye med strek over. For å få det tilbake trykker og holder du på det og velger Vis på kartet. Et skjult kart brukes ikke til nålens navn «På …», men brukes fortsatt når du slår opp en gravplass.</dd>
+        <section class="card" id="text-notes">
+          <h2>Tekstnotater</h2>
+          <p>Tekstnotater er etiketter som tegnes over satellitten, for eksempel et seksjonsnavn eller en påminnelse. De er lag på samme måte som gravkart, men de brukes ikke til å finne graver.</p>
+          <h3>Legg til tekst</h3>
+          <ol class="steps">
+            <li>Åpne kirkegården og trykk på <span class="ui">Legg til tekst</span>, ved siden av <span class="ui">Legg til gravkart</span> i stripen nederst.</li>
+            <li>Skriv teksten i <span class="ui">Skriv teksten</span>. Den kan ha mer enn én linje.</li>
+            <li>Velg en farge fra paletten, eller trykk på <span class="ui">Annen farge</span> for en hvilken som helst farge. Velg <strong>Normal</strong>, <strong>Fet</strong> eller <strong>Ekstra fet</strong> som tykkelse.</li>
+            <li>Trykk på <span class="ui">Plasser på kartet</span>. Dra for å flytte teksten, knip for å endre størrelsen, og vri med to fingre. Knappene gir fin kontroll over vridning og størrelse.</li>
+            <li>Trykk på <span class="ui">Lagre</span>.</li>
+          </ol>
+          <h3>Endre, flytt eller slett tekst</h3>
+          <ul>
+            <li>Trykk på miniatyrbildet av teksten i stripen for å endre ordene, fargen eller tykkelsen.</li>
+            <li>Trykk og hold på den for å velge <span class="ui">Rediger tekst og farge</span>, <span class="ui">Flytt og endre størrelse</span>, <span class="ui">Flytt fremst</span>, <span class="ui">Flytt bakerst</span>, <span class="ui">Skjul på kartet</span> eller <span class="ui">Slett tekst…</span>.</li>
+            <li>I tekstredigereren kan du bruke den røde knappen <span class="ui">Slett tekst</span> til å fjerne den. Sletting ber deg alltid bekrefte først.</li>
+          </ul>
+          <p>Teksten har en tynn kontur slik at den kan leses over gress og trær, og den tones sammen med gravkartene når du flytter glidebryteren.</p>
+        </section>
 
-        <dt>Beskjære et kart</dt>
-        <dd>Hvis ett kart dekker et annet, eller viser en tittel, tegnforklaring eller et naboområde du ikke trenger på satellitten, åpner du gravkartet og trykker på Beskjær kart. Formen starter som et rektangel rundt hele kartet. Dra hjørnene rundt den delen du vil se, trykk på kartet for å legge til et punkt, og velg et punkt og trykk på Fjern punkt for å ta det bort. Zoom inn og Zoom ut hjelper deg med å plassere hjørnene nøyaktig, og Tilbakestill legger rektangelet tilbake. Trykk på Lagre for å beholde formen. Delene utenfor formen utelates bare i satellittvisningen. Bildet endres ikke, og gravkartskjermen og tilpasningsskjermene viser alltid hele kartet.</dd>
+        <section class="card" id="find-a-grave">
+          <h2>Finn en grav</h2>
+          <ol class="steps">
+            <li>Åpne kirkegården. Alle de tilpassede kartene tegnes over satellitten. Bruk glidebryteren til å tone mellom satellitten og gravkartene.</li>
+            <li>Trykk der graven er på kartet for å sette en nål. Eller trykk på <span class="ui">Angi koordinater</span> i kortet nederst, skriv inn breddegrad og lengdegrad (sør og vest er negative), og trykk på <span class="ui">Sett nål</span>.</li>
+            <li>Kortet viser nålens GPS-posisjon, hvilket gravkart den ligger på, og hvor mye det kartet kan avvike, for eksempel «På Hartwell-kartet · ± 4 m».</li>
+            <li>Trykk på <span class="ui">Kopier</span> for å kopiere koordinatene, eller på <span class="ui">Veibeskrivelse</span> for å åpne veibeskrivelse til fots i Apple Kart.</li>
+            <li>Nær graven følger du pilen og avstanden i kortet.</li>
+            <li>Ved graven trykker du på <span class="ui">Funnet</span> for å registrere en presis måling, eller trykk på <span class="ui">Fjern nål</span> for å fjerne nålen.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: en rød nål satt på et gravkart over satellitten, med kortet under som viser koordinatene, Kopier og Veibeskrivelse, en blå pil med avstand og retning, Fjern nål og Funnet.">
+              </picture>
+              <figcaption>En satt nål, med koordinatene, <span class="ui">Kopier</span>, <span class="ui">Veibeskrivelse</span>, pilen og avstanden for å gå, og <span class="ui">Funnet</span>.</figcaption>
+            </figure>
+          </div>
 
-        <dt>Slå av en beskjæring, eller fjerne den</dt>
-        <dd>En lagret beskjæring brukes på satellitten som standard. For å se hele kartet igjen uten å miste formen slår du av Beskjær på satellitt på gravkartskjermen, eller trykker og holder på kartet i stripen eller listen og velger Vis hele kartet. Beskjær på satellitt i den menyen slår den på igjen. For å slette formen trykker du på Fjern beskjæring på gravkartskjermen og bekrefter. En nål som settes utenfor beskjæringen til et kart, havner på kartet under, hvis det finnes et.</dd>
+          <h3 id="found-it">Funnet og lagrede målinger</h3>
+          <ol class="steps">
+            <li>Stå ved graven og trykk på <span class="ui">Funnet</span>. Appen beregner gjennomsnittet av GPS-avlesninger mens du står stille, i omtrent 15 sekunder.</li>
+            <li>Hvis du ikke kan vente, trykker du på <span class="ui">Bruk det jeg har</span>.</li>
+            <li>Når posisjonen er registrert, legger du til en valgfri <span class="ui">Minne-ID</span> og <span class="ui">Navn</span>, og trykker deretter på <span class="ui">Lagre måling</span> eller <span class="ui">Forkast</span>.</li>
+          </ol>
+          <p>Etter tre målinger på samme gravkart forbedrer appen tilpasningen av det kartet ut fra dem. For å se målingene dine trykker du på <span class="ui">Mer</span> (<span class="ui">•••</span>) og velger <span class="ui">Lagrede målinger</span>, der du kan gi dem nytt navn, slette eller eksportere dem. Målingene er dine: de synkroniseres til de andre enhetene dine med iCloud, men er aldri en del av en delt kirkegård eller pakke.</p>
 
-        <dt>Legge til tekst</dt>
-        <dd>Trykk på Legg til tekst, ved siden av Legg til gravkart i stripen eller under kirkegården i listen. Skriv teksten; den kan ha mer enn én linje. Velg en farge fra paletten, eller trykk på Annen farge for en hvilken som helst farge, og velg tykkelsen Normal, Fet eller Ekstra fet. Trykk deretter på Plasser på kartet. Teksten vises over satellitten, der du drar for å flytte den, kniper for å endre størrelsen og vrir med to fingre, akkurat som i Hurtigtilpasning. Knappene gir fin kontroll over vridning og størrelse. Trykk på Lagre for å beholde den. Teksten har en tynn kontur slik at den kan leses over gress og trær, og den tones sammen med gravkartene når du flytter glidebryteren Satellitt–Gravkart.</dd>
+          <h3 id="live-activity">Live-aktivitet mens du går</h3>
+          <p>På iPhone starter en satt nål en Live-aktivitet som viser avstanden til nålen og en pil som peker mot den, på låst skjerm og i Dynamic Island, selv mens telefonen er låst. Trykk på den for å gå tilbake til kirkegården. Den avsluttes når du trykker på <span class="ui">Fjern nål</span>, markerer graven som funnet eller avslutter appen. Hvis den ikke vises, sjekker du Innstillinger, deretter Cartographer, deretter Live-aktiviteter.</p>
+        </section>
 
-        <dt>Endre eller slette tekst</dt>
-        <dd>Trykk på miniatyrbildet av teksten i stripen, eller på teksten i listen, for å endre ordene, fargen eller tykkelsen. Trykk og hold på den for å velge Rediger tekst og farge, Flytt og endre størrelse, Flytt fremst, Flytt bakerst, Skjul på kartet eller Slett tekst. Sletting ber deg alltid bekrefte først. Tekst er et lag på samme måte som et gravkart, så den kan ligge over eller under kartene, men den brukes ikke til å finne graver.</dd>
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch og Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>Sett en nål på iPhone. Nålen sendes til klokken, som viser en pil og avstanden.</li>
+            <li>Klokken banker på håndleddet ditt når nålen kommer frem, når du kommer nær og når du kommer frem.</li>
+            <li>Ved graven trykker du på <span class="ui">Funnet</span> på klokken. Målingen sendes til iPhone; neste gang Cartographer er i forgrunnen der, kan du se gjennom den og trykke på <span class="ui">Lagre måling</span> eller <span class="ui">Forkast</span>.</li>
+            <li>Trykk på <span class="ui">Sett veiledning på pause</span> for å slutte å bruke posisjon, og på <span class="ui">Gjenoppta veiledning</span> for å starte igjen.</li>
+          </ol>
+          <p>På en sammenkoblet Apple Watch med watchOS 11 eller nyere vises Live-aktiviteten også i Smart Stack. For at klokkeappen skal komme frem mens en nål er aktiv, åpner du Innstillinger på klokken, deretter Smart Stack, deretter Live-aktiviteter, slår på Start Live-aktiviteter automatisk og stiller inn Cartographer til å åpne appen.</p>
 
-        <dt>Andre kart i Hurtigtilpasning</dt>
-        <dd>Hurtigtilpasning skjuler de andre gravkartene og teksten din mens du tilpasser et kart, slik at de ikke dekker kartet du plasserer. Slå på Vis andre gravkart for å se dem under som referanse.</dd>
-      </dl>
-    </section>
+          <h3>Mac</h3>
+          <p>Mac-appen er for å sette opp kirkegårder: å legge til kirkegårder og gravkart, tilpasse, beskjære, tekstnotater, sette nåler, <span class="ui">Angi koordinater</span>, <span class="ui">Kopier</span>, <span class="ui">Veibeskrivelse</span>, deling og Fellesskapsarkivet fungerer på samme måte. Å gå til en nål med pilen og avstanden, og <span class="ui">Funnet</span>, finnes på iPhone, iPad og Apple Watch, der det er GPS. Målinger som registreres der, synkroniseres til Mac med iCloud. Menylinjen har kommandoer for <span class="ui">Ny kirkegård</span>, <span class="ui">Importer kirkegård</span>, <span class="ui">Rediger kirkegård</span>, <span class="ui">Angi koordinater</span>, <span class="ui">Lagre gjeldende visning</span>, <span class="ui">Arkiv</span> og <span class="ui">Hjelp</span>.</p>
+        </section>
 
-    <section class="card" id="live-activity">
-      <h2>Live-aktivitet mens du går til en nål</h2>
-      <p>På iPhone starter en satt nål en Live-aktivitet som viser avstanden til nålen og en grønn pil som peker mot den. Den blir på skjermen mens du går, selv med telefonen låst eller mens du bruker en annen app.</p>
-      <dl class="faq">
-        <dt>Hvor den vises</dt>
-        <dd>På låst skjerm, og i Dynamic Island på iPhone-modeller som har en. Trykk og hold på Dynamic Island for å se hele visningen, med nålen, gravkartet den ligger på, avstanden, pilen og hvor mye nålen kan avvike. På en sammenkoblet Apple Watch med watchOS 11 eller nyere vises den også i Smart Stack.</dd>
+        <section class="card" id="bundles-and-sync">
+          <h2>Pakker og iCloud-synkronisering</h2>
+          <h3>Del en kirkegårdspakke</h3>
+          <ol class="steps">
+            <li>Velg <span class="ui">Del kirkegårdspakke</span> i <span class="ui">Rediger kirkegård</span>, i menyen <span class="ui">Mer</span> (<span class="ui">•••</span>), eller ved å trykke og holde på kirkegården i listen.</li>
+            <li>Send .zip-filen slik du vil, for eksempel med AirDrop, Mail eller Messages. Den inneholder kirkegården og alle gravkartbildene, inkludert lagrekkefølge, skjulte kart, beskjæringer og tekst. Lagrede målinger er aldri med.</li>
+          </ol>
+          <p><span class="ui">Del fil uten bilder</span> i Rediger kirkegård (eller <span class="ui">Del kirkegårdsfil (uten bilder)</span> i menyen i listen) sender bare tilpasningene. Den er mye mindre, og den andre enheten legger til hvert bilde selv.</p>
 
-        <dt>Trykke på den</dt>
-        <dd>Trykk på Live-aktiviteten på iPhone for å gå tilbake til satellittvisningen for den kirkegården. På klokken trykker du på kortet i Smart Stack for å åpne Cartographer-appen på klokken, som allerede veileder deg til samme nål.</dd>
+          <h3>Importer en kirkegård noen har delt</h3>
+          <ol class="steps">
+            <li>Trykk på <span class="ui">Importer kirkegård</span> nederst i kirkegårdslisten, eller åpne .zip-filen og velg Cartographer.</li>
+            <li>Kontroller forhåndsvisningen. Hvis du allerede har den kirkegården, velger du <span class="ui">Erstatt</span> (målingene dine og kirkegårdens navn beholdes) eller <span class="ui">Behold begge</span>. Ellers trykker du på <span class="ui">Importer</span>.</li>
+            <li>Hvis flere filer importeres samtidig, hoppes kirkegårder du allerede har, over.</li>
+          </ol>
 
-        <dt>Åpne klokkeappen automatisk</dt>
-        <dd>På klokken åpner du Innstillinger, deretter Smart Stack, deretter Live-aktiviteter. Slå på Start Live-aktiviteter automatisk, og still inn Cartographer til å åpne appen. Etter det kommer Cartographer-appen på klokken frem når du løfter håndleddet mens en nål er aktiv.</dd>
+          <h3>iCloud-synkronisering</h3>
+          <p>Når du er logget på iCloud med iCloud Drive slått på, synkroniseres kirkegårdene, gravkartene, teksten og de lagrede målingene dine mellom iPhone, iPad og Mac, og kirkegårdslisten viser når synkronisering er i bruk. Kart lastes ned i bakgrunnen, slik at de fungerer uten nett på kirkegården. Hvis den samme kirkegården endres på to enheter samtidig, beholdes begge versjonene, og den eldste får «(kopi)» etter navnet. Uten iCloud blir alt på enheten; del en kirkegårdspakke som sikkerhetskopi.</p>
+          <div class="callout">
+            <span class="callout-title">Utviklingsbygg og App Store-bygg</span>
+            iCloud Drive-synkronisering bruker de samme filene for bygg som er installert fra Xcode, TestFlight og App Store, så kirkegårdene dine følger med mellom dem.
+          </div>
+        </section>
 
-        <dt>Når den avsluttes</dt>
-        <dd>Live-aktiviteten avsluttes når du trykker på Fjern nål, når graven markeres som funnet med Funnet på iPhone eller klokken, eller når du avslutter appen. Å sette en ny nål oppdaterer den. For å spare batteri avsluttes den også etter at iPhone har vært låst eller vist en annen app i 30 minutter, eller 5 minutter etter at du har nådd nålen mens appen ikke vises på skjermen. Hvis nålen fortsatt er satt, kommer Live-aktiviteten tilbake når du åpner Cartographer igjen.</dd>
+        <section class="card" id="community-vault">
+          <h2>Fellesskapsarkivet</h2>
+          <p>Fellesskapsarkivet er det offentlige biblioteket med kirkegårder som andre har kartlagt. Trykk på <span class="ui">Arkiv</span> nederst i kirkegårdslisten for å åpne det. Publisering og forslag krever at du er logget på iCloud.</p>
 
-        <dt>Posisjon mens telefonen er låst</dt>
-        <dd>Mens en satt nål er aktiv på iPhone, fortsetter appen å bruke posisjonen din når telefonen er låst eller en annen app er i forgrunnen, slik at Live-aktiviteten og pilen og avstanden i appen holder seg oppdatert. En blå indikator vises mens dette skjer. Appen bruker bare posisjonstillatelsen du ga for mens appen er i bruk, og ber aldri om å få bruke posisjonen din alltid. Mens telefonen er låst eller en annen app er i forgrunnen, fortsetter kompasset å fungere, så pilen på låst skjerm fortsetter å dreie med deg. Dette stopper når du trykker på Fjern nål, markerer graven som funnet med Funnet på iPhone eller klokken, bytter til en annen kirkegård eller avslutter appen. Det stopper også for å spare batteri etter 30 minutter utenfor skjermen, eller 5 minutter etter at du har nådd nålen, og starter igjen når du åpner Cartographer. Posisjonen din blir på enhetene dine.</dd>
+          <h3>Finn og last ned en kirkegård</h3>
+          <ol class="steps">
+            <li>Se under <span class="ui">I nærheten</span>, bruk <span class="ui">Søk</span> etter kirkegårdsnavn eller sted, eller åpne <span class="ui">Kart</span> og trykk på en nål. <span class="ui">Mine</span> lister kirkegårder du forvalter og forslag du har sendt.</li>
+            <li>Åpne en kirkegård for å se gravkartene, hvem som forvalter den, og historikken.</li>
+            <li>Trykk på <span class="ui">Last ned</span>. Den lagres som en vanlig kirkegård du kan endre; endringene dine rører aldri den offentlige kopien.</li>
+            <li>Hvis du allerede har den kirkegården, velger du <span class="ui">Erstatt</span> eller <span class="ui">Behold begge</span>.</li>
+          </ol>
+          <p>Når en kirkegård du har lastet ned, har en nyere versjon i arkivet, tilbyr skjermen <span class="ui">Oppdater</span>; <span class="ui">Ikke nå</span> skjuler det til en enda nyere versjon dukker opp. Hvis du har endret kopien din, tilbys <span class="ui">Lagre som kopi</span> eller <span class="ui">Erstatt</span> i stedet. Resultater beholdes en stund; trykk på <span class="ui">Last inn på nytt</span> for å sjekke igjen.</p>
 
-        <dt>Hvis Live-aktiviteten ikke vises</dt>
-        <dd>Live-aktiviteter kan være slått av. Sjekk Innstillinger, deretter Cartographer, deretter Live-aktiviteter. Live-aktiviteten finnes bare på iPhone.</dd>
-      </dl>
-    </section>
+          <h3>Publiser en kirkegård</h3>
+          <ol class="steps">
+            <li>Åpne kirkegården, trykk på <span class="ui">Rediger kirkegård</span>, og lagre eventuelle endringer først.</li>
+            <li>Under <strong>Fellesskapsarkivet</strong> trykker du på <span class="ui">Publiser til Fellesskapsarkivet</span>.</li>
+            <li>Hvis kirkegården ikke har noen kirkegårds-ID, finner du kirkegårdens side og trykker på <span class="ui">Bruk denne kirkegården</span>.</li>
+            <li>Se gjennom det som blir offentlig. Under <strong>Tekst som blir offentlig</strong> slår du av alt du ikke vil dele. Funnet-målinger og dine personlige notater er aldri med.</li>
+            <li>Bevis på stedet trengs: vær på kirkegården, eller ha en Funnet-måling lagret der. Legg til et valgfritt versjonsnotat, bekreft <span class="ui">Jeg deler bare kart jeg har lov til å dele.</span>, godta bruksvilkårene første gang, og trykk på <span class="ui">Publiser</span>.</li>
+          </ol>
+          <p>Den første offentlige kopien gjør deg til kirkegårdens forvalter. Å publisere på nytt lager neste versjon. Hvis du publiserte til et testarkiv mens du utviklet, publiserer App Store- eller TestFlight-versjonen den rent til det offentlige arkivet.</p>
 
-    <section class="card" id="faq">
-      <h2>Ofte stilte spørsmål</h2>
-      <dl class="faq">
-        <dt>Hva betyr «± 4 m» på et kart?</dt>
-        <dd>Det er hvor mye en gravposisjon hentet fra det gravkartet kan avvike. For et kart som er tilpasset med punkter, er det omtrent 1,6 ganger gjennomsnittlig feil pluss 2 m. Et kart som er tilpasset for hånd med Hurtigtilpasning, viser en typisk feil på 8 m.</dd>
+          <h3>Foreslå en oppdatering</h3>
+          <p>Hvis noen andre forvalter kirkegården, viser Rediger kirkegård <span class="ui">Foreslå oppdatering</span> i stedet. Se gjennom endringene, legg til et valgfritt notat til forvalteren, og trykk på <span class="ui">Send forslag</span>. Forvalteren godtar eller avslår hver endring.</p>
 
-        <dt>Hvilke enheter vises avstander i?</dt>
-        <dd>På iPhone og iPad følger avstander og nøyaktighetstall enhetens innstilling for Målesystem, under Innstillinger, Generelt, Språk og region. Med USA eller Storbritannia ser du fot og miles; med Metrisk meter og kilometer. For eksempel bruker avstanden mens du går til en nål, GPS-nøyaktigheten i Funnet og feilene i Presis tilpasning alle ett og samme system. Apple Watch følger samme innstilling.</dd>
+          <h3>Se gjennom forslag</h3>
+          <p>Hvis du forvalter en kirkegård og det venter forslag, viser kirkegården <span class="ui">Se gjennom forslag</span>, og knappen <span class="ui">Arkiv</span> får en prikk. Åpne et forslag for å se hver endring før og etter, slå av endringer du ikke vil ha, og trykk på <span class="ui">Godta alle</span>, <span class="ui">Godta valgte</span> eller <span class="ui">Avslå</span>. <span class="ui">Forhåndsvisning</span> viser resultatet først.</p>
 
-        <dt>Trenger jeg internettforbindelse?</dt>
-        <dd>Satellittbildene og søket etter kirkegårder trenger det. Kirkegårdene og gravkartene dine lagres med appen, og med iCloud slått på lastes de ned i bakgrunnen, slik at de er der når du er på kirkegården.</dd>
+          <h3>Ta eierskap</h3>
+          <p>Hvis en kirkegård i arkivet ikke har noen forvalter, åpner du den og trykker på <span class="ui">Ta eierskap</span>. Dette krever bevis på stedet. Deretter publiserer du kopien din og svarer på forslag for den.</p>
 
-        <dt>Hva er Funnet?</dt>
-        <dd>Når du er ved graven, trykker du på Funnet. Appen beregner gjennomsnittet av omtrent 15 GPS-avlesninger mens du står stille, og deretter trykker du på Lagre måling, med en valgfri Minne-ID og et valgfritt Navn. Etter tre målinger på samme gravkart forbedrer appen tilpasningen av det kartet ut fra dem. Målingene dine listes under ••• og deretter Lagrede målinger. Funnet trenger posisjonen din, så hvis den mangler, sjekker du i Innstillinger at Posisjon er tillatt for Cartographer.</dd>
+          <h3>Rapporter et problem</h3>
+          <p>For å flagge et publisert bilde bruker du <span class="ui">Rapporter</span> eller <span class="ui">Rapporter dette bildet</span> på kirkegårdens side eller et forslag, velger en grunn og trykker på <span class="ui">Send rapport</span>. Opphavsrettsinnehavere, og alle som trenger administratoren for arkivet, kan skrive til <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+        </section>
 
-        <dt>Hvordan får jeg en kirkegård til å åpnes med visningen jeg vil ha?</dt>
-        <dd>Zoom og vri kartet slik du vil ha det, og velg deretter Lagre gjeldende visning fra •••-menyen. Kirkegården åpnes deretter med det sentrumet, den zoomen og den rotasjonen. Tilpasningen av gravkartene dine endres ikke. Kirkegårder som ble lagret før dette ble lagt til, åpnes med nord opp.</dd>
+        <section class="card" id="troubleshooting">
+          <h2>Feilsøking og vanlige spørsmål</h2>
+          <dl class="faq">
+            <dt>Lagre er nedtonet i Presis tilpasning.</dt>
+            <dd>Du trenger minst tre punkter, eller ett med Fast målestokk, og en tilpasning som fungerer. Sjekk meldingen i Omformingsparametere. For eksempel betyr «Punktene ligger alle på linje» at du bør legge til et punkt til siden.</dd>
 
-        <dt>Hvordan bruker jeg Apple Watch?</dt>
-        <dd>Sett en nål på iPhone, så sendes nålen til klokken. Klokken viser en pil og avstanden. Den banker på håndleddet ditt når nålen kommer frem, når du kommer nær og når du kommer frem. Hvis klokkeappen ikke vises på skjermen, men fortsatt kjører når en nål settes, banker i stedet et kort varsel «Nål satt» på håndleddet ditt. Hvis klokkeappen er helt lukket, når nålen likevel klokken, men klokken banker ikke. Du kan fortsatt se nålen i Live-aktiviteten på klokken, og klokkeappen viser den neste gang du åpner den. Selve iPhone vibrerer ikke når du setter en nål. Mens klokkeappen ikke vises på skjermen, bruker den strømsparende GPS for å spare batteri, og den slutter å bruke GPS etter 30 minutter, 5 minutter etter at du har kommet frem og blitt der, eller når Funnet fullføres på klokken eller lagres på iPhone. Å åpne klokkeappen starter veiledningen igjen. Du kan også trykke på Sett veiledning på pause for å stoppe posisjonen, eller trykke på Funnet på klokken. Målingen sendes til iPhone, og neste gang appen er i forgrunnen, kan du se gjennom den og trykke på Lagre måling eller Forkast.</dd>
+            <dt>Kartet mitt ble vridd, sammenklemt eller havnet langt unna.</dt>
+            <dd>To punkter er sannsynligvis byttet om, for eksempel punkt 2 på gravkartet matchet med stedet for punkt 3 på satellitten. Se på feillisten, slett det dårligste punktet og match det igjen.</dd>
 
-        <dt>Hvordan fungerer iCloud-synkronisering?</dt>
-        <dd>Hvis du er logget på iCloud med iCloud Drive slått på, synkroniseres kirkegårdene, gravkartene og de lagrede målingene dine mellom iPhone og iPad, og sidepanelet viser når den er i bruk. Lagrekkefølgen, skjulte kart, beskjæringer og tekst er en del av kirkegården, så de synkroniseres også. Hvis den samme kirkegården endres på to enheter samtidig, beholdes begge versjonene, og den eldste får «(kopi)» etter navnet. Uten iCloud blir alt på enheten. For en sikkerhetskopi kan du dele en kirkegårdspakke.</dd>
+            <dt>Erstatter Hurtigtilpasning Presis tilpasning?</dt>
+            <dd>Ja, de erstatter hverandre. Hvis du lagrer en Hurtigtilpasning etter en Presis tilpasning, forkastes de matchede punktene, og skjermen Hurtigtilpasning advarer deg først.</dd>
 
-        <dt>Hvordan deler jeg en kirkegård?</dt>
-        <dd>Velg Del kirkegårdspakke, i Rediger kirkegård, i •••-menyen, eller ved å trykke og holde på kirkegården i listen. Det lager én .zip-fil med kirkegården og alle gravkartene, inkludert lagrekkefølgen, skjulte kart, beskjæringer og tekst. For å åpne en pakke noen har sendt deg, trykker du på Importer kirkegård. Del fil uten bilder sender bare tilpasningene, og den andre enheten legger til hvert bilde selv. Lagrede målinger er aldri med.</dd>
+            <dt>Hva betyr «± 4 m» på et kart?</dt>
+            <dd>Det er hvor mye en gravposisjon hentet fra det gravkartet kan avvike. For et kart som er tilpasset med punkter, er det omtrent 1,6 ganger gjennomsnittlig feil pluss 2 m. Et kart som er tilpasset for hånd med Hurtigtilpasning, viser en typisk feil på 8 m.</dd>
 
-        <dt>Liten tekst på et kart ser uskarp ut når jeg zoomer inn.</dt>
-        <dd>Kart som er lagt til fra en PDF, holder seg skarpe ved alle zoomnivåer. Hvis et kart ble lagt til fra et bilde, eller fra en PDF før appen lagret siden, gjør det ikke det. For å rette et PDF-kart åpner du gravkartet og bruker Erstatt bilde med samme PDF-side. Tilpasningen beholdes når formen er den samme.</dd>
+            <dt>Liten tekst på et kart ser uskarp ut når jeg zoomer inn.</dt>
+            <dd>Kart som er lagt til fra en PDF, holder seg skarpe ved alle zoomnivåer. Hvis et kart ble lagt til fra et bilde, åpner du gravkartet og bruker <span class="ui">Erstatt bilde</span> med samme PDF-side. Tilpasningen beholdes når formen er den samme.</dd>
 
-        <dt>Lagre er nedtonet i Presis tilpasning.</dt>
-        <dd>Du trenger minst tre punkter, eller ett med Fast målestokk, og en tilpasning som fungerer. Sjekk meldingen i Omformingsparametere. For eksempel betyr «Punktene ligger alle på linje» at du bør legge til et punkt til siden.</dd>
+            <dt>Pilen, avstanden eller Funnet mangler.</dt>
+            <dd>Posisjon kan være slått av for appen. Sjekk Innstillinger, deretter Personvern og sikkerhet, deretter Stedstjenester, deretter Cartographer, og tillat posisjon mens du bruker appen. På Mac vises ikke disse funksjonene, fordi gåveiledning trenger GPS.</dd>
 
-        <dt>Kartet mitt ble vridd, sammenklemt eller havnet langt unna.</dt>
-        <dd>To punkter er sannsynligvis byttet om, for eksempel punkt 2 på gravkartet matchet med stedet for punkt 3 på satellitten. Se på feillisten, slett det dårligste punktet og match det igjen.</dd>
+            <dt>Hvilke enheter vises avstander i?</dt>
+            <dd>Avstander følger enhetens innstilling for Målesystem, under Innstillinger, Generelt, Språk og region. Med USA eller Storbritannia ser du fot og miles; med Metrisk meter og kilometer. Apple Watch følger samme innstilling.</dd>
 
-        <dt>Erstatter Hurtigtilpasning Presis tilpasning?</dt>
-        <dd>Ja, de erstatter hverandre. Hvis du lagrer en Hurtigtilpasning etter en Presis tilpasning, forkastes de matchede punktene, og skjermen Hurtigtilpasning advarer deg først.</dd>
+            <dt>Trenger jeg internettforbindelse?</dt>
+            <dd>Satellittbildene og søket etter kirkegårder trenger det. Kirkegårdene og gravkartene dine lagres med appen, og med iCloud slått på lastes de ned i bakgrunnen, slik at de er der når du er på kirkegården.</dd>
 
-        <dt>Hvor lagres dataene mine?</dt>
-        <dd>Kirkegårdene, gravkartene og de lagrede målingene dine blir på enheten din, og i din egen iCloud hvis du bruker det. De sendes ikke til oss. Hvis du sletter appen, slettes det som bare er lagret på enheten.</dd>
+            <dt>Kirkegårdene mine synkroniseres ikke mellom enheter.</dt>
+            <dd>Kontroller at hver enhet er logget på samme iCloud-konto og at iCloud Drive er slått på. Nederst i kirkegårdslisten står det om synkronisering er i bruk, eller om kirkegårdene bare er lagret på denne enheten.</dd>
 
-        <dt>Har appen reklame eller kjøp i appen?</dt>
-        <dd>Nei. Graveyard Cartographer har ingen reklame og ingen kjøp i appen.</dd>
-      </dl>
-    </section>
+            <dt>Hvor lagres dataene mine?</dt>
+            <dd>Kirkegårdene, gravkartene og de lagrede målingene dine blir på enheten din, og i din egen iCloud hvis du bruker det. De sendes ikke til oss. Hvis du sletter appen, slettes det som bare er lagret på enheten.</dd>
 
-    <section class="card" id="contact">
-      <h2>Kontakt</h2>
-      <p>Hvis du har et spørsmål, et problem eller et forslag, kan du sende oss en e-post på <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>. Det er den beste måten å nå oss på.</p>
-      <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Send e-post til kundestøtte</a></p>
-    </section>
-  </main>
+            <dt>Har appen reklame eller kjøp i appen?</dt>
+            <dd>Nei. Graveyard Cartographer har ingen reklame og ingen kjøp i appen.</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>Kontakt</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>Kundestøtte for appen</h3>
+              <p>Spørsmål, problemer eller forslag om Graveyard Cartographer? Send e-post til <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>.</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Send e-post til kundestøtte</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>Fellesskapsarkivet</h3>
+              <p>Spørsmål om opphavsrett, eller noe som trenger administratoren for arkivet: send e-post til <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/nb/">Oversikt over Graveyard Cartographer</a> · <a href="/graveyard-cartographer/nb/privacy/">Personvernerklæring</a></p>
+          <a class="back-to-top" href="#top">Tilbake til toppen</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
 
   <footer class="site">
     <div class="wrap">
