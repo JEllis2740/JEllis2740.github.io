@@ -11,19 +11,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TPL = ROOT / "i18n" / "templates"
-APPS = ["flex-fuel", "ultimate-dice-bag", "graveyard-cartographer", "brink-tracker", "clue-tracker", "seed-timer"]
+APPS = ["flex-fuel", "ultimate-dice-bag", "graveyard-cartographer", "brink-tracker", "clue-tracker", "seed-timer", "trail-marker", "pine-river-football"]
 PAGES = ["marketing", "support", "privacy"]
 
 KEEP = {
     "width=device-width, initial-scale=1", "website",
     "", "Pine River Codeworks", "Flex Fuel", "Ultimate Dice Bag", "Clue Worksheet",
     "Graveyard Cartographer", "Trail Marker", "Brink Tracker", "Seed Timer",
+    "Pine River Football",
 }
 # Review titles, quotes and reviewer names stay as written on the App Store.
 KEEP_REVIEWS = {
     "brink-tracker": [],
     "clue-tracker": [],
     "seed-timer": [],
+    "trail-marker": [],
+    "pine-river-football": [],
     "graveyard-cartographer": [],
     "flex-fuel": ["The Road Hog", "Awesome app, really easy to use, takes the guessing out of which one to buy!",
                   "The Gear Floater", "Flannel shirt", "Easy to use. First time you fuel up you save enough to pay for app purchase.",

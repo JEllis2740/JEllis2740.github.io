@@ -1,8 +1,7 @@
 # Localized app pages and home page
 
-The marketing, support, and privacy pages for **Flex Fuel** (en, es, es-419, pt-BR, fr, sv, fi, de, hu),
-**Ultimate Dice Bag** (en, es-419, ja, de, fr, it, es, pt-BR, zh-Hant, pl, ko, nl, sv, da, nb, fi, cs, hu, ro, pt-PT, tr, zh-Hans), **Graveyard Cartographer**, **Brink Tracker**, **Clue Worksheet**, and **Seed Timer**
-(`/clue-tracker/`) are generated from templates plus per-language string files.
+The marketing, support, and privacy pages for **Flex Fuel**, **Ultimate Dice Bag**, **Graveyard Cartographer**, **Brink Tracker**, **Clue Worksheet** (`/clue-tracker/`), **Seed Timer**, **Trail Marker**, and **Pine River Football** are generated from templates plus per-language string files.
+Each app includes the standard site languages en, es-419, es, pt-BR, pt-PT, fr, fr-CA, de, it, nl, pl, cs, sv, nb, da, fi, tr, vi, ja, ko, zh-Hans, and zh-Hant, plus any extra languages that app already offered.
 Don't hand-edit the generated HTML; edit the sources here and regenerate.
 
 ## Layout
@@ -50,7 +49,7 @@ The home page language list is the union of every locale used by any app. Locali
 Add it to `languages` in `config.json` (and the app's `languages` list, plus a `ui` label), create
 `strings/<app>/<lang>.json`, and rebuild.
 
-Brink Tracker, Clue Worksheet, and Seed Timer canonical and hreflang URLs use `https://pinerivercodeworks.com`.
+Brink Tracker, Clue Worksheet, Seed Timer, and Pine River Football canonical and hreflang URLs use `https://pinerivercodeworks.com`.
 Their generated pages include the `© 2026 Pine River Codeworks LLC.` footer. Do not regenerate every app
 from the older templates unless those templates have been refreshed, because a full rebuild can restore
 earlier footers and layout on Flex Fuel, Ultimate Dice Bag, and Graveyard Cartographer.

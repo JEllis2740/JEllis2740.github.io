@@ -101,7 +101,7 @@ for app_name, app in cfg["apps"].items():
                         errors.append(f"{tag}: link to English app page {ref}")
                 body = re.sub(r"<nav class=\"lang-switch\".*?</nav>", "", html, flags=re.S)
                 body = re.sub(r"<blockquote>.*?</blockquote>", "", body, flags=re.S)
-                allowed = {"fr": ["Contact</h2>"], "sv": ["Support</a>"], "de": ["Support</a>"], "da": ["Support</a>"], "nl": ["Contact</h2>"], "ro": ["Contact</h2>"]}.get(lang, [])
+                allowed = {"fr": ["Contact</h2>"], "fr-ca": ["Contact</h2>"], "sv": ["Support</a>"], "de": ["Support</a>"], "da": ["Support</a>"], "nl": ["Contact</h2>"], "ro": ["Contact</h2>"]}.get(lang, [])
                 for lab in ENGLISH_LABELS:
                     if lab in body and lab not in allowed:
                         errors.append(f"{tag}: leftover English label {lab!r}")
@@ -168,8 +168,6 @@ for lang in site["languages"]:
             if lab == "Home" and strings.get("Home") != "Home" and ">Home<" in body:
                 errors.append(f"{tag}: leftover English label {lab!r}")
         for app in lang["apps"]:
-            if app == "trail-marker":
-                continue
             if f'href="/{app}/{lang["folder"]}/"' not in html:
                 errors.append(f"{tag}: missing localized link for {app}")
 

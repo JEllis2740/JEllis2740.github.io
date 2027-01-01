@@ -7,10 +7,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <title>Pine River Codeworks</title>
-  <meta name="description" content="Pine River Codeworks 是一家獨立應用工作室。這裡有 Flex Fuel Calculator、Ultimate Dice Bag、Clue Worksheet、Graveyard Cartographer、Trail Marker、Brink Tracker 和 Seed Timer，以及每個應用的支援與隱私資訊。">
+  <meta name="description" content="Pine River Codeworks 是一家獨立應用工作室。這裡有 Flex Fuel Calculator、Ultimate Dice Bag、Clue Worksheet、Graveyard Cartographer、Trail Marker、Brink Tracker、Seed Timer 和 Pine River Football，以及每個應用的支援與隱私資訊。">
   <link rel="canonical" href="https://pinerivercodeworks.com/zh-hant/">
   <meta property="og:title" content="Pine River Codeworks">
-  <meta property="og:description" content="Flex Fuel Calculator、Ultimate Dice Bag、Clue Worksheet、Graveyard Cartographer、Trail Marker、Brink Tracker 和 Seed Timer 的首頁。">
+  <meta property="og:description" content="Flex Fuel Calculator、Ultimate Dice Bag、Clue Worksheet、Graveyard Cartographer、Trail Marker、Brink Tracker、Seed Timer 和 Pine River Football 的首頁。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_Hant">
   <meta property="og:url" content="https://pinerivercodeworks.com/zh-hant/">
@@ -27,6 +27,7 @@
   <link rel="alternate" hreflang="es-419" href="https://pinerivercodeworks.com/es-419/">
   <link rel="alternate" hreflang="pt-BR" href="https://pinerivercodeworks.com/pt-br/">
   <link rel="alternate" hreflang="fr" href="https://pinerivercodeworks.com/fr/">
+  <link rel="alternate" hreflang="fr-CA" href="https://pinerivercodeworks.com/fr-ca/">
   <link rel="alternate" hreflang="sv" href="https://pinerivercodeworks.com/sv/">
   <link rel="alternate" hreflang="fi" href="https://pinerivercodeworks.com/fi/">
   <link rel="alternate" hreflang="de" href="https://pinerivercodeworks.com/de/">
@@ -49,6 +50,7 @@
   <link rel="alternate" hreflang="ko" href="https://pinerivercodeworks.com/ko/">
   <link rel="alternate" hreflang="el" href="https://pinerivercodeworks.com/el/">
   <link rel="alternate" hreflang="tr" href="https://pinerivercodeworks.com/tr/">
+  <link rel="alternate" hreflang="vi" href="https://pinerivercodeworks.com/vi/">
   <link rel="alternate" hreflang="x-default" href="https://pinerivercodeworks.com/">
   <link rel="stylesheet" href="/i18n/lang-switch.css">
 </head>
@@ -58,13 +60,14 @@
       <a class="brand" href="/zh-hant/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
       <nav>
         <a href="/zh-hant/" aria-current="page">首頁</a>
-        <a href="/flex-fuel/" data-app="flex-fuel">Flex Fuel</a>
+        <a href="/flex-fuel/zh-hant/" data-app="flex-fuel">Flex Fuel</a>
         <a href="/ultimate-dice-bag/zh-hant/" data-app="ultimate-dice-bag">Ultimate Dice Bag</a>
         <a href="/clue-tracker/zh-hant/" data-app="clue-tracker">Clue Worksheet</a>
         <a href="/graveyard-cartographer/zh-hant/" data-app="graveyard-cartographer">Graveyard Cartographer</a>
-        <a href="/trail-marker/" data-app="trail-marker">Trail Marker</a>
+        <a href="/trail-marker/zh-hant/" data-app="trail-marker">Trail Marker</a>
         <a href="/brink-tracker/zh-hant/" data-app="brink-tracker">Brink Tracker</a>
         <a href="/seed-timer/zh-hant/" data-app="seed-timer">Seed Timer</a>
+        <a href="/pine-river-football/zh-hant/" data-app="pine-river-football">Pine River Football</a>
       </nav>
       <details class="lang-picker">
         <summary aria-label="語言">繁體中文</summary>
@@ -74,6 +77,7 @@
         <li><a href="/es-419/" lang="es-419" hreflang="es-419">Español (Latinoamérica)</a></li>
         <li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
         <li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li>
+        <li><a href="/fr-ca/" lang="fr-CA" hreflang="fr-CA">Français (Canada)</a></li>
         <li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li>
         <li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li>
         <li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li>
@@ -96,13 +100,14 @@
         <li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li>
         <li><a href="/el/" lang="el" hreflang="el">Ελληνικά</a></li>
         <li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li>
+        <li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li>
         </ul>
       </details>
     </div>
   </header>
 
   <div class="lang-suggest" hidden></div>
-  <script type="application/json" id="lang-suggest-data">{"current": "zh-hant", "languages": [{"code": "en", "htmlLang": "en", "name": "English", "href": "/"}, {"code": "es", "htmlLang": "es", "name": "Español", "href": "/es/"}, {"code": "es-419", "htmlLang": "es-419", "name": "Español (Latinoamérica)", "href": "/es-419/"}, {"code": "pt-br", "htmlLang": "pt-BR", "name": "Português (Brasil)", "href": "/pt-br/"}, {"code": "fr", "htmlLang": "fr", "name": "Français", "href": "/fr/"}, {"code": "sv", "htmlLang": "sv", "name": "Svenska", "href": "/sv/"}, {"code": "fi", "htmlLang": "fi", "name": "Suomi", "href": "/fi/"}, {"code": "de", "htmlLang": "de", "name": "Deutsch", "href": "/de/"}, {"code": "hu", "htmlLang": "hu", "name": "Magyar", "href": "/hu/"}, {"code": "th", "htmlLang": "th", "name": "ไทย", "href": "/th/"}, {"code": "cs", "htmlLang": "cs", "name": "Čeština", "href": "/cs/"}, {"code": "it", "htmlLang": "it", "name": "Italiano", "href": "/it/"}, {"code": "nl", "htmlLang": "nl", "name": "Nederlands", "href": "/nl/"}, {"code": "pl", "htmlLang": "pl", "name": "Polski", "href": "/pl/"}, {"code": "ru", "htmlLang": "ru", "name": "Русский", "href": "/ru/"}, {"code": "he", "htmlLang": "he", "name": "עברית", "href": "/he/"}, {"code": "ja", "htmlLang": "ja", "name": "日本語", "href": "/ja/"}, {"code": "nb", "htmlLang": "nb", "name": "Norsk", "href": "/nb/"}, {"code": "da", "htmlLang": "da", "name": "Dansk", "href": "/da/"}, {"code": "uk", "htmlLang": "uk", "name": "Українська", "href": "/uk/"}, {"code": "zh-hant", "htmlLang": "zh-Hant", "name": "繁體中文", "href": "/zh-hant/"}, {"code": "zh-hans", "htmlLang": "zh-Hans", "name": "简体中文", "href": "/zh-hans/"}, {"code": "pt-pt", "htmlLang": "pt-PT", "name": "Português (Portugal)", "href": "/pt-pt/"}, {"code": "ro", "htmlLang": "ro", "name": "Română", "href": "/ro/"}, {"code": "ko", "htmlLang": "ko", "name": "한국어", "href": "/ko/"}, {"code": "el", "htmlLang": "el", "name": "Ελληνικά", "href": "/el/"}, {"code": "tr", "htmlLang": "tr", "name": "Türkçe", "href": "/tr/"}], "message": "此頁面也提供{language}版本。", "action": "以{language}顯示此頁面", "dismiss": "關閉語言建議", "englishName": "英語"}</script>
+  <script type="application/json" id="lang-suggest-data">{"current": "zh-hant", "languages": [{"code": "en", "htmlLang": "en", "name": "English", "href": "/"}, {"code": "es", "htmlLang": "es", "name": "Español", "href": "/es/"}, {"code": "es-419", "htmlLang": "es-419", "name": "Español (Latinoamérica)", "href": "/es-419/"}, {"code": "pt-br", "htmlLang": "pt-BR", "name": "Português (Brasil)", "href": "/pt-br/"}, {"code": "fr", "htmlLang": "fr", "name": "Français", "href": "/fr/"}, {"code": "fr-ca", "htmlLang": "fr-CA", "name": "Français (Canada)", "href": "/fr-ca/"}, {"code": "sv", "htmlLang": "sv", "name": "Svenska", "href": "/sv/"}, {"code": "fi", "htmlLang": "fi", "name": "Suomi", "href": "/fi/"}, {"code": "de", "htmlLang": "de", "name": "Deutsch", "href": "/de/"}, {"code": "hu", "htmlLang": "hu", "name": "Magyar", "href": "/hu/"}, {"code": "th", "htmlLang": "th", "name": "ไทย", "href": "/th/"}, {"code": "cs", "htmlLang": "cs", "name": "Čeština", "href": "/cs/"}, {"code": "it", "htmlLang": "it", "name": "Italiano", "href": "/it/"}, {"code": "nl", "htmlLang": "nl", "name": "Nederlands", "href": "/nl/"}, {"code": "pl", "htmlLang": "pl", "name": "Polski", "href": "/pl/"}, {"code": "ru", "htmlLang": "ru", "name": "Русский", "href": "/ru/"}, {"code": "he", "htmlLang": "he", "name": "עברית", "href": "/he/"}, {"code": "ja", "htmlLang": "ja", "name": "日本語", "href": "/ja/"}, {"code": "nb", "htmlLang": "nb", "name": "Norsk", "href": "/nb/"}, {"code": "da", "htmlLang": "da", "name": "Dansk", "href": "/da/"}, {"code": "uk", "htmlLang": "uk", "name": "Українська", "href": "/uk/"}, {"code": "zh-hant", "htmlLang": "zh-Hant", "name": "繁體中文", "href": "/zh-hant/"}, {"code": "zh-hans", "htmlLang": "zh-Hans", "name": "简体中文", "href": "/zh-hans/"}, {"code": "pt-pt", "htmlLang": "pt-PT", "name": "Português (Portugal)", "href": "/pt-pt/"}, {"code": "ro", "htmlLang": "ro", "name": "Română", "href": "/ro/"}, {"code": "ko", "htmlLang": "ko", "name": "한국어", "href": "/ko/"}, {"code": "el", "htmlLang": "el", "name": "Ελληνικά", "href": "/el/"}, {"code": "tr", "htmlLang": "tr", "name": "Türkçe", "href": "/tr/"}, {"code": "vi", "htmlLang": "vi", "name": "Tiếng Việt", "href": "/vi/"}], "message": "此頁面也提供{language}版本。", "action": "以{language}顯示此頁面", "dismiss": "關閉語言建議", "englishName": "英語"}</script>
   <script src="/i18n/home-lang.js" defer></script>
 
   <main class="marketing-main">
@@ -129,6 +134,26 @@
       <div class="wrap wide">
         <h2>我們的應用</h2>
         <div class="app-cards">
+          <article class="app-card flex" data-app="flex-fuel">
+            <a class="icon" href="/flex-fuel/zh-hant/" tabindex="-1" aria-hidden="true">
+              <picture>
+                <source type="image/webp" srcset="/assets/icons/flex-fuel.webp">
+                <img src="/assets/icons/flex-fuel.png" width="72" height="72" alt="">
+              </picture>
+            </a>
+            <div>
+              <h3><a href="/flex-fuel/zh-hant/">Flex Fuel Calculator</a></h3>
+              <p class="one-liner">E85 還是汽油？輸入每種燃料的價格和油耗，Flex Fuel 會並排顯示每英里成本，方便你在加油前做決定。</p>
+            </div>
+            <div class="card-meta">
+              <a class="btn" href="https://apps.apple.com/us/app/flex-fuel-calculator/id513610546">在 App Store 查看</a>
+              <a class="more" href="/flex-fuel/zh-hant/">查看應用</a>
+              <p class="card-links">
+                <a href="/flex-fuel/zh-hant/support/">支援</a>
+                <a href="/flex-fuel/zh-hant/privacy/">隱私權政策</a>
+              </p>
+            </div>
+          </article>
           <article class="app-card dice" data-app="ultimate-dice-bag">
             <a class="icon" href="/ultimate-dice-bag/zh-hant/" tabindex="-1" aria-hidden="true">
               <picture>
@@ -189,6 +214,26 @@
               </p>
             </div>
           </article>
+          <article class="app-card trail" data-app="trail-marker">
+            <a class="icon" href="/trail-marker/zh-hant/" tabindex="-1" aria-hidden="true">
+              <picture>
+                <source type="image/webp" srcset="/assets/icons/trail-marker.webp">
+                <img src="/assets/icons/trail-marker.png" width="72" height="72" alt="">
+              </picture>
+            </a>
+            <div>
+              <h3><a href="/trail-marker/zh-hant/">Trail Marker</a></h3>
+              <p class="one-liner">標記航點，留下軌跡，並找到回去的路。面向 iPhone、iPad 和 Apple Watch 的手持式 GPS 風格應用，並有 Mac 配套應用。</p>
+            </div>
+            <div class="card-meta">
+              <span class="pill">即將登上 App Store</span>
+              <a class="more" href="/trail-marker/zh-hant/">查看應用</a>
+              <p class="card-links">
+                <a href="/trail-marker/zh-hant/support/">支援</a>
+                <a href="/trail-marker/zh-hant/privacy/">隱私權政策</a>
+              </p>
+            </div>
+          </article>
           <article class="app-card brink" data-app="brink-tracker">
             <a class="icon" href="/brink-tracker/zh-hant/" tabindex="-1" aria-hidden="true">
               <picture>
@@ -229,45 +274,23 @@
               </p>
             </div>
           </article>
-          <article class="app-card flex" data-app="flex-fuel">
-            <a class="icon" href="/flex-fuel/" tabindex="-1" aria-hidden="true">
+          <article class="app-card football" data-app="pine-river-football">
+            <a class="icon" href="/pine-river-football/zh-hant/" tabindex="-1" aria-hidden="true">
               <picture>
-                <source type="image/webp" srcset="/assets/icons/flex-fuel.webp">
-                <img src="/assets/icons/flex-fuel.png" width="72" height="72" alt="">
+                <source type="image/webp" srcset="/assets/icons/pine-river-football.webp">
+                <img src="/assets/icons/pine-river-football.png" width="72" height="72" alt="">
               </picture>
             </a>
             <div>
-              <h3><a href="/flex-fuel/">Flex Fuel Calculator</a></h3>
-              <p class="one-liner">E85 還是汽油？輸入每種燃料的價格和油耗，Flex Fuel 會並排顯示每英里成本，方便你在加油前做決定。</p>
+              <h3><a href="/pine-river-football/zh-hant/">Pine River Football</a></h3>
+              <p class="one-liner">一款面向 iPhone、iPad 和 Mac 的復古掌機風格美式足球遊戲。選擇跑陣／踢球或傳球，布置阻擋球員，然後以初級或職業難度遊玩。</p>
             </div>
             <div class="card-meta">
-              <p class="lang-note">英語</p>
-              <a class="btn" href="https://apps.apple.com/us/app/flex-fuel-calculator/id513610546">在 App Store 查看</a>
-              <a class="more" href="/flex-fuel/">查看應用</a>
-              <p class="card-links">
-                <a href="/flex-fuel/support/">支援</a>
-                <a href="/flex-fuel/privacy/">隱私權政策</a>
-              </p>
-            </div>
-          </article>
-          <article class="app-card trail" data-app="trail-marker">
-            <a class="icon" href="/trail-marker/" tabindex="-1" aria-hidden="true">
-              <picture>
-                <source type="image/webp" srcset="/assets/icons/trail-marker.webp">
-                <img src="/assets/icons/trail-marker.png" width="72" height="72" alt="">
-              </picture>
-            </a>
-            <div>
-              <h3><a href="/trail-marker/">Trail Marker</a></h3>
-              <p class="one-liner">標記航點，留下軌跡，並找到回去的路。面向 iPhone、iPad 和 Apple Watch 的手持式 GPS 風格應用，並有 Mac 配套應用。</p>
-            </div>
-            <div class="card-meta">
-              <p class="lang-note">英語</p>
               <span class="pill">即將登上 App Store</span>
-              <a class="more" href="/trail-marker/">查看應用</a>
+              <a class="more" href="/pine-river-football/zh-hant/">查看應用</a>
               <p class="card-links">
-                <a href="/trail-marker/support/">支援</a>
-                <a href="/trail-marker/privacy/">隱私權政策</a>
+                <a href="/pine-river-football/zh-hant/support/">支援</a>
+                <a href="/pine-river-football/zh-hant/privacy/">隱私權政策</a>
               </p>
             </div>
           </article>
@@ -284,13 +307,14 @@
         <h2>支援與隱私</h2>
         <p>需要某個應用的協助，或想知道它如何處理你的資料？每個應用都有自己的支援頁面和隱私權政策。</p>
         <ul class="support-list">
+          <li data-app="flex-fuel"><strong>Flex Fuel Calculator</strong> <a href="/flex-fuel/zh-hant/support/">支援</a> <a href="/flex-fuel/zh-hant/privacy/">隱私權政策</a></li>
           <li data-app="ultimate-dice-bag"><strong>Ultimate Dice Bag</strong> <a href="/ultimate-dice-bag/zh-hant/support/">支援</a> <a href="/ultimate-dice-bag/zh-hant/privacy/">隱私權政策</a></li>
           <li data-app="clue-tracker"><strong>Clue Worksheet</strong> <a href="/clue-tracker/zh-hant/support/">支援</a> <a href="/clue-tracker/zh-hant/privacy/">隱私權政策</a></li>
           <li data-app="graveyard-cartographer"><strong>Graveyard Cartographer</strong> <a href="/graveyard-cartographer/zh-hant/support/">支援</a> <a href="/graveyard-cartographer/zh-hant/privacy/">隱私權政策</a></li>
+          <li data-app="trail-marker"><strong>Trail Marker</strong> <a href="/trail-marker/zh-hant/support/">支援</a> <a href="/trail-marker/zh-hant/privacy/">隱私權政策</a></li>
           <li data-app="brink-tracker"><strong>Brink Tracker</strong> <a href="/brink-tracker/zh-hant/support/">支援</a> <a href="/brink-tracker/zh-hant/privacy/">隱私權政策</a></li>
           <li data-app="seed-timer"><strong>Seed Timer</strong> <a href="/seed-timer/zh-hant/support/">支援</a> <a href="/seed-timer/zh-hant/privacy/">隱私權政策</a></li>
-          <li data-app="flex-fuel"><strong>Flex Fuel Calculator</strong> <a href="/flex-fuel/support/">支援</a> <a href="/flex-fuel/privacy/">隱私權政策</a> <span class="lang-note">英語</span></li>
-          <li data-app="trail-marker"><strong>Trail Marker</strong> <a href="/trail-marker/support/">支援</a> <a href="/trail-marker/privacy/">隱私權政策</a> <span class="lang-note">英語</span></li>
+          <li data-app="pine-river-football"><strong>Pine River Football</strong> <a href="/pine-river-football/zh-hant/support/">支援</a> <a href="/pine-river-football/zh-hant/privacy/">隱私權政策</a></li>
         </ul>
         <p class="disclaimer">Clue Worksheet 是非官方配套應用，與 Hasbro 沒有關聯，也未獲得 Hasbro 認可。Clue 是 Hasbro 的商標。Brink Tracker 是為 Pandemic: On the Brink 製作的非官方愛好者配套應用，與 Z-Man Games 或 Asmodee 沒有關聯，也未獲得其認可或贊助。</p>
       </div>
