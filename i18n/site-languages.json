@@ -19,6 +19,7 @@
         "fi",
         "flex-fuel",
         "fr",
+        "fr-ca",
         "graveyard-cartographer",
         "he",
         "hu",
@@ -27,6 +28,7 @@
         "ko",
         "nb",
         "nl",
+        "pine-river-football",
         "pl",
         "pt-br",
         "pt-pt",
@@ -39,6 +41,7 @@
         "trail-marker",
         "uk",
         "ultimate-dice-bag",
+        "vi",
         "zh-hans",
         "zh-hant"
       ]
@@ -54,7 +57,9 @@
         "clue-tracker",
         "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -66,9 +71,12 @@
       "hreflang": "es-419",
       "apps": [
         "brink-tracker",
+        "clue-tracker",
         "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -83,7 +91,9 @@
         "clue-tracker",
         "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -98,7 +108,26 @@
         "clue-tracker",
         "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "fr-ca",
+      "folder": "fr-ca",
+      "name": "Français (Canada)",
+      "htmlLang": "fr-CA",
+      "hreflang": "fr-CA",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "pine-river-football",
+        "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -113,7 +142,9 @@
         "clue-tracker",
         "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -128,7 +159,9 @@
         "clue-tracker",
         "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -143,7 +176,9 @@
         "clue-tracker",
         "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -181,7 +216,9 @@
         "clue-tracker",
         "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -194,8 +231,11 @@
       "apps": [
         "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -208,8 +248,11 @@
       "apps": [
         "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -222,8 +265,11 @@
       "apps": [
         "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -257,8 +303,11 @@
       "apps": [
         "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -269,9 +318,13 @@
       "htmlLang": "nb",
       "hreflang": "nb",
       "apps": [
+        "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -282,9 +335,13 @@
       "htmlLang": "da",
       "hreflang": "da",
       "apps": [
+        "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -307,8 +364,11 @@
       "apps": [
         "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -321,8 +381,11 @@
       "apps": [
         "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
         "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -334,6 +397,12 @@
       "hreflang": "pt-PT",
       "apps": [
         "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "pine-river-football",
+        "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -356,8 +425,13 @@
       "htmlLang": "ko",
       "hreflang": "ko",
       "apps": [
+        "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "pine-river-football",
         "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     },
@@ -378,7 +452,30 @@
       "htmlLang": "tr",
       "hreflang": "tr",
       "apps": [
+        "brink-tracker",
         "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "pine-river-football",
+        "seed-timer",
+        "trail-marker",
+        "ultimate-dice-bag"
+      ]
+    },
+    {
+      "code": "vi",
+      "folder": "vi",
+      "name": "Tiếng Việt",
+      "htmlLang": "vi",
+      "hreflang": "vi",
+      "apps": [
+        "brink-tracker",
+        "clue-tracker",
+        "flex-fuel",
+        "graveyard-cartographer",
+        "pine-river-football",
+        "seed-timer",
+        "trail-marker",
         "ultimate-dice-bag"
       ]
     }

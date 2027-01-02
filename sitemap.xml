@@ -16,6 +16,9 @@
     <loc>https://pinerivercodeworks.com/fr/</loc>
   </url>
   <url>
+    <loc>https://pinerivercodeworks.com/fr-ca/</loc>
+  </url>
+  <url>
     <loc>https://pinerivercodeworks.com/sv/</loc>
   </url>
   <url>
@@ -80,5 +83,8 @@
   </url>
   <url>
     <loc>https://pinerivercodeworks.com/tr/</loc>
+  </url>
+  <url>
+    <loc>https://pinerivercodeworks.com/vi/</loc>
   </url>
 </urlset>

@@ -26,6 +26,11 @@
       "hreflang": "fr",
       "name": "Français"
     },
+    "fr-ca": {
+      "htmlLang": "fr-CA",
+      "hreflang": "fr-CA",
+      "name": "Français (Canada)"
+    },
     "sv": {
       "htmlLang": "sv",
       "hreflang": "sv",
@@ -136,6 +141,11 @@
       "htmlLang": "tr",
       "hreflang": "tr",
       "name": "Türkçe"
+    },
+    "vi": {
+      "htmlLang": "vi",
+      "hreflang": "vi",
+      "name": "Tiếng Việt"
     }
   },
   "apps": {
@@ -152,7 +162,20 @@
         "de",
         "hu",
         "th",
-        "cs"
+        "cs",
+        "pt-pt",
+        "fr-ca",
+        "it",
+        "nl",
+        "pl",
+        "nb",
+        "da",
+        "tr",
+        "vi",
+        "ja",
+        "ko",
+        "zh-hans",
+        "zh-hant"
       ]
     },
     "ultimate-dice-bag": {
@@ -179,7 +202,9 @@
         "ro",
         "pt-pt",
         "tr",
-        "zh-hans"
+        "zh-hans",
+        "fr-ca",
+        "vi"
       ],
       "languageNames": {
         "es-419": "Español (México)"
@@ -207,7 +232,12 @@
         "cs",
         "uk",
         "zh-hant",
-        "zh-hans"
+        "zh-hans",
+        "pt-pt",
+        "fr-ca",
+        "tr",
+        "vi",
+        "ko"
       ],
       "languageNames": {
         "es-419": "Español (México)"
@@ -234,7 +264,13 @@
         "fi",
         "cs",
         "hu",
-        "ro"
+        "ro",
+        "fr-ca",
+        "nb",
+        "da",
+        "tr",
+        "vi",
+        "ko"
       ]
     },
     "clue-tracker": {
@@ -261,7 +297,11 @@
         "hu",
         "ro",
         "el",
-        "tr"
+        "tr",
+        "es-419",
+        "pt-pt",
+        "fr-ca",
+        "vi"
       ],
       "languageNames": {
         "pt-br": "Português"
@@ -288,7 +328,67 @@
         "cs",
         "zh-hans",
         "zh-hant",
-        "pt-br"
+        "pt-br",
+        "pt-pt",
+        "fr-ca",
+        "tr",
+        "vi"
+      ]
+    },
+    "trail-marker": {
+      "dir": "trail-marker",
+      "baseUrl": "https://jellis2740.github.io",
+      "languages": [
+        "en",
+        "es-419",
+        "es",
+        "pt-br",
+        "pt-pt",
+        "fr",
+        "fr-ca",
+        "de",
+        "it",
+        "nl",
+        "pl",
+        "cs",
+        "sv",
+        "nb",
+        "da",
+        "fi",
+        "tr",
+        "vi",
+        "ja",
+        "ko",
+        "zh-hans",
+        "zh-hant"
+      ]
+    },
+    "pine-river-football": {
+      "dir": "pine-river-football",
+      "baseUrl": "https://pinerivercodeworks.com",
+      "languages": [
+        "en",
+        "es-419",
+        "es",
+        "pt-br",
+        "pt-pt",
+        "fr",
+        "fr-ca",
+        "de",
+        "it",
+        "nl",
+        "pl",
+        "cs",
+        "sv",
+        "nb",
+        "da",
+        "fi",
+        "tr",
+        "vi",
+        "ja",
+        "ko",
+        "zh-hans",
+        "zh-hant"
       ]
     }
   },
@@ -378,6 +478,12 @@
     },
     "tr": {
       "language": "Dil"
+    },
+    "fr-ca": {
+      "language": "Langue"
+    },
+    "vi": {
+      "language": "Ngôn ngữ"
     }
   }
 }

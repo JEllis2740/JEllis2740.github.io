@@ -86,6 +86,14 @@ body.theme-seed {
   --banner-fade: #8a6a3c;
 }
 
+body.theme-football {
+  --accent: #1f5a28;
+  --accent-hover: #143d1b;
+  --link: #1f5a28;
+  --wash: #eef5ea;
+  --banner-fade: #1b3d1a;
+}
+
 body.marketing a:hover {
   color: var(--accent-hover);
 }
@@ -626,6 +634,7 @@ a.app-card:focus-visible {
 .app-card.trail { --card-accent: #2f6b2a; }
 .app-card.brink { --card-accent: #7d1a4e; }
 .app-card.seed { --card-accent: #1f6b4a; }
+.app-card.football { --card-accent: #1f5a28; }
 
 .home-about {
   padding: 0 0 1rem;

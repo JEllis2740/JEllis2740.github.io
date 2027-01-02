@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+  <title>Hỗ trợ Graveyard Cartographer — Pine River Codeworks</title>
+  <meta name="description" content="Hướng dẫn từng bước cho Graveyard Cartographer: thêm và sửa nghĩa trang, bản đồ lô mộ, cắt, căn chỉnh, ghi chú văn bản, tìm ngôi mộ, chia sẻ, iCloud và Kho cộng đồng.">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="alternate" hreflang="en" href="https://jellis2740.github.io/graveyard-cartographer/support/">
+  <link rel="alternate" hreflang="es-419" href="https://jellis2740.github.io/graveyard-cartographer/es-419/support/">
+  <link rel="alternate" hreflang="es" href="https://jellis2740.github.io/graveyard-cartographer/es/support/">
+  <link rel="alternate" hreflang="fr" href="https://jellis2740.github.io/graveyard-cartographer/fr/support/">
+  <link rel="alternate" hreflang="de" href="https://jellis2740.github.io/graveyard-cartographer/de/support/">
+  <link rel="alternate" hreflang="pt-BR" href="https://jellis2740.github.io/graveyard-cartographer/pt-br/support/">
+  <link rel="alternate" hreflang="it" href="https://jellis2740.github.io/graveyard-cartographer/it/support/">
+  <link rel="alternate" hreflang="nl" href="https://jellis2740.github.io/graveyard-cartographer/nl/support/">
+  <link rel="alternate" hreflang="sv" href="https://jellis2740.github.io/graveyard-cartographer/sv/support/">
+  <link rel="alternate" hreflang="pl" href="https://jellis2740.github.io/graveyard-cartographer/pl/support/">
+  <link rel="alternate" hreflang="ru" href="https://jellis2740.github.io/graveyard-cartographer/ru/support/">
+  <link rel="alternate" hreflang="he" href="https://jellis2740.github.io/graveyard-cartographer/he/support/">
+  <link rel="alternate" hreflang="ja" href="https://jellis2740.github.io/graveyard-cartographer/ja/support/">
+  <link rel="alternate" hreflang="nb" href="https://jellis2740.github.io/graveyard-cartographer/nb/support/">
+  <link rel="alternate" hreflang="da" href="https://jellis2740.github.io/graveyard-cartographer/da/support/">
+  <link rel="alternate" hreflang="fi" href="https://jellis2740.github.io/graveyard-cartographer/fi/support/">
+  <link rel="alternate" hreflang="cs" href="https://jellis2740.github.io/graveyard-cartographer/cs/support/">
+  <link rel="alternate" hreflang="uk" href="https://jellis2740.github.io/graveyard-cartographer/uk/support/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://jellis2740.github.io/graveyard-cartographer/zh-hant/support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jellis2740.github.io/graveyard-cartographer/zh-hans/support/">
+  <link rel="alternate" hreflang="pt-PT" href="https://jellis2740.github.io/graveyard-cartographer/pt-pt/support/">
+  <link rel="alternate" hreflang="fr-CA" href="https://jellis2740.github.io/graveyard-cartographer/fr-ca/support/">
+  <link rel="alternate" hreflang="tr" href="https://jellis2740.github.io/graveyard-cartographer/tr/support/">
+  <link rel="alternate" hreflang="vi" href="https://jellis2740.github.io/graveyard-cartographer/vi/support/">
+  <link rel="alternate" hreflang="ko" href="https://jellis2740.github.io/graveyard-cartographer/ko/support/">
+  <link rel="alternate" hreflang="x-default" href="https://jellis2740.github.io/graveyard-cartographer/support/">
+  <link rel="stylesheet" href="/i18n/lang-switch.css">
+  <link rel="stylesheet" href="/graveyard-cartographer/support/support-docs.css">
+</head>
+<body class="support-docs">
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/brand/pine-river-codeworks-crest.png" width="34" height="34" alt="" decoding="async">Pine River Codeworks</a>
+      <nav><a href="/">Trang chủ</a></nav>
+    </div>
+  </header>
+
+  <nav class="lang-switch" aria-label="Ngôn ngữ">
+    <div class="wrap wide">
+      <span class="lang-switch-label">Ngôn ngữ</span>
+      <ul>
+      <li><a href="/graveyard-cartographer/support/" lang="en" hreflang="en">English</a></li>
+      <li><a href="/graveyard-cartographer/es-419/support/" lang="es-419" hreflang="es-419">Español (México)</a></li>
+      <li><a href="/graveyard-cartographer/es/support/" lang="es" hreflang="es">Español</a></li>
+      <li><a href="/graveyard-cartographer/fr/support/" lang="fr" hreflang="fr">Français</a></li>
+      <li><a href="/graveyard-cartographer/de/support/" lang="de" hreflang="de">Deutsch</a></li>
+      <li><a href="/graveyard-cartographer/pt-br/support/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+      <li><a href="/graveyard-cartographer/it/support/" lang="it" hreflang="it">Italiano</a></li>
+      <li><a href="/graveyard-cartographer/nl/support/" lang="nl" hreflang="nl">Nederlands</a></li>
+      <li><a href="/graveyard-cartographer/sv/support/" lang="sv" hreflang="sv">Svenska</a></li>
+      <li><a href="/graveyard-cartographer/pl/support/" lang="pl" hreflang="pl">Polski</a></li>
+      <li><a href="/graveyard-cartographer/ru/support/" lang="ru" hreflang="ru">Русский</a></li>
+      <li><a href="/graveyard-cartographer/he/support/" lang="he" hreflang="he">עברית</a></li>
+      <li><a href="/graveyard-cartographer/ja/support/" lang="ja" hreflang="ja">日本語</a></li>
+      <li><a href="/graveyard-cartographer/nb/support/" lang="nb" hreflang="nb">Norsk</a></li>
+      <li><a href="/graveyard-cartographer/da/support/" lang="da" hreflang="da">Dansk</a></li>
+      <li><a href="/graveyard-cartographer/fi/support/" lang="fi" hreflang="fi">Suomi</a></li>
+      <li><a href="/graveyard-cartographer/cs/support/" lang="cs" hreflang="cs">Čeština</a></li>
+      <li><a href="/graveyard-cartographer/uk/support/" lang="uk" hreflang="uk">Українська</a></li>
+      <li><a href="/graveyard-cartographer/zh-hant/support/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+      <li><a href="/graveyard-cartographer/zh-hans/support/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+      <li><a href="/graveyard-cartographer/pt-pt/support/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a></li>
+      <li><a href="/graveyard-cartographer/fr-ca/support/" lang="fr-CA" hreflang="fr-CA">Français (Canada)</a></li>
+      <li><a href="/graveyard-cartographer/tr/support/" lang="tr" hreflang="tr">Türkçe</a></li>
+      <li><a href="/graveyard-cartographer/vi/support/" lang="vi" hreflang="vi" aria-current="true">Tiếng Việt</a></li>
+      <li><a href="/graveyard-cartographer/ko/support/" lang="ko" hreflang="ko">한국어</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="support-layout" id="top">
+    <header class="support-hero">
+      <p class="eyebrow">Hướng dẫn hỗ trợ</p>
+      <h1>Hỗ trợ Graveyard Cartographer</h1>
+      <p class="lede">Hướng dẫn từng bước cho mọi phần của Graveyard Cartographer: thêm và sửa nghĩa trang, bản đồ lô mộ, cắt, căn chỉnh, ghi chú văn bản, tìm ngôi mộ, chia sẻ, iCloud và Kho cộng đồng.</p>
+    </header>
+
+    <div class="support-columns">
+      <aside class="support-sidebar" aria-label="Trên trang này">
+        <p class="support-sidebar-title">Trên trang này</p>
+        <nav aria-label="Chủ đề hỗ trợ">
+          <ol>
+            <li><a href="#getting-started">Bắt đầu</a></li>
+            <li class="nav-group" aria-hidden="true">Nghĩa trang</li>
+            <li><a href="#add-graveyard">Thêm nghĩa trang</a></li>
+            <li><a href="#edit-graveyard">Sửa nghĩa trang</a></li>
+            <li class="nav-group" aria-hidden="true">Bản đồ lô mộ</li>
+            <li><a href="#add-plot-map">Thêm bản đồ lô mộ</a></li>
+            <li><a href="#trim-photo">Cắt ảnh hoặc bản đồ</a></li>
+            <li><a href="#align-plot-map">Căn chỉnh bản đồ lô mộ</a></li>
+            <li><a href="#text-notes">Ghi chú văn bản</a></li>
+            <li class="nav-group" aria-hidden="true">Tại nghĩa trang</li>
+            <li><a href="#find-a-grave">Tìm ngôi mộ</a></li>
+            <li><a href="#apple-watch-and-mac">Apple Watch và Mac</a></li>
+            <li class="nav-group" aria-hidden="true">Chia sẻ và đồng bộ</li>
+            <li><a href="#bundles-and-sync">Gói và đồng bộ iCloud</a></li>
+            <li><a href="#community-vault">Kho cộng đồng</a></li>
+            <li class="nav-group" aria-hidden="true">Trợ giúp thêm</li>
+            <li><a href="#troubleshooting">Khắc phục sự cố và câu hỏi thường gặp</a></li>
+            <li><a href="#contact">Liên hệ</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <main class="support-content">
+        <details class="support-jump">
+          <summary>Chuyển tới một chủ đề</summary>
+          <nav aria-label="Chủ đề hỗ trợ">
+            <ol>
+              <li><a href="#getting-started">Bắt đầu</a></li>
+              <li class="nav-group" aria-hidden="true">Nghĩa trang</li>
+              <li><a href="#add-graveyard">Thêm nghĩa trang</a></li>
+              <li><a href="#edit-graveyard">Sửa nghĩa trang</a></li>
+              <li class="nav-group" aria-hidden="true">Bản đồ lô mộ</li>
+              <li><a href="#add-plot-map">Thêm bản đồ lô mộ</a></li>
+              <li><a href="#trim-photo">Cắt ảnh hoặc bản đồ</a></li>
+              <li><a href="#align-plot-map">Căn chỉnh bản đồ lô mộ</a></li>
+              <li><a href="#text-notes">Ghi chú văn bản</a></li>
+              <li class="nav-group" aria-hidden="true">Tại nghĩa trang</li>
+              <li><a href="#find-a-grave">Tìm ngôi mộ</a></li>
+              <li><a href="#apple-watch-and-mac">Apple Watch và Mac</a></li>
+              <li class="nav-group" aria-hidden="true">Chia sẻ và đồng bộ</li>
+              <li><a href="#bundles-and-sync">Gói và đồng bộ iCloud</a></li>
+              <li><a href="#community-vault">Kho cộng đồng</a></li>
+              <li class="nav-group" aria-hidden="true">Trợ giúp thêm</li>
+              <li><a href="#troubleshooting">Khắc phục sự cố và câu hỏi thường gặp</a></li>
+              <li><a href="#contact">Liên hệ</a></li>
+            </ol>
+          </nav>
+        </details>
+
+        <section class="card" id="getting-started">
+          <h2>Bắt đầu</h2>
+          <p>Graveyard Cartographer chồng bản đồ lô mộ từ văn phòng nghĩa trang lên chế độ xem vệ tinh, để bạn chạm vào một ngôi mộ trên bản đồ và lấy vị trí GPS. Bạn có thể sao chép tọa độ, xem chỉ đường đi bộ trong Bản đồ, hoặc theo mũi tên tới đúng chỗ. Mỗi nghĩa trang thực tế là một nghĩa trang trong ứng dụng, và mỗi nghĩa trang giữ các bản đồ lô mộ của riêng nó cùng nhau.</p>
+          <p>Ứng dụng chạy trên iPhone, iPad và Mac, kèm ứng dụng đồng hành trên Apple Watch. Trên Màn hình chính, tên ứng dụng là Cartographer. Ứng dụng cần iOS 17 trở lên.</p>
+          <ol class="steps">
+            <li><strong>Tạo nghĩa trang.</strong> Chạm nút <span class="ui">+</span> (nhãn của nút là <span class="ui">Nghĩa trang mới</span>) và tìm nghĩa trang. Xem <a href="#add-graveyard">Thêm nghĩa trang</a>.</li>
+            <li><strong>Thêm bản đồ lô mộ.</strong> Chạm <span class="ui">Thêm bản đồ lô mộ</span> trên dải ở cuối nghĩa trang và chọn một ảnh, một tệp ảnh hoặc một trang PDF. Xem <a href="#add-plot-map">Thêm bản đồ lô mộ</a>.</li>
+            <li><strong>Căn bản đồ.</strong> Dùng <span class="ui">Căn chỉnh nhanh</span> để kéo, chụm và xoay bản đồ trên ảnh vệ tinh, hoặc <span class="ui">Căn chỉnh chính xác</span> để khớp các mốc. Xem <a href="#align-plot-map">Căn chỉnh bản đồ lô mộ</a>.</li>
+            <li><strong>Tìm ngôi mộ.</strong> Chạm chỗ ngôi mộ trên bản đồ để ghim. Thẻ ở dưới hiện vị trí GPS. Xem <a href="#find-a-grave">Tìm ngôi mộ</a>.</li>
+            <li><strong>Đi tới đó.</strong> Chạm <span class="ui">Sao chép</span> hoặc <span class="ui">Chỉ đường</span>, theo mũi tên và khoảng cách, rồi chạm <span class="ui">Đã tìm thấy</span> tại ngôi mộ.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-graveyard-two-plot-maps.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: danh sách nghĩa trang bên trái và Sunset Memorial Gardens Cemetery trên ảnh vệ tinh, với hai tờ bản đồ lô mộ vẽ chồng lên một phần khu đất, cùng dải bản đồ và thanh trượt từ Vệ tinh sang Bản đồ lô mộ ở dưới.">
+              </picture>
+              <figcaption>Một nghĩa trang trên iPad, với hai bản đồ lô mộ vẽ chồng lên ảnh vệ tinh. Dải ở dưới chứa các bản đồ lô mộ và <span class="ui">Thêm bản đồ lô mộ</span>.</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-plot-maps-overlay.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: một bản đồ lô mộ đặt lên chế độ xem vệ tinh của nghĩa trang, được làm mờ để đường và các khu bên dưới vẫn hiện.">
+              </picture>
+              <figcaption>Một bản đồ lô mộ đã căn chỉnh trên ảnh vệ tinh. Thanh trượt <span class="ui">Vệ tinh</span>–<span class="ui">Bản đồ lô mộ</span> làm mờ dần giữa hai lớp.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Mẹo: chuẩn bị trước khi đi</span>
+            Thêm và căn chỉnh bản đồ lô mộ ở nhà, nơi bạn có kết nối internet tốt. Bản đồ được lưu cùng ứng dụng, nên chúng vẫn có tại nghĩa trang ngay cả khi sóng di động yếu. Bản thân ảnh vệ tinh cần kết nối để tải.
+          </div>
+        </section>
+
+        <section class="card" id="add-graveyard">
+          <h2>Thêm nghĩa trang</h2>
+          <ol class="steps">
+            <li>Trong danh sách nghĩa trang, chạm nút <span class="ui">+</span> ở trên cùng. Trên iPad và Mac, nút có nhãn <span class="ui">Nghĩa trang mới</span>. Màn hình <span class="ui">Nghĩa trang mới</span> mở ra.</li>
+            <li>Dưới <strong>Tìm nghĩa trang</strong>, nhập tên hoặc địa chỉ nghĩa trang vào <span class="ui">Tên hoặc địa chỉ nghĩa trang</span> rồi chạm <span class="ui">Tìm kiếm</span>.</li>
+            <li>Chạm kết quả đúng. Kết quả đó được đánh dấu <span class="ui">Đã chọn</span>.</li>
+            <li>Nếu tìm kiếm không thấy, hãy dùng <strong>Hoặc nhập tọa độ</strong>: nhập vĩ độ và kinh độ theo độ thập phân, chẳng hạn <span class="ui">43.0350, -82.4888</span>, hoặc chạm <span class="ui">Dùng vị trí của tôi</span> khi bạn đang ở nghĩa trang.</li>
+            <li>Dưới <strong>Nghĩa trang</strong>, kiểm tra hoặc đổi <span class="ui">Tên nghĩa trang</span>. Một bản xem trước vệ tinh nhỏ hiện chỗ bạn đã chọn.</li>
+            <li>Chạm <span class="ui">Tạo nghĩa trang</span>. Nghĩa trang mở trên ảnh vệ tinh, căn giữa khu đất.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Mẹo</span>
+            Tìm kiếm cần kết nối internet. Không có kết nối, bạn vẫn có thể tạo nghĩa trang từ tọa độ.
+          </div>
+        </section>
+
+        <section class="card" id="edit-graveyard">
+          <h2>Sửa nghĩa trang</h2>
+          <p>Mở nghĩa trang và chạm <span class="ui">Sửa nghĩa trang</span> trên thẻ ở dưới (hiện khi chưa ghim). Bạn cũng có thể chạm và giữ nghĩa trang trong danh sách rồi chọn <span class="ui">Sửa nghĩa trang</span>.</p>
+
+          <h3>Đổi thông tin</h3>
+          <ol class="steps">
+            <li><strong>Tên:</strong> đổi <span class="ui">Tên nghĩa trang</span>.</li>
+            <li><strong>ID nghĩa trang:</strong> nhập số của nghĩa trang từ trang tưởng niệm của nó, hoặc dán liên kết trang. Kho cộng đồng dùng số này để khớp nghĩa trang trong ứng dụng với nghĩa trang thực tế. Để trống nếu bạn không biết.</li>
+            <li><strong>Trang web nghĩa trang</strong> và <strong>Hồ sơ lô mộ trực tuyến:</strong> địa chỉ web tùy chọn của trang riêng nghĩa trang và hồ sơ lô mộ trực tuyến của nó.</li>
+            <li><strong>Trung tâm:</strong> chạm <span class="ui">Trung tâm</span> để mở bản đồ, rồi chạm chỗ chế độ xem vệ tinh sẽ mở. Chọn một điểm giữa khu đất.</li>
+            <li><strong>Ghi chú:</strong> giữ ghi chú riêng của bạn về nghĩa trang.</li>
+            <li>Chạm <span class="ui">Lưu</span>. Ứng dụng trở về màn hình trước.</li>
+          </ol>
+
+          <h3>Chọn chế độ xem khi mở nghĩa trang</h3>
+          <ol class="steps">
+            <li>Mở nghĩa trang rồi di chuyển, phóng to thu nhỏ và xoay bản đồ cho đến khi đúng như bạn muốn.</li>
+            <li>Chạm nút <span class="ui">Thêm</span> (<span class="ui">•••</span>) ở trên cùng rồi chọn <span class="ui">Lưu chế độ xem hiện tại</span>.</li>
+            <li>Một thông báo ngắn xác nhận: “Đã lưu. … sẽ mở ở chế độ xem này.” Từ đó, nghĩa trang mở với tâm, mức phóng và góc xoay đó. Căn chỉnh bản đồ lô mộ của bạn không đổi.</li>
+          </ol>
+          <p>Cùng menu <span class="ui">Thêm</span> có <span class="ui">Hiện toàn bộ nghĩa trang</span>, <span class="ui">Hiện ghim và tôi</span> (khi đã ghim), <span class="ui">Chia sẻ gói nghĩa trang</span> và <span class="ui">Vị trí đã lưu</span>.</p>
+
+          <h3>Chia sẻ hoặc đăng từ Sửa nghĩa trang</h3>
+          <p>Mục <span class="ui">Chia sẻ</span> có <span class="ui">Chia sẻ gói nghĩa trang</span> và <span class="ui">Chia sẻ tệp không kèm ảnh</span> (xem <a href="#bundles-and-sync">Gói và đồng bộ iCloud</a>). Mục <span class="ui">Kho cộng đồng</span> hiện trạng thái nghĩa trang và nút để đăng hoặc đề xuất cập nhật (xem <a href="#community-vault">Kho cộng đồng</a>).</p>
+
+          <h3>Xóa nghĩa trang</h3>
+          <ol class="steps">
+            <li>Trong <span class="ui">Sửa nghĩa trang</span>, chạm nút đỏ <span class="ui">Xóa nghĩa trang</span>. Hoặc vuốt nghĩa trang sang trái trong danh sách rồi chạm <span class="ui">Xóa</span>, hoặc chạm và giữ rồi chọn <span class="ui">Xóa nghĩa trang…</span>.</li>
+            <li>Xác nhận bằng <span class="ui">Xóa nghĩa trang</span>. Bản đồ lô mộ, ảnh của chúng và các vị trí đã lưu của bạn bị xóa. Nếu bạn dùng iCloud, chúng cũng bị xóa khỏi các thiết bị khác của bạn.</li>
+          </ol>
+        </section>
+
+        <section class="card" id="add-plot-map">
+          <h2>Thêm bản đồ lô mộ</h2>
+          <p>Bản đồ lô mộ là ảnh bản đồ của nghĩa trang, thường do người quản trang cung cấp: ảnh chụp bản đồ giấy, tệp ảnh hoặc một trang PDF. Một nghĩa trang có thể chứa bao nhiêu bản đồ lô mộ tùy bạn cần.</p>
+          <ol class="steps">
+            <li>Mở nghĩa trang và chạm <span class="ui">Thêm bản đồ lô mộ</span>, ô nét đứt ở cuối dải phía dưới.</li>
+            <li>Trên màn hình <span class="ui">Ảnh bản đồ</span>, chạm <span class="ui">Chọn từ Ảnh</span> để dùng hình hoặc ảnh bạn đã có, hoặc <span class="ui">Chọn tệp PDF hoặc ảnh</span> để chọn một tệp.</li>
+            <li>Với PDF nhiều trang, dùng <span class="ui">Trang … / …</span> để chọn trang.</li>
+            <li>Nếu bản đồ bị nằm ngang, chạm <span class="ui">Xoay 90° theo chiều kim đồng hồ</span> cho đến khi bản đồ đứng thẳng.</li>
+            <li>Chạm <span class="ui">Dùng ảnh</span>. Bản đồ lô mộ được thêm và màn hình của nó mở ra, nơi bạn có thể đổi tên.</li>
+            <li>Căn bản đồ với ảnh vệ tinh. Xem <a href="#align-plot-map">Căn chỉnh bản đồ lô mộ</a>.</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-title">Mẹo: bản đồ PDF luôn sắc nét</span>
+            Bản đồ thêm từ PDF vẫn sắc nét dù bạn phóng to đến đâu. Ảnh chụp bản đồ giấy cũng dùng được; hãy chụp thẳng mặt, ánh sáng đều, để các cạnh không bị lệch.
+          </div>
+
+          <h3>Màn hình bản đồ lô mộ</h3>
+          <p>Chạm ảnh thu nhỏ của bản đồ lô mộ trên dải để mở. Tại đây bạn có thể đổi tên, thêm hoặc thay ảnh (<span class="ui">Thêm ảnh</span> hoặc <span class="ui">Thay ảnh</span>), xem trạng thái căn chỉnh, mở <span class="ui">Căn chỉnh nhanh</span> hoặc <span class="ui">Căn chỉnh chính xác</span>, cắt bản đồ, và thêm <strong>Nguồn hoặc ghi công bản đồ</strong>. Chạm <span class="ui">Lưu</span> để giữ thay đổi tên và ghi công.</p>
+
+          <h3>Thay ảnh của bản đồ</h3>
+          <p>Chạm <span class="ui">Thay ảnh</span> và chọn ảnh mới. Ảnh thay thế cùng hình dạng sẽ giữ căn chỉnh. Dùng cách này để đổi ảnh mờ lấy PDF của người quản trang, để chữ vẫn sắc nét.</p>
+
+          <h3>Xóa bản đồ lô mộ</h3>
+          <p>Trên màn hình bản đồ lô mộ, chạm nút đỏ <span class="ui">Xóa bản đồ lô mộ</span> rồi xác nhận. Bản đồ, ảnh và căn chỉnh của nó bị xóa. Các vị trí bạn đã ghi vẫn còn.</p>
+        </section>
+
+        <section class="card" id="trim-photo">
+          <h2>Cắt ảnh hoặc bản đồ</h2>
+          <p>Cắt khoanh phần của bản đồ lô mộ sẽ được vẽ lên ảnh vệ tinh, để phần còn lại (tiêu đề, chú giải, nền ảnh hoặc khu lân cận) không che khuất. Bản thân ảnh không bao giờ bị đổi.</p>
+          <ol class="steps">
+            <li>Chạm ảnh thu nhỏ của bản đồ lô mộ trên dải để mở.</li>
+            <li>Dưới <strong>Cắt</strong>, chạm <span class="ui">Cắt bản đồ</span>. Hình bắt đầu là hình chữ nhật bao quanh cả bản đồ.</li>
+            <li>Kéo các góc quanh phần bạn muốn vẽ trên ảnh vệ tinh.</li>
+            <li>Chạm bản đồ để thêm điểm cho hình không phải hình chữ nhật. Để xóa một điểm, chọn điểm đó rồi chạm <span class="ui">Xóa điểm</span>.</li>
+            <li>Dùng <span class="ui">Phóng to</span> và <span class="ui">Thu nhỏ</span> để đặt góc chính xác. <span class="ui">Đặt lại</span> đưa hình chữ nhật trở lại.</li>
+            <li>Chạm <span class="ui">Lưu</span>.</li>
+          </ol>
+
+          <h3>Tắt phần cắt, hoặc gỡ phần cắt</h3>
+          <ul>
+            <li><strong>Xem cả bản đồ mà không mất hình cắt:</strong> tắt <span class="ui">Cắt trên vệ tinh</span> trên màn hình bản đồ lô mộ, hoặc chạm và giữ bản đồ trên dải rồi chọn <span class="ui">Hiện toàn bộ bản đồ</span>. Chọn <span class="ui">Cắt trên vệ tinh</span> để bật lại.</li>
+            <li><strong>Xóa hình cắt:</strong> chạm nút đỏ <span class="ui">Gỡ phần cắt</span> trên màn hình bản đồ lô mộ rồi xác nhận.</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">Nên biết</span>
+            Màn hình bản đồ lô mộ và các màn hình căn chỉnh luôn hiện cả bản đồ. Ghim đặt ngoài phần cắt của một bản đồ sẽ nằm trên bản đồ bên dưới, nếu có.
+          </div>
+        </section>
+
+        <section class="card" id="align-plot-map">
+          <h2>Căn chỉnh bản đồ lô mộ</h2>
+          <p>Căn chỉnh cho ứng dụng biết bản đồ lô mộ nằm ở đâu trên Trái Đất. Mở bản đồ lô mộ từ dải; mục <strong>Căn chỉnh</strong> hiện trạng thái, chẳng hạn <em>Chưa căn chỉnh</em>, <em>Căn chỉnh thủ công</em> hoặc <em>Căn chỉnh với 4 điểm</em>, cùng mức lệch có thể có.</p>
+
+          <h3 id="quick-align">Căn chỉnh nhanh</h3>
+          <ol class="steps">
+            <li>Trên màn hình bản đồ lô mộ, chạm <span class="ui">Căn chỉnh nhanh</span>.</li>
+            <li>Kéo bản đồ để di chuyển, chụm để đổi kích thước, và xoay bằng hai ngón tay, cho đến khi đường, lối đi và công trình khớp với ảnh vệ tinh. Các nút cho phép chỉnh tinh: <span class="ui">Xoay</span>, <span class="ui">Lớn hơn</span> và <span class="ui">Nhỏ hơn</span>.</li>
+            <li>Để di chuyển ảnh vệ tinh bên dưới, chuyển <strong>Cử chỉ di chuyển</strong> sang <span class="ui">Di chuyển vệ tinh</span>, rồi chuyển lại <span class="ui">Di chuyển ảnh bản đồ</span>.</li>
+            <li>Bật <span class="ui">Hiện các bản đồ lô mộ khác</span> nếu bạn muốn thấy các bản đồ và văn bản khác bên dưới để đối chiếu.</li>
+            <li>Chạm <span class="ui">Lưu</span>.</li>
+          </ol>
+          <div class="callout note">
+            <span class="callout-title">Lưu ý</span>
+            Căn chỉnh nhanh và Căn chỉnh chính xác thay thế lẫn nhau. Lưu Căn chỉnh nhanh sau Căn chỉnh chính xác sẽ bỏ các điểm đã khớp, và màn hình Căn chỉnh nhanh cảnh báo bạn trước.
+          </div>
+
+          <h3 id="precise-alignment">Căn chỉnh chính xác</h3>
+          <p>Căn chỉnh chính xác khớp các mốc. Bạn chạm một chỗ trên bản đồ lô mộ, rồi cùng chỗ đó trên ảnh vệ tinh, và lặp lại. Với từ ba điểm khớp trở lên, ứng dụng tính độ khớp tốt nhất và cho biết mỗi điểm lệch bao nhiêu. Cách này đáng làm khi bạn muốn ngôi mộ nằm trong vài mét, hoặc khi bản đồ không khớp hết mọi chỗ nếu căn bằng tay. Để bắt đầu dễ nhất, hãy Căn chỉnh nhanh trước, để Căn chỉnh chính xác mở với bản đồ đã xoay đúng hướng.</p>
+          <ol class="steps">
+            <li>Trên màn hình bản đồ lô mộ, chạm <span class="ui">Căn chỉnh chính xác</span>. Bản đồ lô mộ ở một bên (ở trên khi cầm iPhone dọc) và ảnh vệ tinh ở bên kia.</li>
+            <li><strong>Bước 1:</strong> chạm đúng một mốc trên bản đồ lô mộ, chẳng hạn góc đường, góc công trình hoặc cổng.</li>
+            <li><strong>Bước 2:</strong> chạm cùng chỗ đó trên ảnh vệ tinh. Dấu <strong>?</strong> màu cam cho biết căn chỉnh hiện tại nghĩ lần chạm đầu của bạn ở đâu; đó chỉ là gợi ý. Cặp điểm trở thành một điểm xanh được đánh số trên cả hai.</li>
+            <li>Lặp lại với các mốc khác, rải khắp bản đồ, tốt nhất gần các góc. Bốn đến sáu điểm cho một lần kiểm tra độ khớp thực sự.</li>
+            <li>Nếu bạn chạm nhầm chỗ, <span class="ui">Hủy lần chạm</span> bỏ lần chạm đầu, và <span class="ui">Hoàn tác điểm</span> xóa cặp cuối.</li>
+            <li>Chạm <span class="ui">Lưu</span> khi bạn đã có ba điểm và độ khớp ổn. Không gì đổi cho đến khi bạn lưu; quay lại sẽ giữ căn chỉnh cũ như trước.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-precise-align.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: màn hình Căn chỉnh chính xác với bản đồ lô mộ ở trên và ảnh vệ tinh ở dưới, mỗi bên hiện 12 điểm xanh được đánh số khớp nhau, rải khắp nghĩa trang.">
+              </picture>
+              <figcaption>Căn chỉnh chính xác: các điểm được đánh số khớp nhau trên bản đồ lô mộ (trên) và ảnh vệ tinh (dưới).</figcaption>
+            </figure>
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-reshape-parameters.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: bảng Tham số biến dạng trên Căn chỉnh chính xác, với Giữ hình dạng, Cho phép kéo giãn (đã chọn) và Tỷ lệ cố định, cùng kết quả hiện tỷ lệ, sai số trung bình và điểm tệ nhất.">
+              </picture>
+              <figcaption>Tham số biến dạng: chọn cách bản đồ được phép đổi hình và kiểm tra độ khớp.</figcaption>
+            </figure>
+          </div>
+          <div class="callout">
+            <span class="callout-title">Mẹo để có điểm chính xác</span>
+            Phóng to cả hai chế độ xem trước khi chạm. Dùng chi tiết phẳng như góc đường hoặc chỗ công trình tiếp đất, vì vật cao bị nghiêng trên ảnh vệ tinh. Tránh bia mộ và cây.
+          </div>
+
+          <h3 id="reshape">Tham số biến dạng</h3>
+          <p><span class="ui">Tham số biến dạng</span>, trên thanh dưới của Căn chỉnh chính xác, chọn cách bản đồ lô mộ được phép đổi hình để khớp các điểm của bạn, và cho biết độ khớp. Trên iPad và Mac, đây là bảng bên cạnh bản đồ. Trên iPhone, nó mở thành một bảng, và <span class="ui">Xong</span> đóng bảng đó.</p>
+          <ul>
+            <li><strong>Giữ hình dạng:</strong> lựa chọn thông thường. Bản đồ được di chuyển, xoay và phóng to thu nhỏ như một khối nhưng không bao giờ bị méo. Phù hợp nhất với bản đồ vẽ đúng tỷ lệ.</li>
+            <li><strong>Cho phép kéo giãn:</strong> bản đồ cũng có thể giãn theo một chiều nhiều hơn chiều kia. Dùng cho bản đồ phác thảo không đúng tỷ lệ, hoặc ảnh chụp nghiêng, với từ bốn điểm trở lên được rải đều.</li>
+            <li><strong>Tỷ lệ cố định:</strong> tỷ lệ giữ ở giá trị mét trên điểm ảnh bạn nhập, và các điểm của bạn chỉ di chuyển và xoay bản đồ. Dùng khi bạn tin tỷ lệ nhưng chỉ tìm được một hoặc hai mốc.</li>
+          </ul>
+          <p><strong>Tỷ lệ</strong>, <strong>Sai số trung bình</strong> và <strong>Điểm tệ nhất</strong> tóm tắt độ khớp. Sai số trung bình dưới khoảng 2 m là rất tốt với một nghĩa trang, và trên 5 m nghĩa là có gì đó chưa ổn. Dưới <strong>Sai số tại từng điểm</strong>, mọi điểm được liệt kê từ tệ nhất, và điểm lệch hơn hẳn các điểm khác được đánh dấu “kiểm tra”.</p>
+          <p>Để xóa một điểm, mở <span class="ui">Tham số biến dạng</span>, vuốt điểm sang trái dưới <strong>Điểm</strong>, chạm <span class="ui">Xóa</span> rồi xác nhận. Căn chỉnh đã lưu không đổi cho đến khi bạn chạm <span class="ui">Lưu</span>.</p>
+
+          <h3 id="layers">Lớp: thứ tự và ẩn</h3>
+          <p>Khi một nghĩa trang có nhiều hơn một bản đồ lô mộ, hoặc bạn thêm văn bản, chúng là các lớp trên ảnh vệ tinh.</p>
+          <ul>
+            <li><strong>Bản đồ nào nằm trên:</strong> chạm và giữ ảnh thu nhỏ của bản đồ trên dải rồi chọn <span class="ui">Đưa lên trước</span> hoặc <span class="ui">Đưa ra sau</span>. Ghim đặt chỗ các bản đồ chồng nhau sẽ nằm trên bản đồ trên cùng mà bạn thấy.</li>
+            <li><strong>Ẩn một bản đồ:</strong> chạm và giữ rồi chọn <span class="ui">Ẩn trên bản đồ</span>. Bản đồ vẫn ở trên dải, bị làm mờ, với huy hiệu mắt bị gạch. Chạm và giữ lần nữa rồi chọn <span class="ui">Hiện trên bản đồ</span> để đưa trở lại.</li>
+            <li><strong>Làm mờ dần:</strong> kéo thanh trượt <span class="ui">Vệ tinh</span>–<span class="ui">Bản đồ lô mộ</span> để làm mờ dần giữa ảnh vệ tinh và bản đồ lô mộ.</li>
+          </ul>
+        </section>
+
+        <section class="card" id="text-notes">
+          <h2>Ghi chú văn bản</h2>
+          <p>Ghi chú văn bản là nhãn vẽ trên ảnh vệ tinh, chẳng hạn tên khu hoặc lời nhắc. Chúng là lớp giống bản đồ lô mộ, nhưng không dùng để tìm mộ.</p>
+          <h3>Thêm văn bản</h3>
+          <ol class="steps">
+            <li>Mở nghĩa trang và chạm <span class="ui">Thêm văn bản</span>, cạnh <span class="ui">Thêm bản đồ lô mộ</span> trên dải ở dưới.</li>
+            <li>Nhập văn bản vào <span class="ui">Nhập văn bản</span>. Văn bản có thể có nhiều dòng.</li>
+            <li>Chọn màu từ bảng màu, hoặc chạm <span class="ui">Màu khác</span> để chọn bất kỳ màu nào. Chọn độ đậm <strong>Thường</strong>, <strong>Đậm</strong> hoặc <strong>Rất đậm</strong>.</li>
+            <li>Chạm <span class="ui">Đặt trên bản đồ</span>. Kéo để di chuyển văn bản, chụm để đổi kích thước, và xoay bằng hai ngón tay. Các nút cho phép chỉnh tinh góc xoay và kích thước.</li>
+            <li>Chạm <span class="ui">Lưu</span>.</li>
+          </ol>
+          <h3>Đổi, di chuyển hoặc xóa văn bản</h3>
+          <ul>
+            <li>Chạm ảnh thu nhỏ của văn bản trên dải để đổi chữ, màu hoặc độ đậm.</li>
+            <li>Chạm và giữ để chọn <span class="ui">Sửa văn bản và màu</span>, <span class="ui">Di chuyển và đổi kích thước</span>, <span class="ui">Đưa lên trước</span>, <span class="ui">Đưa ra sau</span>, <span class="ui">Ẩn trên bản đồ</span> hoặc <span class="ui">Xóa văn bản…</span>.</li>
+            <li>Trong trình sửa văn bản, nút đỏ <span class="ui">Xóa văn bản</span> sẽ xóa nó. Việc xóa luôn hỏi bạn xác nhận trước.</li>
+          </ul>
+          <p>Văn bản có viền mỏng để đọc được trên cỏ và cây, và mờ dần cùng bản đồ lô mộ khi bạn kéo thanh trượt.</p>
+        </section>
+
+        <section class="card" id="find-a-grave">
+          <h2>Tìm ngôi mộ</h2>
+          <ol class="steps">
+            <li>Mở nghĩa trang. Mọi bản đồ đã căn chỉnh được vẽ chồng lên ảnh vệ tinh. Dùng thanh trượt để làm mờ dần giữa ảnh vệ tinh và bản đồ lô mộ.</li>
+            <li>Chạm chỗ ngôi mộ trên bản đồ để ghim. Hoặc chạm <span class="ui">Nhập tọa độ</span> trên thẻ ở dưới, nhập vĩ độ và kinh độ (nam và tây là số âm), rồi chạm <span class="ui">Ghim</span>.</li>
+            <li>Thẻ hiện vị trí GPS của ghim, bản đồ lô mộ chứa ghim, và mức lệch có thể có của bản đồ đó, chẳng hạn “Trên bản đồ Hartwell · ± 4 m”.</li>
+            <li>Chạm <span class="ui">Sao chép</span> để sao chép tọa độ, hoặc <span class="ui">Chỉ đường</span> để mở chỉ đường đi bộ trong Bản đồ.</li>
+            <li>Khi gần ngôi mộ, hãy theo mũi tên và khoảng cách trên thẻ.</li>
+            <li>Tại ngôi mộ, chạm <span class="ui">Đã tìm thấy</span> để ghi vị trí chính xác, hoặc chạm <span class="ui">Gỡ ghim</span> để xóa ghim.</li>
+          </ol>
+          <div class="support-shots">
+            <figure class="support-shot">
+              <picture>
+                <source srcset="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.webp" type="image/webp">
+                <img src="/assets/screenshots/graveyard-cartographer/support/en/ipad-pin-distance.jpg" width="1200" height="1727" loading="lazy" decoding="async" alt="iPad: một ghim đỏ trên bản đồ lô mộ chồng ảnh vệ tinh, với thẻ bên dưới hiện tọa độ, Sao chép và Chỉ đường, mũi tên xanh với khoảng cách và hướng, Gỡ ghim và Đã tìm thấy.">
+              </picture>
+              <figcaption>Một ghim đã đặt, với tọa độ, <span class="ui">Sao chép</span>, <span class="ui">Chỉ đường</span>, mũi tên đi bộ và khoảng cách, cùng <span class="ui">Đã tìm thấy</span>.</figcaption>
+            </figure>
+          </div>
+
+          <h3 id="found-it">Đã tìm thấy và vị trí đã lưu</h3>
+          <ol class="steps">
+            <li>Đứng tại ngôi mộ và chạm <span class="ui">Đã tìm thấy</span>. Ứng dụng lấy trung bình các lần đọc GPS trong lúc bạn đứng yên, khoảng 15 giây.</li>
+            <li>Nếu bạn không thể chờ, chạm <span class="ui">Dùng vị trí hiện có</span>.</li>
+            <li>Khi vị trí đã được ghi, thêm <span class="ui">ID đài tưởng niệm</span> và <span class="ui">Tên</span> nếu muốn, rồi chạm <span class="ui">Lưu vị trí</span> hoặc <span class="ui">Bỏ</span>.</li>
+          </ol>
+          <p>Sau ba vị trí trên cùng một bản đồ lô mộ, ứng dụng tinh chỉnh căn chỉnh của bản đồ đó từ chúng. Để xem các vị trí, chạm <span class="ui">Thêm</span> (<span class="ui">•••</span>) rồi chọn <span class="ui">Vị trí đã lưu</span>, nơi bạn có thể đổi tên, xóa hoặc xuất. Các vị trí thuộc về bạn: chúng đồng bộ tới thiết bị khác của bạn qua iCloud nhưng không bao giờ nằm trong nghĩa trang hoặc gói được chia sẻ.</p>
+
+          <h3 id="live-activity">Hoạt động trực tiếp khi bạn đi bộ</h3>
+          <p>Trên iPhone, ghim một điểm sẽ bắt đầu Hoạt động trực tiếp hiện khoảng cách tới ghim và mũi tên chỉ về phía ghim, trên Màn hình khóa và trong Dynamic Island, kể cả khi điện thoại bị khóa. Chạm vào đó để quay lại nghĩa trang. Nó kết thúc khi bạn chạm <span class="ui">Gỡ ghim</span>, đánh dấu ngôi mộ đã tìm thấy, hoặc thoát ứng dụng. Nếu không hiện, hãy kiểm tra Cài đặt, rồi Cartographer, rồi Hoạt động trực tiếp.</p>
+        </section>
+
+        <section class="card" id="apple-watch-and-mac">
+          <h2>Apple Watch và Mac</h2>
+          <h3>Apple Watch</h3>
+          <ol class="steps">
+            <li>Ghim một điểm trên iPhone. Ghim được gửi tới Watch, đồng hồ hiện mũi tên và khoảng cách.</li>
+            <li>Watch gõ nhẹ vào cổ tay khi ghim tới, khi bạn đến gần và khi bạn tới nơi.</li>
+            <li>Tại ngôi mộ, chạm <span class="ui">Đã tìm thấy</span> trên Watch. Vị trí được gửi tới iPhone; lần sau khi Cartographer hiện phía trước trên iPhone, bạn có thể xem lại và chạm <span class="ui">Lưu vị trí</span> hoặc <span class="ui">Bỏ</span>.</li>
+            <li>Chạm <span class="ui">Tạm dừng dẫn đường</span> để ngừng dùng vị trí, và <span class="ui">Tiếp tục dẫn đường</span> để bắt đầu lại.</li>
+          </ol>
+          <p>Trên Apple Watch đã ghép đôi với watchOS 11 trở lên, Hoạt động trực tiếp cũng hiện trong Smart Stack. Để ứng dụng trên Watch hiện phía trước khi một ghim đang hoạt động, mở Cài đặt trên Watch, rồi Smart Stack, rồi Hoạt động trực tiếp, bật Tự động khởi chạy Hoạt động trực tiếp, và đặt Cartographer mở ứng dụng.</p>
+
+          <h3>Mac</h3>
+          <p>Ứng dụng Mac dùng để chuẩn bị nghĩa trang: thêm nghĩa trang và bản đồ lô mộ, căn chỉnh, cắt, ghi chú văn bản, ghim, <span class="ui">Nhập tọa độ</span>, <span class="ui">Sao chép</span>, <span class="ui">Chỉ đường</span>, chia sẻ và Kho cộng đồng đều hoạt động như nhau. Đi bộ tới ghim với mũi tên và khoảng cách, cùng <span class="ui">Đã tìm thấy</span>, có trên iPhone, iPad và Apple Watch, nơi có GPS. Các vị trí ghi ở đó đồng bộ tới Mac qua iCloud. Thanh menu có lệnh cho <span class="ui">Nghĩa trang mới</span>, <span class="ui">Nhập nghĩa trang</span>, <span class="ui">Sửa nghĩa trang</span>, <span class="ui">Nhập tọa độ</span>, <span class="ui">Lưu chế độ xem hiện tại</span>, <span class="ui">Kho</span> và <span class="ui">Trợ giúp</span>.</p>
+        </section>
+
+        <section class="card" id="bundles-and-sync">
+          <h2>Gói và đồng bộ iCloud</h2>
+          <h3>Chia sẻ gói nghĩa trang</h3>
+          <ol class="steps">
+            <li>Chọn <span class="ui">Chia sẻ gói nghĩa trang</span> trong <span class="ui">Sửa nghĩa trang</span>, trong menu <span class="ui">Thêm</span> (<span class="ui">•••</span>), hoặc bằng cách chạm và giữ nghĩa trang trong danh sách.</li>
+            <li>Gửi tệp .zip theo cách bạn muốn, chẳng hạn AirDrop, Mail hoặc Messages. Tệp chứa nghĩa trang và mọi ảnh bản đồ lô mộ, gồm thứ tự lớp, bản đồ đã ẩn, phần cắt và văn bản. Vị trí đã lưu không bao giờ được đưa vào.</li>
+          </ol>
+          <p><span class="ui">Chia sẻ tệp không kèm ảnh</span> trong Sửa nghĩa trang (hoặc <span class="ui">Chia sẻ tệp nghĩa trang (không kèm ảnh)</span> trong menu danh sách) chỉ gửi phần căn chỉnh. Tệp nhỏ hơn nhiều, và thiết bị kia tự thêm từng ảnh.</p>
+
+          <h3>Nhập nghĩa trang người khác đã chia sẻ</h3>
+          <ol class="steps">
+            <li>Chạm <span class="ui">Nhập nghĩa trang</span> ở cuối danh sách nghĩa trang, hoặc mở tệp .zip rồi chọn Cartographer.</li>
+            <li>Kiểm tra bản xem trước. Nếu bạn đã có nghĩa trang đó, chọn <span class="ui">Thay thế</span> (vị trí của bạn và tên nghĩa trang được giữ) hoặc <span class="ui">Giữ cả hai</span>. Nếu không, chạm <span class="ui">Nhập</span>.</li>
+            <li>Nếu nhiều tệp được nhập cùng lúc, các nghĩa trang bạn đã có sẽ bị bỏ qua.</li>
+          </ol>
+
+          <h3>Đồng bộ iCloud</h3>
+          <p>Khi bạn đã đăng nhập iCloud với iCloud Drive đang bật, các nghĩa trang, bản đồ lô mộ, văn bản và vị trí đã lưu được đồng bộ giữa iPhone, iPad và Mac của bạn, và danh sách nghĩa trang cho biết khi đồng bộ đang được dùng. Bản đồ tải ở nền để dùng ngoại tuyến tại nghĩa trang. Nếu cùng một nghĩa trang bị đổi trên hai thiết bị cùng lúc, cả hai phiên bản được giữ, và bản cũ hơn nhận “(bản sao)” sau tên. Không có iCloud, mọi thứ ở trên thiết bị; hãy chia sẻ gói nghĩa trang để sao lưu.</p>
+          <div class="callout">
+            <span class="callout-title">Bản dựng phát triển và App Store</span>
+            Đồng bộ iCloud Drive dùng cùng tệp cho các bản cài từ Xcode, TestFlight và App Store, nên nghĩa trang của bạn chuyển được giữa các bản đó.
+          </div>
+        </section>
+
+        <section class="card" id="community-vault">
+          <h2>Kho cộng đồng</h2>
+          <p>Kho cộng đồng là thư viện công khai các nghĩa trang mà người khác đã lập bản đồ. Chạm <span class="ui">Kho</span> ở cuối danh sách nghĩa trang để mở. Đăng và đề xuất cần bạn đã đăng nhập iCloud.</p>
+
+          <h3>Tìm và tải một nghĩa trang</h3>
+          <ol class="steps">
+            <li>Xem dưới <span class="ui">Gần tôi</span>, dùng <span class="ui">Tìm kiếm</span> theo tên nghĩa trang hoặc thị trấn, hoặc mở <span class="ui">Bản đồ</span> rồi chạm một ghim. <span class="ui">Của tôi</span> liệt kê các nghĩa trang bạn quản lý và các đề xuất bạn đã gửi.</li>
+            <li>Mở một nghĩa trang để xem bản đồ lô mộ, người quản lý và lịch sử.</li>
+            <li>Chạm <span class="ui">Tải xuống</span>. Nghĩa trang được lưu như một nghĩa trang thông thường bạn có thể sửa; thay đổi của bạn không bao giờ đụng tới bản công khai.</li>
+            <li>Nếu bạn đã có nghĩa trang đó, chọn <span class="ui">Thay thế</span> hoặc <span class="ui">Giữ cả hai</span>.</li>
+          </ol>
+          <p>Khi một nghĩa trang bạn đã tải có phiên bản mới hơn trong Kho, màn hình của nó đưa ra <span class="ui">Cập nhật</span>; <span class="ui">Để sau</span> ẩn lời nhắc đó cho đến khi có phiên bản còn mới hơn. Nếu bạn đã sửa bản của mình, ứng dụng đưa ra <span class="ui">Lưu thành bản sao</span> hoặc <span class="ui">Thay thế</span>. Kết quả được giữ một thời gian; chạm <span class="ui">Làm mới</span> để kiểm tra lại.</p>
+
+          <h3>Đăng một nghĩa trang</h3>
+          <ol class="steps">
+            <li>Mở nghĩa trang, chạm <span class="ui">Sửa nghĩa trang</span>, và lưu mọi thay đổi trước.</li>
+            <li>Dưới <strong>Kho cộng đồng</strong>, chạm <span class="ui">Đăng lên Kho cộng đồng</span>.</li>
+            <li>Nếu nghĩa trang chưa có ID nghĩa trang, tìm trang của nghĩa trang rồi chạm <span class="ui">Dùng nghĩa trang này</span>.</li>
+            <li>Xem lại những gì sẽ công khai. Dưới <strong>Văn bản được công khai</strong>, tắt mọi thứ bạn không muốn chia sẻ. Vị trí Đã tìm thấy và ghi chú cá nhân của bạn không bao giờ được đưa vào.</li>
+            <li>Cần bằng chứng tại chỗ: bạn đang ở nghĩa trang, hoặc đã lưu vị trí Đã tìm thấy tại đó. Thêm ghi chú phiên bản nếu muốn, xác nhận <span class="ui">Tôi chỉ chia sẻ bản đồ mà tôi được phép chia sẻ.</span>, chấp nhận Điều khoản sử dụng lần đầu, rồi chạm <span class="ui">Đăng</span>.</li>
+          </ol>
+          <p>Bản công khai đầu tiên khiến bạn trở thành người quản lý nghĩa trang. Đăng lại sẽ tạo phiên bản tiếp theo. Nếu bạn đã đăng lên Kho thử khi phát triển, đăng từ bản App Store hoặc TestFlight sẽ đăng sạch sang Kho công khai.</p>
+
+          <h3>Đề xuất cập nhật</h3>
+          <p>Nếu người khác quản lý nghĩa trang, Sửa nghĩa trang hiện <span class="ui">Đề xuất cập nhật</span>. Xem lại các thay đổi, thêm ghi chú cho người quản lý nếu muốn, rồi chạm <span class="ui">Gửi đề xuất</span>. Người quản lý chấp nhận hoặc từ chối từng thay đổi.</p>
+
+          <h3>Xem đề xuất</h3>
+          <p>Nếu bạn quản lý một nghĩa trang và có đề xuất đang chờ, nghĩa trang hiện <span class="ui">Xem đề xuất</span>, và nút <span class="ui">Kho</span> có một chấm. Mở một đề xuất để xem từng thay đổi trước và sau, tắt thay đổi bạn không muốn, rồi chạm <span class="ui">Chấp nhận tất cả</span>, <span class="ui">Chấp nhận mục đã chọn</span> hoặc <span class="ui">Từ chối</span>. <span class="ui">Xem trước</span> hiện kết quả trước.</p>
+
+          <h3>Nhận quyền quản lý</h3>
+          <p>Nếu một nghĩa trang trong Kho chưa có người quản lý, mở nghĩa trang đó rồi chạm <span class="ui">Nhận quyền quản lý</span>. Việc này cần bằng chứng tại chỗ. Sau đó bạn đăng bản của mình và trả lời các đề xuất về nghĩa trang đó.</p>
+
+          <h3>Báo cáo sự cố</h3>
+          <p>Để báo cáo một ảnh đã đăng, dùng <span class="ui">Báo cáo</span> hoặc <span class="ui">Báo cáo ảnh này</span> trên trang nghĩa trang hoặc một đề xuất, chọn lý do, rồi chạm <span class="ui">Gửi báo cáo</span>. Chủ sở hữu bản quyền, và bất kỳ ai cần quản trị viên của Kho, có thể viết tới <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+        </section>
+
+        <section class="card" id="troubleshooting">
+          <h2>Khắc phục sự cố và câu hỏi thường gặp</h2>
+          <dl class="faq">
+            <dt>Lưu bị làm mờ trong Căn chỉnh chính xác.</dt>
+            <dd>Bạn cần ít nhất ba điểm, hoặc một điểm với Tỷ lệ cố định, và một độ khớp dùng được. Kiểm tra thông báo trong Tham số biến dạng. Ví dụ, “Các điểm đều nằm trên một đường thẳng” nghĩa là bạn nên thêm một điểm lệch sang một bên.</dd>
+
+            <dt>Bản đồ của tôi bị xoắn, bị bẹp hoặc lệch xa.</dt>
+            <dd>Hai điểm có lẽ đã bị đổi chỗ, ví dụ điểm 2 trên bản đồ lô mộ khớp với chỗ của điểm 3 trên ảnh vệ tinh. Xem danh sách sai số, xóa điểm tệ nhất, rồi khớp lại.</dd>
+
+            <dt>Căn chỉnh nhanh có thay thế Căn chỉnh chính xác không?</dt>
+            <dd>Có, mỗi cách thay thế cách kia. Lưu Căn chỉnh nhanh sau Căn chỉnh chính xác sẽ bỏ các điểm đã khớp, và màn hình Căn chỉnh nhanh cảnh báo bạn trước.</dd>
+
+            <dt>“± 4 m” trên bản đồ nghĩa là gì?</dt>
+            <dd>Đó là mức lệch có thể có của vị trí ngôi mộ lấy từ bản đồ lô mộ đó. Với bản đồ căn bằng điểm, mức này khoảng 1,6 lần sai số trung bình cộng 2 m. Bản đồ căn bằng tay với Căn chỉnh nhanh hiện sai số điển hình 8 m.</dd>
+
+            <dt>Chữ nhỏ trên bản đồ bị mờ khi tôi phóng to.</dt>
+            <dd>Bản đồ thêm từ PDF vẫn sắc nét ở mọi mức phóng. Nếu bản đồ được thêm từ một hình, mở bản đồ lô mộ và dùng <span class="ui">Thay ảnh</span> với cùng trang PDF. Căn chỉnh được giữ khi hình dạng giống nhau.</dd>
+
+            <dt>Mũi tên, khoảng cách hoặc Đã tìm thấy không hiện.</dt>
+            <dd>Vị trí có thể đang tắt với ứng dụng. Kiểm tra Cài đặt, rồi Quyền riêng tư &amp; Bảo mật, rồi Dịch vụ định vị, rồi Cartographer, và cho phép vị trí khi dùng ứng dụng. Trên Mac các tính năng này không hiện, vì dẫn đường đi bộ cần GPS.</dd>
+
+            <dt>Khoảng cách hiện theo đơn vị nào?</dt>
+            <dd>Khoảng cách theo cài đặt Hệ thống đo của thiết bị, trong Cài đặt, Cài đặt chung, Ngôn ngữ &amp; Vùng. Với Hoa Kỳ hoặc Vương quốc Anh, bạn thấy feet và dặm; với Hệ mét, mét và kilômét. Apple Watch theo cùng cài đặt.</dd>
+
+            <dt>Tôi có cần kết nối internet không?</dt>
+            <dd>Ảnh vệ tinh và tìm kiếm nghĩa trang cần kết nối. Các nghĩa trang và bản đồ lô mộ của bạn được lưu cùng ứng dụng, và khi iCloud đang bật, chúng tải ở nền để có sẵn khi bạn ở nghĩa trang.</dd>
+
+            <dt>Các nghĩa trang của tôi không đồng bộ giữa các thiết bị.</dt>
+            <dd>Hãy chắc mỗi thiết bị đã đăng nhập cùng một tài khoản iCloud và iCloud Drive đang bật. Cuối danh sách nghĩa trang cho biết đồng bộ đang được dùng hay các nghĩa trang chỉ được lưu trên thiết bị này.</dd>
+
+            <dt>Dữ liệu của tôi được lưu ở đâu?</dt>
+            <dd>Các nghĩa trang, bản đồ lô mộ và vị trí đã lưu của bạn ở trên thiết bị, và trong iCloud của chính bạn nếu bạn dùng. Chúng không được gửi tới chúng tôi. Xóa ứng dụng sẽ xóa những gì chỉ được lưu trên thiết bị.</dd>
+
+            <dt>Ứng dụng có quảng cáo hoặc mua trong ứng dụng không?</dt>
+            <dd>Không. Graveyard Cartographer không có quảng cáo và không có mua trong ứng dụng.</dd>
+          </dl>
+        </section>
+
+        <section class="card" id="contact">
+          <h2>Liên hệ</h2>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h3>Hỗ trợ ứng dụng</h3>
+              <p>Câu hỏi, sự cố hoặc đề xuất về Graveyard Cartographer? Gửi email tới <a href="mailto:support@pinerivercodeworks.com">support@pinerivercodeworks.com</a>.</p>
+              <p><a class="btn" href="mailto:support@pinerivercodeworks.com">Gửi email hỗ trợ</a></p>
+            </div>
+            <div class="contact-box">
+              <h3>Kho cộng đồng</h3>
+              <p>Vấn đề bản quyền, hoặc bất kỳ việc gì cần quản trị viên của Kho: gửi email tới <a href="mailto:vault@pinerivercodeworks.com">vault@pinerivercodeworks.com</a>.</p>
+            </div>
+          </div>
+          <p style="margin-top:1rem"><a href="/graveyard-cartographer/vi/">Tổng quan Graveyard Cartographer</a> · <a href="/graveyard-cartographer/vi/privacy/">Chính sách quyền riêng tư</a></p>
+          <a class="back-to-top" href="#top">Về đầu trang</a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(".support-sidebar a[href^='#']"));
+      var sections = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = 120;
+        var current = 0;
+        sections.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
+        links.forEach(function (a, i) {
+          if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+      }
+      function schedule() { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      window.addEventListener("hashchange", function () { setTimeout(update, 50); });
+      update();
+    })();
+  </script>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>&copy; 2026 Pine River Codeworks LLC. <a href="/graveyard-cartographer/vi/privacy/">Chính sách quyền riêng tư</a></p>
+    </div>
+  </footer>
+</body>
+</html>

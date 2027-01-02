@@ -32,6 +32,7 @@ APP_DIRS = {
     "trail-marker": "trail-marker",
     "brink-tracker": "brink-tracker",
     "seed-timer": "seed-timer",
+    "pine-river-football": "pine-river-football",
 }
 
 
@@ -117,15 +118,15 @@ def reorder_and_note(html, lang, available, strings):
         return "".join(supported + fallback)
 
     cards = CARD_RE.findall(html)
-    if len(cards) != 7:
-        raise SystemExit(f"expected 7 app cards, found {len(cards)}")
-    html = CARD_RE.sub("", html, count=7)
+    if len(cards) != 8:
+        raise SystemExit(f"expected 8 app cards, found {len(cards)}")
+    html = CARD_RE.sub("", html, count=8)
     html = html.replace('<div class="app-cards">', '<div class="app-cards">' + split(CARD_RE, "".join(cards)), 1)
 
     items = SUPPORT_RE.findall(html)
-    if len(items) != 7:
-        raise SystemExit(f"expected 7 support rows, found {len(items)}")
-    html = SUPPORT_RE.sub("", html, count=7)
+    if len(items) != 8:
+        raise SystemExit(f"expected 8 support rows, found {len(items)}")
+    html = SUPPORT_RE.sub("", html, count=8)
     html = html.replace('<ul class="support-list">', '<ul class="support-list">' + split(SUPPORT_RE, "".join(items)), 1)
     return html
 
